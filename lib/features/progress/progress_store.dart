@@ -16,16 +16,19 @@ abstract interface class ProgressStore {
 /// Todo va en una sola clave como JSON. El número de versión permite
 /// cambiar el formato en el futuro sin perder lo guardado.
 class DeviceProgressStore implements ProgressStore {
-  DeviceProgressStore({SharedPreferencesAsync? prefs})
+  DeviceProgressStore({SharedPreferencesAsync? prefs, this.storageKey = key})
     : _prefs = prefs ?? SharedPreferencesAsync();
 
+  /// Clave del progreso. Otros datos (como la carrera) usan otra clave.
   static const key = 'psicoapp.progress.v1';
+
+  final String storageKey;
 
   final SharedPreferencesAsync _prefs;
 
   @override
   Future<Json?> load() async {
-    final raw = await _prefs.getString(key);
+    final raw = await _prefs.getString(storageKey);
     if (raw == null) return null;
     try {
       return jsonDecode(raw) as Json;
@@ -36,10 +39,11 @@ class DeviceProgressStore implements ProgressStore {
   }
 
   @override
-  Future<void> save(Json data) => _prefs.setString(key, jsonEncode(data));
+  Future<void> save(Json data) =>
+      _prefs.setString(storageKey, jsonEncode(data));
 
   @override
-  Future<void> clear() => _prefs.remove(key);
+  Future<void> clear() => _prefs.remove(storageKey);
 }
 
 /// Guarda en memoria (para pruebas).
