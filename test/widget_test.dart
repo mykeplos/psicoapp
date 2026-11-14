@@ -1,12 +1,12 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-
-import 'package:psicoapp/app/app.dart';
 import 'package:psicoapp/app/shell.dart';
+
+import 'helpers.dart';
 
 void main() {
   testWidgets('el menú inferior muestra las 5 pestañas', (tester) async {
-    await tester.pumpWidget(const PsicoApp());
+    await pumpPsicoApp(tester);
 
     final nav = find.byType(NavigationBar);
     expect(nav, findsOneWidget);
@@ -19,7 +19,7 @@ void main() {
   });
 
   testWidgets('tocar una pestaña cambia de pantalla', (tester) async {
-    await tester.pumpWidget(const PsicoApp());
+    await pumpPsicoApp(tester);
 
     NavigationBar navBar() => tester.widget(find.byType(NavigationBar));
     expect(navBar().selectedIndex, 0);
@@ -28,10 +28,7 @@ void main() {
     await tester.tap(find.descendant(of: nav, matching: find.text('Módulos')));
     await tester.pumpAndSettle();
     expect(navBar().selectedIndex, 1);
-    expect(
-      find.text('Los 10 módulos con sus lecciones y quizzes.'),
-      findsOneWidget,
-    );
+    expect(find.text('7 áreas · 11 módulos'), findsOneWidget);
 
     await tester.tap(find.descendant(of: nav, matching: find.text('Perfil')));
     await tester.pumpAndSettle();
@@ -39,7 +36,7 @@ void main() {
   });
 
   testWidgets('la app tiene tema claro y oscuro', (tester) async {
-    await tester.pumpWidget(const PsicoApp());
+    await pumpPsicoApp(tester);
 
     final app = tester.widget<MaterialApp>(find.byType(MaterialApp));
     expect(app.theme?.brightness, Brightness.light);
