@@ -66,6 +66,32 @@ class QuizSession extends ChangeNotifier {
     );
   }
 
+  /// Quiz del día: 7 preguntas según la dificultad, de los módulos ya
+  /// empezados (o de todos si todavía no empieza ninguno).
+  factory QuizSession.daily(
+    Content content,
+    List<Module> startedModules,
+    Difficulty difficulty, {
+    Random? random,
+  }) {
+    final r = random ?? Random();
+    final modules = startedModules.isEmpty ? content.modules : startedModules;
+    final pool = [
+      for (final m in modules)
+        for (final q in content.quizFor(m.id)) (question: q, moduleId: m.id),
+    ];
+    return QuizSession(
+      kind: QuizKind.daily,
+      title: 'Quiz del día',
+      difficulty: difficulty,
+      random: r,
+      items: [
+        for (final q in pickByDifficulty(pool, difficulty, 7, r))
+          QuizItem(q.question, moduleId: q.moduleId, random: r),
+      ],
+    );
+  }
+
   /// Repaso de errores: hasta 8 preguntas que se respondieron mal.
   factory QuizSession.mistakes(
     List<SourcedQuestion> mistakes, {
