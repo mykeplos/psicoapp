@@ -1,30 +1,49 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'package:psicoapp/main.dart';
+import 'package:psicoapp/app/app.dart';
+import 'package:psicoapp/app/shell.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  testWidgets('el menú inferior muestra las 5 pestañas', (tester) async {
+    await tester.pumpWidget(const PsicoApp());
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    final nav = find.byType(NavigationBar);
+    expect(nav, findsOneWidget);
+    for (final tab in appTabs) {
+      expect(
+        find.descendant(of: nav, matching: find.text(tab.label)),
+        findsOneWidget,
+      );
+    }
+  });
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
+  testWidgets('tocar una pestaña cambia de pantalla', (tester) async {
+    await tester.pumpWidget(const PsicoApp());
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    NavigationBar navBar() => tester.widget(find.byType(NavigationBar));
+    expect(navBar().selectedIndex, 0);
+
+    final nav = find.byType(NavigationBar);
+    await tester.tap(find.descendant(of: nav, matching: find.text('Módulos')));
+    await tester.pumpAndSettle();
+    expect(navBar().selectedIndex, 1);
+    expect(
+      find.text('Los 10 módulos con sus lecciones y quizzes.'),
+      findsOneWidget,
+    );
+
+    await tester.tap(find.descendant(of: nav, matching: find.text('Perfil')));
+    await tester.pumpAndSettle();
+    expect(navBar().selectedIndex, 4);
+  });
+
+  testWidgets('la app tiene tema claro y oscuro', (tester) async {
+    await tester.pumpWidget(const PsicoApp());
+
+    final app = tester.widget<MaterialApp>(find.byType(MaterialApp));
+    expect(app.theme?.brightness, Brightness.light);
+    expect(app.darkTheme?.brightness, Brightness.dark);
+    expect(app.theme?.colorScheme.primary, const Color(0xFF0B6FB0));
   });
 }
