@@ -2,7 +2,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:psicoapp/app/app.dart';
+import 'package:psicoapp/app/theme/app_theme.dart';
 import 'package:psicoapp/core/content/content.dart';
+import 'package:psicoapp/core/content/content_scope.dart';
 import 'package:psicoapp/features/progress/progress.dart';
 
 Content? _cached;
@@ -37,3 +39,13 @@ Future<void> openTab(WidgetTester tester, String label) async {
   );
   await tester.pumpAndSettle();
 }
+
+/// Envuelve [child] con el contenido, el progreso y el tema de la app,
+/// para probar una pantalla suelta (llamar antes a [pumpPsicoApp]).
+Widget wrapWithApp(Widget child, {Progress? progress}) => ContentScope(
+  content: testContent,
+  child: ProgressScope(
+    progress: progress ?? Progress(),
+    child: MaterialApp(theme: AppTheme.light(), home: child),
+  ),
+);

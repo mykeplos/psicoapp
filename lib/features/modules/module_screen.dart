@@ -1,10 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../app/theme/accent_colors.dart';
 import '../../app/theme/app_colors.dart';
 import '../../core/content/content_scope.dart';
 import '../../core/content/models.dart';
 import '../../core/widgets/common.dart';
+import '../authors/author_screen.dart';
 import '../progress/progress.dart';
 import '../quiz/quiz_engine.dart';
 import '../quiz/quiz_screen.dart';
@@ -231,63 +231,13 @@ class _Header extends StatelessWidget {
                         spacing: 8,
                         children: [
                           for (final id in module.authorIds)
-                            _AuthorChip(author: content.author(id)),
+                            AuthorChip(author: content.author(id)),
                         ],
                       ),
                     ),
                 ],
               ),
             ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _AuthorChip extends StatelessWidget {
-  const _AuthorChip({required this.author});
-
-  final Author author;
-
-  @override
-  Widget build(BuildContext context) {
-    final c = AppColors.of(context);
-    final school = ContentScope.of(context).school(author.schoolId);
-    final accent = AccentColors.of(context, school.color);
-    final initials = author.name
-        .split(' ')
-        .where((p) => p.isNotEmpty)
-        .map((p) => p[0])
-        .take(2)
-        .join();
-
-    return Container(
-      height: 36,
-      padding: const EdgeInsets.fromLTRB(4, 4, 12, 4),
-      decoration: BoxDecoration(
-        color: c.surface,
-        borderRadius: BorderRadius.circular(999),
-      ),
-      child: Row(
-        spacing: 8,
-        children: [
-          CircleAvatar(
-            radius: 14,
-            backgroundColor: accent.background,
-            child: Text(
-              initials,
-              style: TextStyle(
-                fontFamily: 'Sora',
-                fontSize: 10,
-                fontWeight: FontWeight.w700,
-                color: accent.foreground,
-              ),
-            ),
-          ),
-          Text(
-            author.name,
-            style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600),
           ),
         ],
       ),
