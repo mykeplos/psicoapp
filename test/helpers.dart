@@ -6,6 +6,7 @@ import 'package:psicoapp/app/theme/app_theme.dart';
 import 'package:psicoapp/core/content/content.dart';
 import 'package:psicoapp/core/content/content_scope.dart';
 import 'package:psicoapp/features/progress/progress.dart';
+import 'package:psicoapp/features/schedule/career.dart';
 
 Content? _cached;
 
@@ -19,6 +20,7 @@ Future<Progress> pumpPsicoApp(
   WidgetTester tester, {
   Size size = const Size(393, 1500),
   Progress? progress,
+  Career? career,
 }) async {
   tester.view
     ..physicalSize = size * 2.75
@@ -27,7 +29,9 @@ Future<Progress> pumpPsicoApp(
 
   _cached ??= await tester.runAsync(() => Content.load(rootBundle));
   final p = progress ?? Progress();
-  await tester.pumpWidget(PsicoApp(content: _cached!, progress: p));
+  await tester.pumpWidget(
+    PsicoApp(content: _cached!, progress: p, career: career ?? Career()),
+  );
   await tester.pumpAndSettle();
   return p;
 }
@@ -42,10 +46,14 @@ Future<void> openTab(WidgetTester tester, String label) async {
 
 /// Envuelve [child] con el contenido, el progreso y el tema de la app,
 /// para probar una pantalla suelta (llamar antes a [pumpPsicoApp]).
-Widget wrapWithApp(Widget child, {Progress? progress}) => ContentScope(
-  content: testContent,
-  child: ProgressScope(
-    progress: progress ?? Progress(),
-    child: MaterialApp(theme: AppTheme.light(), home: child),
-  ),
-);
+Widget wrapWithApp(Widget child, {Progress? progress, Career? career}) =>
+    ContentScope(
+      content: testContent,
+      child: ProgressScope(
+        progress: progress ?? Progress(),
+        child: CareerScope(
+          career: career ?? Career(),
+          child: MaterialApp(theme: AppTheme.light(), home: child),
+        ),
+      ),
+    );
