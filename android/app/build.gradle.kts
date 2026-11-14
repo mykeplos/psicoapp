@@ -15,7 +15,6 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "com.mykeplos.psicoapp"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
@@ -29,11 +28,36 @@ android {
         versionName = flutter.versionName
     }
 
+    // Firma de la versión final. La llave y su contraseña NO están en el
+    // repositorio: el script tool/firma/compilar_apk.ps1 las entrega solo
+    // mientras compila, con variables de entorno. Sin ellas (por ejemplo en
+    // la revisión automática de GitHub) se usa la llave de prueba.
+    val keystorePath = System.getenv("PSICOAPP_KEYSTORE")
+    val keystorePassword = System.getenv("PSICOAPP_KEY_PASSWORD")
+    val hasReleaseKey =
+        !keystorePath.isNullOrBlank() &&
+            !keystorePassword.isNullOrBlank() &&
+            file(keystorePath).exists()
+
+    signingConfigs {
+        if (hasReleaseKey) {
+            create("release") {
+                storeFile = file(keystorePath!!)
+                storePassword = keystorePassword
+                keyAlias = System.getenv("PSICOAPP_KEY_ALIAS") ?: "upload"
+                keyPassword = keystorePassword
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig =
+                if (hasReleaseKey) {
+                    signingConfigs.getByName("release")
+                } else {
+                    signingConfigs.getByName("debug")
+                }
         }
     }
 }

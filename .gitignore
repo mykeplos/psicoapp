@@ -46,3 +46,8 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Llaves de firma: nunca al repositorio (se guardan en C:\dev\llaves).
+*.jks
+*.keystore
+key.properties
