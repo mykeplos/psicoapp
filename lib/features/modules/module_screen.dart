@@ -6,6 +6,9 @@ import '../../core/content/content_scope.dart';
 import '../../core/content/models.dart';
 import '../../core/widgets/common.dart';
 import '../progress/progress.dart';
+import '../quiz/quiz_engine.dart';
+import '../quiz/quiz_screen.dart';
+import '../quiz/quiz_session.dart';
 import 'lesson_screen.dart';
 import 'reference_card.dart';
 
@@ -98,16 +101,25 @@ class _ModuleScreenState extends State<ModuleScreen> {
             : progress.isStarted(module)
             ? 'Siguiente'
             : 'Primera lección',
-        title: next == null
-            ? 'Repasar desde el inicio'
-            : 'Lección ${module.lessons.indexOf(next) + 1} · '
-                  '${next.minutes} min',
-        label: next == null
-            ? 'Repasar'
-            : progress.isStarted(module)
-            ? 'Continuar'
-            : 'Comenzar',
-        onPressed: () => _openLesson(module, next ?? module.lessons.first),
+        title: next != null
+            ? 'Lección ${module.lessons.indexOf(next) + 1} · '
+                  '${next.minutes} min'
+            : progress.canTakeFinal(module)
+            ? 'Quiz final'
+            : progress.isCompleted(module)
+            ? 'Módulo completado'
+            : 'Repasar desde el inicio',
+        label: next != null
+            ? (progress.isStarted(module) ? 'Continuar' : 'Comenzar')
+            : progress.canTakeFinal(module)
+            ? 'Rendir quiz'
+            : 'Repasar',
+        onPressed: next == null && progress.canTakeFinal(module)
+            ? () => QuizScreen.open(
+                context,
+                QuizSession.finalExam(content, module),
+              )
+            : () => _openLesson(module, next ?? module.lessons.first),
         background: c.surface,
       ),
     );
@@ -375,8 +387,32 @@ class _EvaluationInfo extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
     final text = Theme.of(context).textTheme;
-    final quiz = ContentScope.of(context).quizFor(module.id);
+    final content = ContentScope.of(context);
+    final progress = ProgressScope.of(context);
+    final quiz = content.quizFor(module.id);
     final types = {for (final q in quiz) q.type};
+    final record = progress.finalQuiz(module);
+    final left = progress.attemptsLeft(module);
+
+    final (status, statusBg, statusFg) = progress.passedFinal(module)
+        ? ('Aprobado · ${record!.bestScore} %', c.okSoft, c.ok)
+        : !progress.allLessonsDone(module)
+        ? ('Bloqueado', c.track, c.ink2)
+        : left <= 0
+        ? ('Sin intentos · ${record?.bestScore ?? 0} %', c.dangerSoft, c.danger)
+        : ('Disponible', c.soft, c.softInk);
+
+    Future<void> startReview() async {
+      final difficulty = await showDifficultySheet(
+        context,
+        'Repaso · ${module.title}',
+      );
+      if (difficulty == null || !context.mounted) return;
+      await QuizScreen.open(
+        context,
+        QuizSession.review(content, module, difficulty),
+      );
+    }
 
     return Card(
       child: Padding(
@@ -390,7 +426,8 @@ class _EvaluationInfo extends StatelessWidget {
             Text(
               'Se eligen al azar de un banco de ${quiz.length} preguntas. '
               'Se habilita al completar las ${module.lessons.length} '
-              'lecciones y necesitas 70 % para aprobar.',
+              'lecciones. Necesitas $passScore % para aprobar y tienes '
+              '$maxFinalAttempts intentos.',
               style: text.bodySmall?.copyWith(height: 1.45),
             ),
             Wrap(
@@ -401,21 +438,36 @@ class _EvaluationInfo extends StatelessWidget {
                   Tag(t.label, background: c.soft, foreground: c.softInk),
               ],
             ),
-            Container(
-              width: double.infinity,
-              padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(
-                color: c.amberSoft,
-                borderRadius: BorderRadius.circular(12),
+            Wrap(
+              spacing: 6,
+              runSpacing: 6,
+              children: [
+                Tag(status, background: statusBg, foreground: statusFg),
+                Tag('Intentos restantes: ${left.clamp(0, maxFinalAttempts)}'),
+              ],
+            ),
+            if (progress.canTakeFinal(module))
+              FilledButton(
+                onPressed: () => QuizScreen.open(
+                  context,
+                  QuizSession.finalExam(content, module),
+                ),
+                child: const Text('Comenzar quiz'),
               ),
-              child: Text(
-                'Los quizzes llegan en la Etapa 2.',
-                style: TextStyle(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w600,
-                  color: c.amberInk,
+            OutlinedButton.icon(
+              style: OutlinedButton.styleFrom(
+                minimumSize: const Size.fromHeight(48),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(14),
                 ),
               ),
+              onPressed: startReview,
+              icon: const Icon(Icons.bolt_rounded),
+              label: const Text('Hacer un repaso'),
+            ),
+            Text(
+              'El repaso no gasta intentos: puedes hacerlo cuando quieras.',
+              style: text.bodySmall?.copyWith(fontSize: 12),
             ),
           ],
         ),
