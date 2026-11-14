@@ -13,12 +13,7 @@ void main() {
     for (final correct in [true, false]) {
       testWidgets('dibuja y corrige "${type.label}" '
           '(${correct ? 'bien' : 'mal'}) en un teléfono', (tester) async {
-        tester.view
-          ..physicalSize = const Size(1080, 2400)
-          ..devicePixelRatio = 2.75;
-        addTearDown(tester.view.reset);
-
-        await pumpPsicoApp(tester);
+        await pumpPsicoApp(tester, size: const Size(393, 873));
         final content = testContent;
         // La pregunta más larga de ese tipo, para probar el peor caso.
         final question =
@@ -113,7 +108,7 @@ void main() {
 
     await tester.tap(find.text('Ver resultado'));
     await tester.pumpAndSettle();
-    expect(find.text('50 % · 1 de 2 correctas'), findsOneWidget);
+    expect(find.text('50 % · 1 de 2 correctas'), findsOneWidget);
     expect(find.text('Sigue practicando'), findsOneWidget);
   });
 }

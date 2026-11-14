@@ -12,15 +12,23 @@ import 'quiz_session.dart';
 /// Pantalla de un quiz: una pregunta a la vez, comprobación con
 /// retroalimentación y, al final, el resultado.
 class QuizScreen extends StatefulWidget {
-  const QuizScreen({super.key, required this.session});
+  const QuizScreen({super.key, required this.session, this.again});
 
   final QuizSession session;
 
+  /// Crea otro quiz del mismo tipo (botón "Hacer otro" del resultado).
+  final QuizSession Function()? again;
+
   /// Abre un quiz en una pantalla nueva.
-  static Future<void> open(BuildContext context, QuizSession session) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(builder: (_) => QuizScreen(session: session)),
-      );
+  static Future<void> open(
+    BuildContext context,
+    QuizSession session, {
+    QuizSession Function()? again,
+  }) => Navigator.of(context).push(
+    MaterialPageRoute<void>(
+      builder: (_) => QuizScreen(session: session, again: again),
+    ),
+  );
 
   @override
   State<QuizScreen> createState() => _QuizScreenState();
@@ -109,9 +117,19 @@ class _QuizScreenState extends State<QuizScreen> {
     if (leave == true && mounted) Navigator.of(context).pop();
   }
 
+  /// Corrige y anota el resultado en la lista de errores.
+  void _check() {
+    final item = session.current;
+    session.check();
+    ProgressScope.of(context)
+        .recordAnswer(item.question, item.moduleId, item.isCorrect);
+  }
+
   @override
   Widget build(BuildContext context) {
-    if (session.isFinished) return _ResultView(session: session);
+    if (session.isFinished) {
+      return _ResultView(session: session, again: widget.again);
+    }
 
     final c = AppColors.of(context);
     final text = Theme.of(context).textTheme;
@@ -219,7 +237,7 @@ class _QuizScreenState extends State<QuizScreen> {
                       onPressed: checked
                           ? session.next
                           : item.isReady
-                          ? session.check
+                          ? _check
                           : null,
                       child: Text(
                         checked
@@ -306,35 +324,52 @@ class _Feedback extends StatelessWidget {
 
 /// Resultado al terminar el quiz.
 class _ResultView extends StatelessWidget {
-  const _ResultView({required this.session});
+  const _ResultView({required this.session, this.again});
 
   final QuizSession session;
+  final QuizSession Function()? again;
 
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
     final text = Theme.of(context).textTheme;
     final passed = session.score >= passScore;
-    final isFinal = session.kind == QuizKind.finalExam;
     final progress = ProgressScope.of(context);
     final module = session.moduleId == null
         ? null
         : ContentScope.of(context).module(session.moduleId!);
     final left = module == null ? 0 : progress.attemptsLeft(module);
+    final pendingMistakes = progress.mistakes.length;
 
-    final verdict = isFinal
-        ? (passed ? '¡Aprobaste!' : 'Casi lo logras')
-        : passed
-        ? '¡Bien hecho!'
-        : 'Sigue practicando';
-    final detail = isFinal
-        ? passed
-              ? 'Completaste el módulo «${module?.title ?? ''}».'
-              : left > 0
-              ? 'Repasa las lecciones y vuelve a intentarlo. '
-                    'Te ${left == 1 ? 'queda 1 intento' : 'quedan $left intentos'}.'
-              : 'Ya no te quedan intentos.'
-        : 'Puedes hacer otro repaso cuando quieras.';
+    final verdict = switch (session.kind) {
+      QuizKind.finalExam => passed ? '¡Aprobaste!' : 'Casi lo logras',
+      _ => passed ? '¡Bien hecho!' : 'Sigue practicando',
+    };
+    final summary = session.kind == QuizKind.areaPairs
+        ? '${session.score} % · ${session.pairTotals.correct} de '
+              '${session.pairTotals.total} parejas correctas'
+        : '${session.score} % · ${session.correctCount} de '
+              '${session.items.length} correctas';
+    final detail = switch (session.kind) {
+      QuizKind.finalExam when passed =>
+        'Completaste el módulo «${module?.title ?? ''}».',
+      QuizKind.finalExam when left > 0 =>
+        'Repasa las lecciones y vuelve a intentarlo. Te '
+            '${left == 1 ? 'queda 1 intento' : 'quedan $left intentos'}.',
+      QuizKind.finalExam => 'Ya no te quedan intentos.',
+      QuizKind.mistakes =>
+        pendingMistakes == 0
+            ? '¡Ya no te quedan errores pendientes!'
+            : 'Las que respondiste bien salieron de tu lista. Te quedan '
+                  '$pendingMistakes '
+                  '${pendingMistakes == 1 ? 'pregunta' : 'preguntas'}.',
+      _ => 'Puedes hacer otro cuando quieras: cada práctica suma.',
+    };
+    final canRepeat =
+        again != null &&
+        (session.kind != QuizKind.mistakes || pendingMistakes > 0) &&
+        (session.kind != QuizKind.finalExam ||
+            (module != null && progress.canTakeFinal(module)));
 
     return Scaffold(
       body: SafeArea(
@@ -359,16 +394,19 @@ class _ResultView extends StatelessWidget {
                 ),
                 Text(verdict, style: text.headlineSmall),
                 Text(
-                  '${session.score} % · ${session.correctCount} de '
-                  '${session.items.length} correctas',
+                  summary,
+                  textAlign: TextAlign.center,
                   style: text.titleMedium?.copyWith(color: c.muted),
                 ),
                 if (session.kind == QuizKind.review)
                   Tag('Nivel ${session.difficulty.label.toLowerCase()}'),
-                Text(
-                  detail,
-                  textAlign: TextAlign.center,
-                  style: text.bodyMedium?.copyWith(height: 1.45),
+                ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 320),
+                  child: Text(
+                    detail,
+                    textAlign: TextAlign.center,
+                    style: text.bodyMedium?.copyWith(height: 1.45),
+                  ),
                 ),
               ],
             ),
@@ -379,9 +417,39 @@ class _ResultView extends StatelessWidget {
         top: false,
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 12),
-          child: FilledButton(
-            onPressed: () => Navigator.of(context).pop(),
-            child: const Text('Volver al módulo'),
+          child: Row(
+            spacing: 10,
+            children: [
+              Expanded(
+                child: canRepeat
+                    ? OutlinedButton(
+                        style: OutlinedButton.styleFrom(
+                          minimumSize: const Size.fromHeight(52),
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(16),
+                          ),
+                        ),
+                        onPressed: () => Navigator.of(context).pop(),
+                        child: const Text('Volver'),
+                      )
+                    : FilledButton(
+                        onPressed: () => Navigator.of(context).pop(),
+                        child: const Text('Volver'),
+                      ),
+              ),
+              if (canRepeat)
+                Expanded(
+                  child: FilledButton(
+                    onPressed: () => Navigator.of(context).pushReplacement(
+                      MaterialPageRoute<void>(
+                        builder: (_) =>
+                            QuizScreen(session: again!(), again: again),
+                      ),
+                    ),
+                    child: const Text('Hacer otro'),
+                  ),
+                ),
+            ],
           ),
         ),
       ),

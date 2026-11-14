@@ -118,6 +118,7 @@ class _ModuleScreenState extends State<ModuleScreen> {
             ? () => QuizScreen.open(
                 context,
                 QuizSession.finalExam(content, module),
+                again: () => QuizSession.finalExam(content, module),
               )
             : () => _openLesson(module, next ?? module.lessons.first),
         background: c.surface,
@@ -411,6 +412,7 @@ class _EvaluationInfo extends StatelessWidget {
       await QuizScreen.open(
         context,
         QuizSession.review(content, module, difficulty),
+        again: () => QuizSession.review(content, module, difficulty),
       );
     }
 
@@ -451,6 +453,7 @@ class _EvaluationInfo extends StatelessWidget {
                 onPressed: () => QuizScreen.open(
                   context,
                   QuizSession.finalExam(content, module),
+                  again: () => QuizSession.finalExam(content, module),
                 ),
                 child: const Text('Comenzar quiz'),
               ),

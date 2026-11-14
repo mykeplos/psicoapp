@@ -4,6 +4,7 @@ import '../../app/theme/accent_colors.dart';
 import '../../app/theme/app_colors.dart';
 import '../../core/content/content_scope.dart';
 import '../progress/progress.dart';
+import '../quiz/practice_cards.dart';
 import 'module_card.dart';
 import 'module_screen.dart';
 
@@ -87,6 +88,12 @@ class _ModulesScreenState extends State<ModulesScreen> {
               ),
             ),
           ),
+          const SizedBox(height: 14),
+          const AreaPracticeCard(),
+          if (progress.mistakes.isNotEmpty) ...[
+            const SizedBox(height: 14),
+            const MistakesCard(),
+          ],
           const SizedBox(height: 18),
           SingleChildScrollView(
             scrollDirection: Axis.horizontal,
