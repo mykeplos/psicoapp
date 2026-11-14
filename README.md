@@ -23,6 +23,10 @@ flutter analyze
 flutter test
 ```
 
+## Instalar en un celular
+
+Ver [docs/INSTALAR_EN_CELULAR.md](docs/INSTALAR_EN_CELULAR.md): cómo crear la llave de firma, compilar el APK e instalarlo.
+
 ## Hoja de ruta
 
 El plan por etapas está en [docs/ROADMAP.md](docs/ROADMAP.md). Cada etapa es un [milestone](https://github.com/mykeplos/psicoapp/milestones) y cada tarea es un [issue](https://github.com/mykeplos/psicoapp/issues).
