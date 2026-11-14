@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/content/content.dart';
 import '../../core/content/models.dart';
+import '../authors/author_questions.dart';
 import 'quiz_engine.dart';
 
 /// Un quiz en curso: lista de preguntas, pregunta actual y resultados.
@@ -66,8 +67,8 @@ class QuizSession extends ChangeNotifier {
     );
   }
 
-  /// Quiz del día: 7 preguntas según la dificultad, de los módulos ya
-  /// empezados (o de todos si todavía no empieza ninguno).
+  /// Quiz del día: 5 preguntas de los módulos ya empezados (o de todos si
+  /// todavía no empieza ninguno) y 2 de autores, según la dificultad.
   factory QuizSession.daily(
     Content content,
     List<Module> startedModules,
@@ -86,8 +87,35 @@ class QuizSession extends ChangeNotifier {
       difficulty: difficulty,
       random: r,
       items: [
-        for (final q in pickByDifficulty(pool, difficulty, 7, r))
+        for (final q in pickByDifficulty(pool, difficulty, 5, r))
           QuizItem(q.question, moduleId: q.moduleId, random: r),
+        for (final q in AuthorQuestionGenerator(
+          content,
+          random: r,
+        ).questions(2, difficulty))
+          QuizItem(q, random: r),
+      ]..shuffle(r),
+    );
+  }
+
+  /// Quiz de autores: 8 preguntas generadas desde las fichas.
+  factory QuizSession.authors(
+    Content content,
+    Difficulty difficulty, {
+    Random? random,
+  }) {
+    final r = random ?? Random();
+    return QuizSession(
+      kind: QuizKind.authors,
+      title: 'Quiz de autores',
+      difficulty: difficulty,
+      random: r,
+      items: [
+        for (final q in AuthorQuestionGenerator(
+          content,
+          random: r,
+        ).questions(8, difficulty))
+          QuizItem(q, random: r),
       ],
     );
   }

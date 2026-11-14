@@ -13,7 +13,8 @@ void answerCorrectly(QuizItem item) {
   switch (item.type) {
     case QuestionType.multipleChoice ||
         QuestionType.clinicalCase ||
-        QuestionType.fillBlank:
+        QuestionType.fillBlank ||
+        QuestionType.who:
       item.selected = q.answer as int;
     case QuestionType.trueFalse:
       item.trueFalse = q.answer as bool;
@@ -42,7 +43,8 @@ void answerWrongly(QuizItem item) {
   switch (item.type) {
     case QuestionType.multipleChoice ||
         QuestionType.clinicalCase ||
-        QuestionType.fillBlank:
+        QuestionType.fillBlank ||
+        QuestionType.who:
       item.selected = ((q.answer as int) + 1) % q.options.length;
     case QuestionType.trueFalse:
       item.trueFalse = !(q.answer as bool);

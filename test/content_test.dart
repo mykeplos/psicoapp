@@ -62,7 +62,8 @@ void main() {
         switch (q.type) {
           case QuestionType.multipleChoice ||
               QuestionType.clinicalCase ||
-              QuestionType.fillBlank:
+              QuestionType.fillBlank ||
+              QuestionType.who:
             expect(q.answer, isA<int>(), reason: where);
             expect(q.answer as int, lessThan(q.options.length), reason: where);
           case QuestionType.trueFalse:
