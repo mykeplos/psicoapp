@@ -5,6 +5,8 @@ import '../../app/theme/app_colors.dart';
 import '../../core/content/content_scope.dart';
 import '../../core/content/models.dart';
 import '../../core/widgets/common.dart';
+import '../authors/author_portrait.dart';
+import '../authors/author_screen.dart';
 import '../modules/lesson_screen.dart';
 import '../modules/module_screen.dart';
 import '../progress/heatmap.dart';
@@ -144,7 +146,19 @@ class HomeScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 14),
-          _AuthorOfDayCard(author: authorOfDay(content.authors, today)),
+          Builder(
+            builder: (context) {
+              final author = authorOfDay(content.authors, today);
+              return Material(
+                color: Colors.transparent,
+                child: InkWell(
+                  borderRadius: BorderRadius.circular(20),
+                  onTap: () => openAuthor(context, author.id),
+                  child: _AuthorOfDayCard(author: author),
+                ),
+              );
+            },
+          ),
           if (recommended.isNotEmpty) ...[
             const SizedBox(height: 22),
             Text('Recomendado para ti', style: text.titleMedium),
@@ -424,8 +438,6 @@ class _AuthorOfDayCard extends StatelessWidget {
     final school = content.school(author.schoolId);
     final accent = AccentColors.of(context, school.color);
     final concept = author.concepts.isEmpty ? null : author.concepts.first;
-    final parts = author.name.split(' ').where((p) => p.isNotEmpty).toList();
-    final initials = '${parts.first[0]}${parts.last[0]}';
 
     return Container(
       padding: const EdgeInsets.all(14),
@@ -437,18 +449,7 @@ class _AuthorOfDayCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         spacing: 14,
         children: [
-          CircleAvatar(
-            radius: 26,
-            backgroundColor: accent.background,
-            child: Text(
-              initials,
-              style: TextStyle(
-                fontFamily: 'Sora',
-                fontWeight: FontWeight.w700,
-                color: accent.foreground,
-              ),
-            ),
-          ),
+          AuthorPortrait(author: author, size: 52),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
