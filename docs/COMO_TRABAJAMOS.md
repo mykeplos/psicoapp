@@ -10,7 +10,7 @@
 3. **Hacer commits pequeños**, cada uno con un solo cambio y un mensaje claro en español:
    - `Agrega menú inferior con 5 pestañas`
    - `Corrige color del botón en modo oscuro`
-4. **Abrir un pull request (PR)** hacia `main`. En la descripción va `Cierra #3`, para que el issue se cierre solo al unirlo.
+4. **Abrir un pull request (PR)** hacia `main`. En la descripción va `Closes #3`, para que el issue se cierre solo al unirlo. Tiene que ir en inglés (`Closes`, `Fixes` o `Resolves`), porque GitHub no reconoce "Cierra".
 5. **Revisar:** la revisión automática (CI) tiene que salir en verde. Luego se prueba la app en el emulador.
 6. **Unir (merge)** el PR a `main` y borrar la rama.
 
