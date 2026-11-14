@@ -1,17 +1,32 @@
-# psicoapp
+# PsicoAPP
 
-App móvil de psicología
+App móvil para estudiantes de psicología, hecha con Flutter. Incluye módulos cortos con lecciones, quizzes, fichas de autores y una agenda académica. Más adelante tendrá un modo para psicólogas.
 
-## Getting Started
+Nace de un prototipo web ("PsicoAPP Estudiantes"). Esta versión es una app nativa que se puede instalar en el teléfono.
 
-This project is a starting point for a Flutter application.
+## Cómo correr la app
 
-A few resources to get you started if this is your first Flutter project:
+Requisitos: Flutter (estable), Android SDK y un emulador o un teléfono Android conectado.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+flutter pub get
+flutter emulators --launch Pixel_8_API_37
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Con la app abierta, en la terminal: `r` recarga los cambios, `R` reinicia la app y `q` sale.
+
+Para revisar el código y correr las pruebas:
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Hoja de ruta
+
+El plan por etapas está en [docs/ROADMAP.md](docs/ROADMAP.md). Cada etapa es un [milestone](https://github.com/mykeplos/psicoapp/milestones) y cada tarea es un [issue](https://github.com/mykeplos/psicoapp/issues).
+
+## Cómo trabajamos
+
+Ver [docs/COMO_TRABAJAMOS.md](docs/COMO_TRABAJAMOS.md).
