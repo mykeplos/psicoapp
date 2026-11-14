@@ -229,6 +229,28 @@ class Question {
   final List<({String left, String right})> pairs;
   final List<String> categories;
   final List<({String text, int category})> classifyItems;
+
+  /// Mismo formato que assets/data/quizzes.json (para guardar errores).
+  Json toJson() => {
+    'type': type.code,
+    'difficulty': difficulty,
+    if (clinicalCase != null) 'case': clinicalCase,
+    'question': question,
+    if (options.isNotEmpty) 'options': options,
+    'answer': ?answer,
+    if (type == QuestionType.classify)
+      'items': [
+        for (final i in classifyItems) [i.text, i.category],
+      ]
+    else if (items.isNotEmpty)
+      'items': items,
+    if (pairs.isNotEmpty)
+      'pairs': [
+        for (final p in pairs) [p.left, p.right],
+      ],
+    if (categories.isNotEmpty) 'categories': categories,
+    'explanation': explanation,
+  };
 }
 
 /// Término y su definición (conceptos de autores y práctica por área).

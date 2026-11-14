@@ -79,11 +79,17 @@ class _QuizScreenState extends State<QuizScreen> {
     if (session.isFinished && !_recorded) {
       _recorded = true;
       final moduleId = session.moduleId;
+      final progress = ProgressScope.of(context);
       if (session.kind == QuizKind.finalExam && moduleId != null) {
-        final progress = ProgressScope.of(context);
         final module = ContentScope.of(context).module(moduleId);
         progress.recordFinalQuiz(module, session.score);
       }
+      progress.recordActivity(
+        kind: session.kind.name,
+        moduleId: moduleId,
+        score: session.score,
+        count: session.items.length,
+      );
     }
     setState(() {});
   }
