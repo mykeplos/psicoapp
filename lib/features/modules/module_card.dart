@@ -24,10 +24,12 @@ class ModuleCard extends StatelessWidget {
     final category = content.category(module.categoryId);
     final accent = AccentColors.of(context, category.color);
     final value = progress.moduleProgress(module);
-    final done = progress.allLessonsDone(module);
+    final done = progress.isCompleted(module);
 
     final (status, statusColor) = done
-        ? ('Lecciones listas', c.ok)
+        ? ('Completado', c.ok)
+        : progress.allLessonsDone(module)
+        ? ('Falta quiz', c.amberInk)
         : !progress.isStarted(module)
         ? ('Nuevo', AccentColors.of(context, 'indigo').foreground)
         : ('${(value * 100).round()} %', c.muted);

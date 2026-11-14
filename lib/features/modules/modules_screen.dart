@@ -29,7 +29,7 @@ class _ModulesScreenState extends State<ModulesScreen> {
     final modules = content.modules
         .where((m) => _category == null || m.categoryId == _category)
         .toList();
-    final doneCount = content.modules.where(progress.allLessonsDone).length;
+    final doneCount = content.modules.where(progress.isCompleted).length;
 
     return SafeArea(
       bottom: false,
@@ -72,7 +72,7 @@ class _ModulesScreenState extends State<ModulesScreen> {
                           child: Container(
                             height: 8,
                             decoration: BoxDecoration(
-                              color: progress.allLessonsDone(m)
+                              color: progress.isCompleted(m)
                                   ? c.ok
                                   : progress.isStarted(m)
                                   ? c.soft2
