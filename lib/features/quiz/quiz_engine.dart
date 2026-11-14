@@ -39,6 +39,9 @@ enum QuizKind {
   /// Repaso libre de un módulo según dificultad.
   review,
 
+  /// Quiz del día: mezcla de los módulos que la persona ya empezó.
+  daily,
+
   /// Repaso de las preguntas que se respondieron mal.
   mistakes,
 
