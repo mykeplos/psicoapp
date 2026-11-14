@@ -6,6 +6,7 @@ import '../../app/theme/accent_colors.dart';
 import '../../app/theme/app_colors.dart';
 import '../../core/content/models.dart';
 import '../../core/widgets/common.dart';
+import '../progress/progress.dart';
 
 /// Mazo de tarjetas: la persona gira cada tarjeta y dice si la sabía.
 ///
@@ -99,6 +100,13 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
   void _answer(bool knew) {
     _dragX = 0;
     _deck.answer(knew: knew);
+    if (_deck.isDone) {
+      ProgressScope.of(context).recordActivity(
+        kind: 'cards',
+        score: (_deck.knownFirstTime * 100 / _deck.total).round(),
+        count: _deck.total,
+      );
+    }
   }
 
   @override

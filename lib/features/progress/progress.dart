@@ -2,27 +2,170 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/content/models.dart';
+import '../../core/content/models.dart' hide Json;
 import '../quiz/quiz_engine.dart';
+import 'progress_store.dart';
 
 /// Resultado acumulado del quiz final de un módulo.
 typedef FinalQuizRecord = ({int attempts, int bestScore});
 
-/// Avance del estudiante: lecciones completadas y quizzes finales.
-///
-/// Por ahora vive solo en memoria (se pierde al cerrar la app). El guardado
-/// en el teléfono llega en la Etapa 3 (issue #16).
-class Progress extends ChangeNotifier {
-  Progress({Set<String>? completedLessons})
-    : _completed = {...?completedLessons};
+/// Algo que la persona terminó: un quiz, un repaso, un mazo de tarjetas...
+/// Con esto se calculan la racha y el calendario de constancia.
+class Activity {
+  const Activity({
+    required this.at,
+    required this.kind,
+    this.moduleId,
+    this.score,
+    this.count,
+  });
 
-  final Set<String> _completed;
+  factory Activity.fromJson(Json json) => Activity(
+    at: DateTime.parse(json['at'] as String),
+    kind: json['kind'] as String,
+    moduleId: json['moduleId'] as String?,
+    score: json['score'] as int?,
+    count: json['count'] as int?,
+  );
+
+  final DateTime at;
+
+  /// `final`, `review`, `mistakes`, `areaPairs`, `areaTrueFalse` o `cards`.
+  final String kind;
+  final String? moduleId;
+
+  /// Nota de 0 a 100.
+  final int? score;
+
+  /// Cantidad de preguntas o tarjetas.
+  final int? count;
+
+  Json toJson() => {
+    'at': at.toIso8601String(),
+    'kind': kind,
+    'moduleId': ?moduleId,
+    'score': ?score,
+    'count': ?count,
+  };
+}
+
+/// Avance del estudiante: lecciones, quizzes finales, errores y actividad.
+///
+/// Cada cambio se guarda solo en el [store] (en el teléfono), así que el
+/// avance se mantiene al cerrar y volver a abrir la app.
+class Progress extends ChangeNotifier {
+  Progress({ProgressStore? store, DateTime Function()? clock})
+    : _store = store ?? MemoryProgressStore(),
+      now = clock ?? DateTime.now;
+
+  /// Lee lo guardado en [store]. Si no hay nada, parte de cero.
+  static Future<Progress> load(
+    ProgressStore store, {
+    DateTime Function()? clock,
+  }) async {
+    final progress = Progress(store: store, clock: clock);
+    final data = await store.load();
+    if (data != null) progress._read(data);
+    return progress;
+  }
+
+  final ProgressStore _store;
+
+  /// Reloj (se puede reemplazar en las pruebas).
+  final DateTime Function() now;
+
+  static const maxMistakes = 80;
+  static const maxActivities = 2000;
+
+  final Set<String> _completed = {};
   final Map<String, FinalQuizRecord> _finalQuizzes = {};
 
-  /// Preguntas respondidas mal, por clave. Se conserva el orden de
-  /// llegada y como máximo [maxMistakes].
+  /// Preguntas respondidas mal, por clave, en orden de llegada.
   final Map<String, SourcedQuestion> _mistakes = {};
-  static const maxMistakes = 80;
+  final List<Activity> _activities = [];
+
+  // --- Guardado ---
+
+  @override
+  void notifyListeners() {
+    super.notifyListeners();
+    _store.save(toJson());
+  }
+
+  /// Borra todo el avance (en memoria y en el teléfono).
+  Future<void> reset() async {
+    _completed.clear();
+    _finalQuizzes.clear();
+    _mistakes.clear();
+    _activities.clear();
+    super.notifyListeners();
+    await _store.clear();
+  }
+
+  Json toJson() => {
+    'version': 1,
+    'completedLessons': _completed.toList(),
+    'finalQuizzes': {
+      for (final e in _finalQuizzes.entries)
+        e.key: {'attempts': e.value.attempts, 'bestScore': e.value.bestScore},
+    },
+    'mistakes': [
+      for (final m in _mistakes.values)
+        {'moduleId': m.moduleId, 'question': m.question.toJson()},
+    ],
+    'activities': [for (final a in _activities) a.toJson()],
+  };
+
+  void _read(Json data) {
+    _completed.addAll(
+      (data['completedLessons'] as List<dynamic>? ?? const []).cast<String>(),
+    );
+    final finals = data['finalQuizzes'] as Json? ?? const {};
+    for (final e in finals.entries) {
+      final r = e.value as Json;
+      _finalQuizzes[e.key] = (
+        attempts: r['attempts'] as int,
+        bestScore: r['bestScore'] as int,
+      );
+    }
+    for (final m in data['mistakes'] as List<dynamic>? ?? const []) {
+      final json = m as Json;
+      final question = Question.fromJson(json['question'] as Json);
+      _mistakes[questionKey(question)] = (
+        question: question,
+        moduleId: json['moduleId'] as String?,
+      );
+    }
+    _activities.addAll([
+      for (final a in data['activities'] as List<dynamic>? ?? const [])
+        Activity.fromJson(a as Json),
+    ]);
+  }
+
+  // --- Actividad ---
+
+  List<Activity> get activities => List.unmodifiable(_activities);
+
+  void recordActivity({
+    required String kind,
+    String? moduleId,
+    int? score,
+    int? count,
+  }) {
+    _activities.add(
+      Activity(
+        at: now(),
+        kind: kind,
+        moduleId: moduleId,
+        score: score,
+        count: count,
+      ),
+    );
+    if (_activities.length > maxActivities) {
+      _activities.removeRange(0, _activities.length - maxActivities);
+    }
+    notifyListeners();
+  }
 
   // --- Errores ---
 
@@ -75,6 +218,8 @@ class Progress extends ChangeNotifier {
   // --- Lecciones ---
 
   bool isLessonDone(String lessonId) => _completed.contains(lessonId);
+
+  int get completedLessonCount => _completed.length;
 
   void completeLesson(String lessonId) {
     if (_completed.add(lessonId)) notifyListeners();
