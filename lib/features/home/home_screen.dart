@@ -17,6 +17,7 @@ import '../progress/streak.dart';
 import '../progress/streak_screen.dart';
 import '../quiz/practice_cards.dart';
 import '../schedule/agenda_view.dart';
+import '../search/search_screen.dart';
 import '../schedule/career.dart';
 
 /// Pantalla de inicio: continuar, racha, errores, números, figura del día
@@ -109,6 +110,7 @@ class HomeScreen extends StatelessWidget {
                   ],
                 ),
               ),
+              const SearchButton(),
               _StreakPill(
                 streak: progress.currentStreak,
                 on: progress.activeToday,

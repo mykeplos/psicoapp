@@ -5,6 +5,7 @@ import '../../app/theme/app_colors.dart';
 import '../../core/content/content_scope.dart';
 import '../progress/progress.dart';
 import '../quiz/practice_cards.dart';
+import '../search/search_screen.dart';
 import 'module_card.dart';
 import 'module_screen.dart';
 
@@ -37,7 +38,12 @@ class _ModulesScreenState extends State<ModulesScreen> {
       child: ListView(
         padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
         children: [
-          Text('Módulos', style: text.headlineSmall),
+          Row(
+            children: [
+              Expanded(child: Text('Módulos', style: text.headlineSmall)),
+              const SearchButton(),
+            ],
+          ),
           const SizedBox(height: 2),
           Text(
             '${content.categories.length} áreas · '
