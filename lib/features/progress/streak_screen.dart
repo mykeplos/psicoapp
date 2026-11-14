@@ -55,6 +55,7 @@ String activityLabel(Activity a, String? moduleTitle) => switch (a.kind) {
   'finalExam' => _withModule('Quiz final', moduleTitle),
   'review' => _withModule('Repaso', moduleTitle),
   'daily' => 'Quiz del día',
+  'authors' => 'Quiz de autores',
   'mistakes' => 'Repaso de errores',
   'areaPairs' => 'Términos pareados',
   'areaTrueFalse' => 'Verdadero o falso',

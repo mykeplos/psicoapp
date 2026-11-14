@@ -42,6 +42,9 @@ enum QuizKind {
   /// Quiz del día: mezcla de los módulos que la persona ya empezó.
   daily,
 
+  /// Quiz de autores: preguntas generadas desde las fichas.
+  authors,
+
   /// Repaso de las preguntas que se respondieron mal.
   mistakes,
 
@@ -173,7 +176,8 @@ class QuizItem {
   bool get isReady => switch (type) {
     QuestionType.multipleChoice ||
     QuestionType.clinicalCase ||
-    QuestionType.fillBlank => selected != null,
+    QuestionType.fillBlank ||
+    QuestionType.who => selected != null,
     QuestionType.trueFalse => trueFalse != null,
     QuestionType.multiSelect => multi.isNotEmpty,
     QuestionType.order => picked.length == question.items.length,
@@ -187,7 +191,8 @@ class QuizItem {
     return switch (type) {
       QuestionType.multipleChoice ||
       QuestionType.clinicalCase ||
-      QuestionType.fillBlank => selected == answer,
+      QuestionType.fillBlank ||
+      QuestionType.who => selected == answer,
       QuestionType.trueFalse => trueFalse == answer,
       QuestionType.multiSelect => _sameSet(
         multi,
@@ -270,6 +275,7 @@ class QuizItem {
       case QuestionType.multipleChoice ||
           QuestionType.clinicalCase ||
           QuestionType.fillBlank ||
+          QuestionType.who ||
           QuestionType.multiSelect:
         final answer = question.answer;
         final good = answer is List ? answer.cast<int>() : [answer as int];

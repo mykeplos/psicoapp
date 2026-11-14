@@ -152,7 +152,10 @@ enum QuestionType {
   order('order', 'Ordenar'),
   match('match', 'Unir'),
   classify('classify', 'Clasificar'),
-  clinicalCase('case', 'Caso clínico');
+  clinicalCase('case', 'Caso clínico'),
+
+  /// Elegir al autor o autora entre retratos (preguntas de autores).
+  who('who', '¿Quién fue?');
 
   const QuestionType(this.code, this.label);
 
@@ -180,6 +183,7 @@ class Question {
     required this.question,
     required this.explanation,
     this.clinicalCase,
+    this.hint,
     this.options = const [],
     this.answer,
     this.items = const [],
@@ -197,6 +201,7 @@ class Question {
       question: json['question'] as String,
       explanation: json['explanation'] as String? ?? '',
       clinicalCase: json['case'] as String?,
+      hint: json['hint'] as String?,
       options: _strings(json['options']),
       answer: json['answer'],
       items: type == QuestionType.classify ? const [] : rawItems.cast<String>(),
@@ -221,6 +226,9 @@ class Question {
   final String question;
   final String explanation;
   final String? clinicalCase;
+
+  /// Pista que se muestra bajo el enunciado (preguntas "¿Quién fue?").
+  final String? hint;
   final List<String> options;
 
   /// `int`, `bool` o `List<int>` según el tipo.
@@ -235,6 +243,7 @@ class Question {
     'type': type.code,
     'difficulty': difficulty,
     if (clinicalCase != null) 'case': clinicalCase,
+    'hint': ?hint,
     'question': question,
     if (options.isNotEmpty) 'options': options,
     'answer': ?answer,

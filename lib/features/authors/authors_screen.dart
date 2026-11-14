@@ -5,10 +5,24 @@ import '../../app/theme/app_colors.dart';
 import '../../core/content/content_scope.dart';
 import '../../core/content/models.dart';
 import '../../core/widgets/common.dart';
+import '../quiz/quiz_screen.dart';
+import '../quiz/quiz_session.dart';
 import 'author_portrait.dart';
 import 'author_screen.dart';
 
 enum _View { cards, map }
+
+/// Abre el quiz de autores (pregunta la dificultad primero).
+Future<void> startAuthorsQuiz(BuildContext context) async {
+  final difficulty = await showDifficultySheet(context, 'Quiz de autores');
+  if (difficulty == null || !context.mounted) return;
+  final content = ContentScope.of(context);
+  await QuizScreen.open(
+    context,
+    QuizSession.authors(content, difficulty),
+    again: () => QuizSession.authors(content, difficulty),
+  );
+}
 
 /// Autores: fichas con buscador y filtro por escuela, o mapa de escuelas.
 class AuthorsScreen extends StatefulWidget {
@@ -56,12 +70,37 @@ class _AuthorsScreenState extends State<AuthorsScreen> {
       child: ListView(
         padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
         children: [
-          Text('Autores', style: text.headlineSmall),
-          const SizedBox(height: 2),
-          Text(
-            '${content.authors.length} autores · '
-            '${content.schools.length} escuelas',
-            style: text.bodySmall,
+          Row(
+            spacing: 10,
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  spacing: 2,
+                  children: [
+                    Text('Autores', style: text.headlineSmall),
+                    Text(
+                      '${content.authors.length} autores · '
+                      '${content.schools.length} escuelas',
+                      style: text.bodySmall,
+                    ),
+                  ],
+                ),
+              ),
+              FilledButton.icon(
+                style: FilledButton.styleFrom(
+                  minimumSize: const Size(0, 44),
+                  padding: const EdgeInsets.symmetric(horizontal: 14),
+                  textStyle: const TextStyle(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+                onPressed: () => startAuthorsQuiz(context),
+                icon: const Icon(Icons.bolt_rounded, size: 18),
+                label: const Text('Quiz'),
+              ),
+            ],
           ),
           const SizedBox(height: 16),
           SegmentedButton<_View>(

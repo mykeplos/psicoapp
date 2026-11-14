@@ -2,7 +2,9 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../app/theme/accent_colors.dart';
 import '../../app/theme/app_colors.dart';
+import '../../core/content/content_scope.dart';
 import '../../core/content/models.dart';
+import '../authors/author_portrait.dart';
 import 'quiz_engine.dart';
 
 /// Cuerpo de una pregunta según su tipo.
@@ -74,6 +76,11 @@ class QuestionBody extends StatelessWidget {
               );
           }
         }),
+      ),
+      QuestionType.who => _Who(
+        item: item,
+        checked: checked,
+        onTap: (i) => update(() => item.selected = i),
       ),
       QuestionType.classify => _Classify(
         item: item,
@@ -891,6 +898,90 @@ class _CategoryButton extends StatelessWidget {
   }
 }
 
+/// "¿Quién fue?": cuatro retratos para elegir al autor o autora.
+class _Who extends StatelessWidget {
+  const _Who({required this.item, required this.checked, required this.onTap});
+
+  final QuizItem item;
+  final bool checked;
+  final ValueChanged<int> onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final content = ContentScope.of(context);
+    final c = AppColors.of(context);
+    final q = item.question;
+    final ids = q.options;
+
+    Widget option(int i) {
+      final author = content.author(ids[i]);
+      final chosen = item.selected == i;
+      final mark = checked
+          ? (i == q.answer
+                ? _Mark.correct
+                : chosen
+                ? _Mark.wrong
+                : _Mark.none)
+          : chosen
+          ? _Mark.selected
+          : _Mark.none;
+      return _OptionBox(
+        mark: mark,
+        onTap: checked ? null : () => onTap(i),
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 14),
+        child: Column(
+          spacing: 8,
+          children: [
+            AuthorPortrait(author: author, size: 56),
+            Text(
+              author.name,
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w700,
+                height: 1.25,
+              ),
+            ),
+            Text(author.years, style: TextStyle(fontSize: 11, color: c.muted)),
+          ],
+        ),
+      );
+    }
+
+    final visible = [
+      for (var i = 0; i < ids.length; i++)
+        if (checked || !item.hidden.contains(i)) i,
+    ];
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: 10,
+      children: [
+        if (q.hint != null && q.hint!.isNotEmpty)
+          Text(
+            q.hint!,
+            style: TextStyle(fontSize: 14, height: 1.45, color: c.muted),
+          ),
+        for (var r = 0; r < visible.length; r += 2)
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              spacing: 10,
+              children: [
+                Expanded(child: option(visible[r])),
+                Expanded(
+                  child: r + 1 < visible.length
+                      ? option(visible[r + 1])
+                      : const SizedBox.shrink(),
+                ),
+              ],
+            ),
+          ),
+      ],
+    );
+  }
+}
+
 TextStyle? _questionStyle(TextTheme text) =>
     text.titleLarge?.copyWith(fontSize: 20, height: 1.3);
 
@@ -916,6 +1007,7 @@ String typeLabel(QuestionType t) => switch (t) {
   QuestionType.match => 'Une las parejas',
   QuestionType.fillBlank => 'Completa la frase',
   QuestionType.classify => 'Clasifica',
+  QuestionType.who => '¿Quién fue?',
 };
 
 /// Colores de la etiqueta de dificultad (1 fácil, 2 medio, 3 difícil).

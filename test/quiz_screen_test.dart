@@ -1,6 +1,9 @@
+import 'dart:math';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:psicoapp/core/content/models.dart';
+import 'package:psicoapp/features/authors/author_questions.dart';
 import 'package:psicoapp/features/quiz/quiz_engine.dart';
 import 'package:psicoapp/features/quiz/quiz_screen.dart';
 import 'package:psicoapp/features/quiz/quiz_session.dart';
@@ -26,6 +29,14 @@ void main() {
                   a.question.length + a.items.length * 40,
                 ),
               );
+        // Las preguntas "¿Quién fue?" no están en el contenido: se generan.
+        if (type == QuestionType.who) {
+          final gen = AuthorQuestionGenerator(content, random: Random(3));
+          while (question.isEmpty) {
+            final q = gen.generate(content.authors, 2);
+            if (q.type == QuestionType.who) question.add(q);
+          }
+        }
         final item = QuizItem(question.first);
         final session = QuizSession(
           kind: QuizKind.review,
