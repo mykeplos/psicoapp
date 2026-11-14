@@ -38,7 +38,20 @@ enum QuizKind {
 
   /// Repaso libre de un módulo según dificultad.
   review,
+
+  /// Repaso de las preguntas que se respondieron mal.
+  mistakes,
+
+  /// Práctica por área: unir conceptos con su definición (3 rondas).
+  areaPairs,
+
+  /// Práctica por área: 10 afirmaciones de verdadero o falso.
+  areaTrueFalse,
 }
+
+/// Clave para reconocer una pregunta (para la lista de errores).
+String questionKey(Question q) =>
+    '${q.question}|${q.clinicalCase ?? ''}|${q.type.code}';
 
 /// Una pregunta junto al módulo de donde viene.
 typedef SourcedQuestion = ({Question question, String? moduleId});

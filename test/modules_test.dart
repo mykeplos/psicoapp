@@ -24,7 +24,11 @@ void main() {
 
     expect(find.text('Entrevista clínica inicial'), findsOneWidget);
 
-    await tester.tap(find.text('Forense').first);
+    // La última coincidencia es el filtro de la lista (la primera está en
+    // la práctica por área).
+    await tester.ensureVisible(find.text('Forense').last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Forense').last);
     await tester.pumpAndSettle();
 
     expect(find.text('Psicología jurídica y forense'), findsOneWidget);

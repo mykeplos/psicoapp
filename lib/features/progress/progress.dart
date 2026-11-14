@@ -19,6 +19,29 @@ class Progress extends ChangeNotifier {
   final Set<String> _completed;
   final Map<String, FinalQuizRecord> _finalQuizzes = {};
 
+  /// Preguntas respondidas mal, por clave. Se conserva el orden de
+  /// llegada y como máximo [maxMistakes].
+  final Map<String, SourcedQuestion> _mistakes = {};
+  static const maxMistakes = 80;
+
+  // --- Errores ---
+
+  List<SourcedQuestion> get mistakes => List.unmodifiable(_mistakes.values);
+
+  /// Anota el resultado de una pregunta: si se respondió mal entra a la
+  /// lista de errores; si se respondió bien, sale.
+  void recordAnswer(Question question, String? moduleId, bool correct) {
+    final key = questionKey(question);
+    final had = _mistakes.remove(key) != null;
+    if (!correct) {
+      _mistakes[key] = (question: question, moduleId: moduleId);
+      while (_mistakes.length > maxMistakes) {
+        _mistakes.remove(_mistakes.keys.first);
+      }
+    }
+    if (had || !correct) notifyListeners();
+  }
+
   // --- Quiz final ---
 
   FinalQuizRecord? finalQuiz(Module module) => _finalQuizzes[module.id];

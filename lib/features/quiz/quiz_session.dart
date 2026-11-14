@@ -66,6 +66,93 @@ class QuizSession extends ChangeNotifier {
     );
   }
 
+  /// Repaso de errores: hasta 8 preguntas que se respondieron mal.
+  factory QuizSession.mistakes(
+    List<SourcedQuestion> mistakes, {
+    Random? random,
+  }) {
+    final r = random ?? Random();
+    final list = [...mistakes]..shuffle(r);
+    return QuizSession(
+      kind: QuizKind.mistakes,
+      title: 'Repasar mis errores',
+      difficulty: Difficulty.mixed,
+      random: r,
+      items: [
+        for (final q in list.take(8))
+          QuizItem(q.question, moduleId: q.moduleId, random: r),
+      ],
+    );
+  }
+
+  /// Práctica de un área: 3 rondas de 5 parejas concepto–definición.
+  factory QuizSession.areaPairs(
+    AreaPractice practice,
+    String areaName, {
+    Random? random,
+  }) {
+    final r = random ?? Random();
+    final pairs = ([...practice.pairs]..shuffle(r)).take(15).toList();
+    final rounds = [
+      for (var i = 0; i < pairs.length; i += 5)
+        pairs.sublist(i, min(i + 5, pairs.length)),
+    ];
+    return QuizSession(
+      kind: QuizKind.areaPairs,
+      title: 'Términos pareados · $areaName',
+      difficulty: Difficulty.medium,
+      random: r,
+      items: [
+        for (final (i, round) in rounds.indexed)
+          QuizItem(
+            Question(
+              type: QuestionType.match,
+              difficulty: 2,
+              question:
+                  'Ronda ${i + 1} de ${rounds.length}: une cada concepto '
+                  'con su definición.',
+              explanation:
+                  'Repasa las parejas que te costaron: aparecerán en otras '
+                  'rondas.',
+              pairs: [
+                for (final p in round) (left: p.term, right: p.definition),
+              ],
+            ),
+            random: r,
+          ),
+      ],
+    );
+  }
+
+  /// Práctica de un área: 10 afirmaciones de verdadero o falso.
+  factory QuizSession.areaTrueFalse(
+    AreaPractice practice,
+    String areaName, {
+    Random? random,
+  }) {
+    final r = random ?? Random();
+    final list = ([...practice.trueFalse]..shuffle(r)).take(10);
+    return QuizSession(
+      kind: QuizKind.areaTrueFalse,
+      title: 'Verdadero o falso · $areaName',
+      difficulty: Difficulty.easy,
+      random: r,
+      items: [
+        for (final t in list)
+          QuizItem(
+            Question(
+              type: QuestionType.trueFalse,
+              difficulty: 1,
+              question: t.statement,
+              explanation: t.explanation,
+              answer: t.answer,
+            ),
+            random: r,
+          ),
+      ],
+    );
+  }
+
   final QuizKind kind;
   final String title;
   final String? moduleId;
@@ -88,9 +175,20 @@ class QuizSession extends ChangeNotifier {
   List<bool> get results => List.unmodifiable(_results);
   int get correctCount => _results.where((ok) => ok).length;
 
+  /// En términos pareados se cuenta cada pareja, no cada ronda.
+  ({int correct, int total}) get pairTotals => (
+    correct: items.fold(0, (sum, i) => sum + i.correctPairs),
+    total: items.fold(0, (sum, i) => sum + i.question.pairs.length),
+  );
+
   /// Nota de 0 a 100.
-  int get score =>
-      items.isEmpty ? 0 : (correctCount * 100 / items.length).round();
+  int get score {
+    if (kind == QuizKind.areaPairs) {
+      final t = pairTotals;
+      return t.total == 0 ? 0 : (t.correct * 100 / t.total).round();
+    }
+    return items.isEmpty ? 0 : (correctCount * 100 / items.length).round();
+  }
 
   bool get canHint =>
       difficulty.allowsHints &&
