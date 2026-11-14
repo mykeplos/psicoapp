@@ -5,6 +5,7 @@ import 'package:psicoapp/app/app.dart';
 import 'package:psicoapp/app/theme/app_theme.dart';
 import 'package:psicoapp/core/content/content.dart';
 import 'package:psicoapp/core/content/content_scope.dart';
+import 'package:psicoapp/features/profile/settings.dart';
 import 'package:psicoapp/features/progress/progress.dart';
 import 'package:psicoapp/features/schedule/career.dart';
 
@@ -21,6 +22,7 @@ Future<Progress> pumpPsicoApp(
   Size size = const Size(393, 1500),
   Progress? progress,
   Career? career,
+  Settings? settings,
 }) async {
   tester.view
     ..physicalSize = size * 2.75
@@ -30,7 +32,12 @@ Future<Progress> pumpPsicoApp(
   _cached ??= await tester.runAsync(() => Content.load(rootBundle));
   final p = progress ?? Progress();
   await tester.pumpWidget(
-    PsicoApp(content: _cached!, progress: p, career: career ?? Career()),
+    PsicoApp(
+      content: _cached!,
+      progress: p,
+      career: career ?? Career(),
+      settings: settings ?? Settings(),
+    ),
   );
   await tester.pumpAndSettle();
   return p;
@@ -53,7 +60,10 @@ Widget wrapWithApp(Widget child, {Progress? progress, Career? career}) =>
         progress: progress ?? Progress(),
         child: CareerScope(
           career: career ?? Career(),
-          child: MaterialApp(theme: AppTheme.light(), home: child),
+          child: SettingsScope(
+            settings: Settings(),
+            child: MaterialApp(theme: AppTheme.light(), home: child),
+          ),
         ),
       ),
     );

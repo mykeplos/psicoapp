@@ -8,6 +8,8 @@ import '../../core/widgets/common.dart';
 import '../authors/author_portrait.dart';
 import '../authors/author_screen.dart';
 import '../modules/lesson_screen.dart';
+import '../profile/profile_screen.dart';
+import '../profile/settings.dart';
 import '../modules/module_screen.dart';
 import '../progress/heatmap.dart';
 import '../progress/progress.dart';
@@ -49,6 +51,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final content = ContentScope.of(context);
     final progress = ProgressScope.of(context);
+    final settings = SettingsScope.of(context);
     final text = Theme.of(context).textTheme;
     final c = AppColors.of(context);
     final today = progress.now();
@@ -83,7 +86,26 @@ class HomeScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(_capitalize(longDate(today)), style: text.bodySmall),
-                    Text('Hola 👋', style: text.headlineSmall),
+                    Text(
+                      settings.name.isEmpty
+                          ? 'Hola 👋'
+                          : 'Hola, ${settings.firstName}',
+                      style: text.headlineSmall,
+                    ),
+                    if (settings.name.isEmpty)
+                      GestureDetector(
+                        onTap: () => ProfileScreen.editName(context),
+                        child: Padding(
+                          padding: const EdgeInsets.only(top: 2),
+                          child: Text(
+                            '¿Cómo te llamas? Toca para escribir tu nombre',
+                            style: text.bodySmall?.copyWith(
+                              color: c.primary,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                        ),
+                      ),
                   ],
                 ),
               ),
