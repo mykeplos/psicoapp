@@ -1,0 +1,990 @@
+[
+  {
+    "id": "ec",
+    "code": "EC",
+    "title": "Entrevista clínica inicial",
+    "description": "Cómo conducir la primera entrevista: encuadre, alianza, exploración y cierre.",
+    "category": "clinica",
+    "level": "basico",
+    "lessons": [
+      {
+        "id": "ec-1",
+        "title": "Encuadre y consentimiento informado",
+        "minutes": 10,
+        "summary": "El encuadre define las condiciones del trabajo terapéutico y protege tanto al paciente como al profesional. Se establece de forma explícita desde el primer contacto.",
+        "keyPoints": [
+          "Acuerda duración, frecuencia, honorarios y política de cancelación.",
+          "Informa objetivos, procedimientos y los límites de la confidencialidad.",
+          "El consentimiento es un proceso: el paciente puede preguntar o retirarse cuando quiera."
+        ],
+        "references": [
+          "morrison",
+          "othmer"
+        ]
+      },
+      {
+        "id": "ec-2",
+        "title": "Rapport y alianza terapéutica",
+        "minutes": 12,
+        "summary": "La alianza terapéutica es uno de los predictores más consistentes del resultado. Bordin la describe a partir de tres componentes.",
+        "keyPoints": [
+          "Acuerdo en las metas del proceso.",
+          "Acuerdo en las tareas para alcanzarlas.",
+          "Vínculo de confianza, construido con escucha activa y validación."
+        ],
+        "references": [
+          "bordin",
+          "rogers57",
+          "horvath"
+        ]
+      },
+      {
+        "id": "ec-3",
+        "title": "Preguntas abiertas y cerradas",
+        "minutes": 12,
+        "summary": "Las preguntas abiertas invitan a narrar; las cerradas precisan datos. Una buena entrevista combina ambas siguiendo la técnica del embudo.",
+        "keyPoints": [
+          "Abiertas para explorar: \"¿Qué te trae por aquí?\".",
+          "Cerradas para precisar fechas, frecuencia o riesgo.",
+          "Evita preguntas sugestivas o varias preguntas a la vez."
+        ],
+        "references": [
+          "sommers",
+          "morrison"
+        ]
+      },
+      {
+        "id": "ec-4",
+        "title": "Motivo de consulta",
+        "minutes": 15,
+        "summary": "Explorar el motivo de consulta implica entender qué le pasa a la persona, desde cuándo y por qué consulta justo ahora.",
+        "keyPoints": [
+          "Distingue el motivo manifiesto del motivo latente.",
+          "Indaga inicio, curso, desencadenantes y factores que lo mantienen.",
+          "Pregunta por intentos previos de solución y sus resultados."
+        ],
+        "references": [
+          "othmer",
+          "miller"
+        ]
+      },
+      {
+        "id": "ec-5",
+        "title": "Examen mental",
+        "minutes": 14,
+        "summary": "El examen mental es una descripción estructurada del funcionamiento psíquico observado durante la entrevista.",
+        "keyPoints": [
+          "Apariencia, conducta, conciencia y orientación.",
+          "Atención, memoria, lenguaje y pensamiento (curso y contenido).",
+          "Afecto, sensopercepción, juicio e insight."
+        ],
+        "references": [
+          "othmer",
+          "sommers"
+        ]
+      },
+      {
+        "id": "ec-6",
+        "title": "Cierre de la entrevista",
+        "minutes": 11,
+        "summary": "Un buen cierre ordena lo conversado y deja claros los próximos pasos.",
+        "keyPoints": [
+          "Resume lo principal con las palabras del paciente.",
+          "Devuelve una impresión preliminar sin poner etiquetas.",
+          "Acuerda la siguiente sesión y, si corresponde, revisa riesgo antes de terminar."
+        ],
+        "references": [
+          "morrison"
+        ]
+      }
+    ],
+    "references": [
+      "morrison",
+      "othmer",
+      "sommers",
+      "bordin",
+      "rogers57",
+      "horvath",
+      "miller"
+    ],
+    "authors": [
+      "rogers",
+      "freud",
+      "annafreud",
+      "lacan",
+      "winnicott"
+    ]
+  },
+  {
+    "id": "tcc",
+    "code": "TCC",
+    "title": "Fundamentos de TCC",
+    "description": "Modelo cognitivo, pensamientos automáticos y técnicas conductuales básicas.",
+    "category": "clinica",
+    "level": "basico",
+    "lessons": [
+      {
+        "id": "tcc-1",
+        "title": "El modelo cognitivo",
+        "minutes": 12,
+        "summary": "Según el modelo de Beck, no son las situaciones las que determinan cómo nos sentimos, sino la interpretación que hacemos de ellas.",
+        "keyPoints": [
+          "Situación → pensamiento automático → emoción, conducta y fisiología.",
+          "Las creencias nucleares influyen en los pensamientos automáticos.",
+          "El objetivo es identificar y evaluar esas interpretaciones."
+        ],
+        "references": [
+          "beck79",
+          "jbeck"
+        ]
+      },
+      {
+        "id": "tcc-2",
+        "title": "Pensamientos automáticos y distorsiones",
+        "minutes": 13,
+        "summary": "Los pensamientos automáticos son rápidos, breves y suelen aceptarse como verdaderos sin cuestionarlos.",
+        "keyPoints": [
+          "Distorsiones frecuentes: catastrofización, lectura de mente, pensamiento dicotómico.",
+          "El registro de pensamientos ayuda a detectarlos en la vida diaria.",
+          "Identificar no es juzgar: se trata de observar el patrón."
+        ],
+        "references": [
+          "burns",
+          "jbeck"
+        ]
+      },
+      {
+        "id": "tcc-3",
+        "title": "Reestructuración cognitiva",
+        "minutes": 15,
+        "summary": "La reestructuración busca evaluar un pensamiento y construir alternativas más equilibradas.",
+        "keyPoints": [
+          "Examina la evidencia a favor y en contra.",
+          "Usa el diálogo socrático en lugar de intentar convencer.",
+          "Formula un pensamiento alternativo y mide el cambio en la emoción."
+        ],
+        "references": [
+          "padesky",
+          "ellis"
+        ]
+      },
+      {
+        "id": "tcc-4",
+        "title": "Técnicas conductuales",
+        "minutes": 14,
+        "summary": "Cambiar lo que hacemos también cambia cómo pensamos y sentimos.",
+        "keyPoints": [
+          "Activación conductual: programar actividades de logro y agrado.",
+          "Exposición gradual con una jerarquía de situaciones temidas.",
+          "Experimentos conductuales para poner a prueba creencias."
+        ],
+        "references": [
+          "martell",
+          "jbeck"
+        ]
+      }
+    ],
+    "references": [
+      "beck79",
+      "jbeck",
+      "ellis",
+      "burns",
+      "martell",
+      "padesky"
+    ],
+    "authors": [
+      "beck",
+      "ellis",
+      "linehan",
+      "hayes",
+      "skinner",
+      "coverjones"
+    ]
+  },
+  {
+    "id": "pb",
+    "code": "PB",
+    "title": "Psicopatología básica",
+    "description": "Sistemas de clasificación, ansiedad, depresión y evaluación de riesgo.",
+    "category": "clinica",
+    "level": "intermedio",
+    "lessons": [
+      {
+        "id": "pb-1",
+        "title": "Sistemas de clasificación",
+        "minutes": 14,
+        "summary": "Los manuales diagnósticos ofrecen un lenguaje común para describir cuadros clínicos.",
+        "keyPoints": [
+          "DSM-5-TR (APA) y CIE-11 (OMS) son los sistemas de referencia.",
+          "Existen dos enfoques: el categorial y el dimensional.",
+          "El diagnóstico describe un cuadro, no define a la persona."
+        ],
+        "references": [
+          "dsm",
+          "cie",
+          "kotov"
+        ]
+      },
+      {
+        "id": "pb-2",
+        "title": "Trastornos de ansiedad",
+        "minutes": 16,
+        "summary": "La ansiedad es adaptativa; se vuelve clínica cuando es desproporcionada y persistente, e interfiere en el funcionamiento.",
+        "keyPoints": [
+          "Este grupo incluye el TAG, el trastorno de pánico, la fobia específica y la ansiedad social.",
+          "En el TAG la preocupación excesiva dura al menos 6 meses.",
+          "La evitación mantiene la ansiedad a largo plazo."
+        ],
+        "references": [
+          "barlow",
+          "belloch"
+        ]
+      },
+      {
+        "id": "pb-3",
+        "title": "Trastornos depresivos",
+        "minutes": 16,
+        "summary": "El episodio depresivo mayor se define por un conjunto de síntomas presentes durante un periodo mínimo.",
+        "keyPoints": [
+          "Al menos 5 síntomas durante 2 semanas (DSM-5-TR).",
+          "Debe estar presente ánimo deprimido o anhedonia.",
+          "Evalúa el impacto funcional y descarta causas médicas o asociadas al consumo de sustancias."
+        ],
+        "references": [
+          "dsm",
+          "belloch"
+        ]
+      },
+      {
+        "id": "pb-4",
+        "title": "Evaluación de riesgo",
+        "minutes": 15,
+        "summary": "Evaluar el riesgo es parte de toda entrevista clínica. Preguntar de forma directa y respetuosa no aumenta el riesgo.",
+        "keyPoints": [
+          "Explora ideación, plan, acceso a medios e intentos previos.",
+          "Identifica los factores protectores y la red de apoyo.",
+          "Si hay riesgo, activa el protocolo del centro y recurre a supervisión."
+        ],
+        "references": [
+          "joiner",
+          "stanley"
+        ]
+      }
+    ],
+    "references": [
+      "dsm",
+      "cie",
+      "belloch",
+      "barlow",
+      "kotov",
+      "joiner",
+      "stanley"
+    ],
+    "authors": [
+      "freud",
+      "beck",
+      "seligman",
+      "foucault",
+      "basaglia"
+    ]
+  },
+  {
+    "id": "or",
+    "code": "OR",
+    "title": "Psicología organizacional",
+    "description": "Motivación, liderazgo, clima, selección y bienestar de las personas en el trabajo.",
+    "category": "organizacional",
+    "level": "basico",
+    "lessons": [
+      {
+        "id": "or-1",
+        "title": "Qué estudia la psicología organizacional",
+        "minutes": 10,
+        "summary": "La psicología organizacional estudia el comportamiento de las personas en el trabajo para mejorar su bienestar y el funcionamiento de la organización.",
+        "keyPoints": [
+          "Entre sus hitos fundacionales están Münsterberg (1913) y los estudios Hawthorne (1924–1932).",
+          "Se organiza en tres ejes: gestión de personas, desarrollo organizacional y salud ocupacional.",
+          "Interviene en el nivel individual, en el de los equipos y en el de la organización completa."
+        ],
+        "references": [
+          "munst13",
+          "roeth"
+        ]
+      },
+      {
+        "id": "or-2",
+        "title": "Motivación en el trabajo",
+        "minutes": 14,
+        "summary": "Las teorías clásicas explican qué mueve a las personas a esforzarse y qué las desmotiva.",
+        "keyPoints": [
+          "Maslow: necesidades jerárquicas, desde las fisiológicas hasta la autorrealización.",
+          "Herzberg: los factores higiénicos (sueldo, condiciones) evitan la insatisfacción; los motivadores (logro, reconocimiento) generan satisfacción.",
+          "McGregor: la Teoría X supone que hay que controlar a los trabajadores; la Teoría Y, que las personas buscan responsabilidad."
+        ],
+        "references": [
+          "maslow43",
+          "herzberg",
+          "mcgregor"
+        ]
+      },
+      {
+        "id": "or-3",
+        "title": "Liderazgo y clima laboral",
+        "minutes": 13,
+        "summary": "El clima es la percepción compartida del ambiente de trabajo, y el liderazgo es uno de sus principales determinantes.",
+        "keyPoints": [
+          "Lewin, Lippitt y White (1939) compararon estilos autocrático, democrático y laissez-faire.",
+          "Liderazgo transformacional (Bass, 1985): inspira, estimula y considera individualmente a cada persona.",
+          "El liderazgo transaccional se basa en el intercambio de recompensas por desempeño."
+        ],
+        "references": [
+          "lewin39",
+          "bass"
+        ]
+      },
+      {
+        "id": "or-4",
+        "title": "Selección y bienestar laboral",
+        "minutes": 13,
+        "summary": "Seleccionar bien y cuidar la salud mental laboral son dos tareas centrales del área.",
+        "keyPoints": [
+          "La secuencia es: análisis del puesto, perfil de competencias y, luego, entrevista estructurada y pruebas.",
+          "Las entrevistas estructuradas predicen mejor el desempeño que las no estructuradas (Schmidt y Hunter, 1998).",
+          "Burnout (Maslach): agotamiento emocional, despersonalización y baja realización personal."
+        ],
+        "references": [
+          "schmidt",
+          "maslach"
+        ]
+      }
+    ],
+    "references": [
+      "munst13",
+      "roeth",
+      "maslow43",
+      "herzberg",
+      "mcgregor",
+      "lewin39",
+      "bass",
+      "schmidt",
+      "maslach"
+    ],
+    "authors": [
+      "munsterberg",
+      "gilbreth",
+      "mayo",
+      "maslow",
+      "mcgregor",
+      "herzberg",
+      "schein",
+      "maslach",
+      "edmondson"
+    ]
+  },
+  {
+    "id": "fo",
+    "code": "FO",
+    "title": "Psicología jurídica y forense",
+    "description": "Rol del perito, memoria y testimonio, credibilidad del relato y evaluación de riesgo.",
+    "category": "forense",
+    "level": "intermedio",
+    "lessons": [
+      {
+        "id": "fo-1",
+        "title": "El rol del perito psicólogo",
+        "minutes": 12,
+        "summary": "La psicología jurídica aplica la psicología al ámbito legal; la forense se centra en evaluaciones periciales para los tribunales.",
+        "keyPoints": [
+          "El perito responde una pregunta del tribunal: no hace terapia.",
+          "La persona evaluada no es un paciente y la confidencialidad es limitada: debe informarse desde el inicio.",
+          "El informe pericial debe ser claro y fundado, y limitarse a la pregunta planteada."
+        ],
+        "references": [
+          "melton"
+        ]
+      },
+      {
+        "id": "fo-2",
+        "title": "Memoria y testimonio",
+        "minutes": 14,
+        "summary": "La memoria es reconstructiva: lo que se pregunta y cómo se pregunta puede cambiar lo que se recuerda.",
+        "keyPoints": [
+          "Münsterberg (1908) advirtió tempranamente sobre los errores de los testigos.",
+          "Loftus y Palmer (1974) mostraron que modificar el verbo de la pregunta alteraba la velocidad estimada del choque.",
+          "La entrevista cognitiva (Fisher y Geiselman, 1992) mejora el recuerdo sin sugestión."
+        ],
+        "references": [
+          "munst08",
+          "loftus74",
+          "fisher"
+        ]
+      },
+      {
+        "id": "fo-3",
+        "title": "Credibilidad del relato",
+        "minutes": 13,
+        "summary": "Evaluar un relato no es detectar mentiras: se analiza la calidad del testimonio con criterios explícitos.",
+        "keyPoints": [
+          "El análisis de contenido basado en criterios (CBCA) es parte del SVA (Steller y Köhnken, 1989).",
+          "No existe un detector psicológico infalible de la mentira.",
+          "En Chile, la Ley 21.057 regula la entrevista investigativa videograbada a niños, niñas y adolescentes víctimas de delitos sexuales."
+        ],
+        "references": [
+          "steller",
+          "loftus79"
+        ]
+      },
+      {
+        "id": "fo-4",
+        "title": "Psicopatía y riesgo de violencia",
+        "minutes": 13,
+        "summary": "La evaluación de riesgo busca estimar y gestionar la probabilidad de conductas violentas futuras.",
+        "keyPoints": [
+          "La PCL-R de Hare evalúa rasgos de psicopatía con 20 ítems (puntaje 0 a 40).",
+          "El HCR-20 es una guía de juicio profesional estructurado que considera factores históricos, clínicos y de gestión del riesgo.",
+          "Psicopatía y trastorno antisocial de la personalidad no son sinónimos."
+        ],
+        "references": [
+          "hare",
+          "hcr20"
+        ]
+      }
+    ],
+    "references": [
+      "munst08",
+      "loftus74",
+      "loftus79",
+      "fisher",
+      "steller",
+      "hare",
+      "hcr20",
+      "melton"
+    ],
+    "authors": [
+      "munsterberg",
+      "loftus",
+      "hare",
+      "walker",
+      "foucault"
+    ]
+  },
+  {
+    "id": "ed",
+    "code": "ED",
+    "title": "Psicología educacional",
+    "description": "Desarrollo cognitivo, aprendizaje, motivación escolar e inclusión.",
+    "category": "educacional",
+    "level": "basico",
+    "lessons": [
+      {
+        "id": "ed-1",
+        "title": "Desarrollo cognitivo según Piaget",
+        "minutes": 13,
+        "summary": "Para Piaget, el niño construye activamente su conocimiento a través de etapas cualitativamente distintas.",
+        "keyPoints": [
+          "Etapas: sensoriomotora (0–2), preoperacional (2–7), operaciones concretas (7–11) y operaciones formales (11 en adelante).",
+          "Asimilación: incorporar lo nuevo a esquemas existentes. Acomodación: modificar esos esquemas.",
+          "La equilibración regula el paso entre ambos procesos."
+        ],
+        "references": [
+          "piaget47"
+        ]
+      },
+      {
+        "id": "ed-2",
+        "title": "Vygotsky y la zona de desarrollo próximo",
+        "minutes": 12,
+        "summary": "Para Vygotsky, el aprendizaje es social: primero ocurre entre personas y luego se internaliza.",
+        "keyPoints": [
+          "Zona de desarrollo próximo: distancia entre lo que se logra solo y lo que se logra con ayuda de alguien más competente.",
+          "Andamiaje (Wood, Bruner y Ross, 1976): apoyo temporal que se retira gradualmente.",
+          "El lenguaje es la principal herramienta de mediación cultural."
+        ],
+        "references": [
+          "vygotsky78",
+          "wood76"
+        ]
+      },
+      {
+        "id": "ed-3",
+        "title": "Aprendizaje y motivación escolar",
+        "minutes": 13,
+        "summary": "Creer en la propia capacidad y sentir autonomía son claves para aprender.",
+        "keyPoints": [
+          "Autoeficacia (Bandura): confianza en la capacidad de lograr una tarea concreta.",
+          "Teoría de la autodeterminación: necesidades de autonomía, competencia y relación.",
+          "La motivación intrínseca se sostiene mejor que la extrínseca."
+        ],
+        "references": [
+          "bandura97",
+          "ryan"
+        ]
+      },
+      {
+        "id": "ed-4",
+        "title": "Inclusión y necesidades educativas especiales",
+        "minutes": 12,
+        "summary": "La psicología educacional apoya a estudiantes, docentes y familias para que todos aprendan.",
+        "keyPoints": [
+          "El modelo ecológico (Bronfenbrenner) considera el microsistema, el mesosistema, el exosistema, el macrosistema y el cronosistema.",
+          "Diseño Universal para el Aprendizaje: múltiples formas de representación, de acción y expresión, y de implicación.",
+          "En Chile, el Programa de Integración Escolar (PIE) se regula por el Decreto 170 (2009)."
+        ],
+        "references": [
+          "bronf",
+          "cast"
+        ]
+      }
+    ],
+    "references": [
+      "piaget47",
+      "vygotsky78",
+      "wood76",
+      "bandura97",
+      "ryan",
+      "bronf",
+      "cast"
+    ],
+    "authors": [
+      "piaget",
+      "vygotsky",
+      "bruner",
+      "bandura",
+      "dweck",
+      "gardner",
+      "ainsworth",
+      "kohlberg",
+      "gilligan"
+    ]
+  },
+  {
+    "id": "so",
+    "code": "SO",
+    "title": "Psicología social",
+    "description": "Conformidad, obediencia, actitudes, identidad social y psicología comunitaria.",
+    "category": "social",
+    "level": "basico",
+    "lessons": [
+      {
+        "id": "so-1",
+        "title": "Conformidad y obediencia",
+        "minutes": 14,
+        "summary": "Dos experimentos clásicos muestran el enorme poder de la situación sobre la conducta individual.",
+        "keyPoints": [
+          "Asch: en los ensayos críticos, cerca de un tercio de las respuestas siguió a la mayoría equivocada.",
+          "Milgram (1963): alrededor del 65 % de los participantes llegó a la descarga máxima.",
+          "Estos estudios impulsaron normas éticas más estrictas para investigar con personas."
+        ],
+        "references": [
+          "asch",
+          "milgram"
+        ]
+      },
+      {
+        "id": "so-2",
+        "title": "Actitudes y disonancia cognitiva",
+        "minutes": 12,
+        "summary": "Cuando lo que hacemos contradice lo que pensamos, sentimos incomodidad y buscamos reducirla.",
+        "keyPoints": [
+          "Festinger formuló la teoría de la disonancia cognitiva en 1957.",
+          "Festinger y Carlsmith (1959): quienes recibieron 1 dólar valoraron mejor una tarea aburrida que quienes recibieron 20.",
+          "La disonancia se reduce cambiando la conducta o la creencia, o bien agregando justificaciones."
+        ],
+        "references": [
+          "festinger",
+          "festcarl"
+        ]
+      },
+      {
+        "id": "so-3",
+        "title": "Identidad social y prejuicio",
+        "minutes": 13,
+        "summary": "Nos definimos en parte por los grupos a los que pertenecemos, y eso influye en cómo tratamos a otros grupos.",
+        "keyPoints": [
+          "Paradigma del grupo mínimo: basta una categorización arbitraria para favorecer al propio grupo.",
+          "Tajfel y Turner formularon la teoría de la identidad social en 1979.",
+          "Hipótesis del contacto (Allport, 1954): el contacto reduce el prejuicio si hay igual estatus, metas comunes, cooperación y apoyo institucional."
+        ],
+        "references": [
+          "tajfel",
+          "allport"
+        ]
+      },
+      {
+        "id": "so-4",
+        "title": "Psicología comunitaria y latinoamericana",
+        "minutes": 12,
+        "summary": "En América Latina surgió una psicología social comprometida con la transformación de las condiciones de vida.",
+        "keyPoints": [
+          "Martín-Baró propuso una psicología de la liberación desde El Salvador.",
+          "Maritza Montero sistematizó la psicología comunitaria en torno a la participación y el fortalecimiento.",
+          "La investigación-acción (Lewin) une el conocimiento y la intervención."
+        ],
+        "references": [
+          "martinbaro",
+          "montero"
+        ]
+      }
+    ],
+    "references": [
+      "asch",
+      "milgram",
+      "festinger",
+      "festcarl",
+      "tajfel",
+      "allport",
+      "martinbaro",
+      "montero"
+    ],
+    "authors": [
+      "lewin",
+      "asch",
+      "milgram",
+      "festinger",
+      "tajfel",
+      "moscovici",
+      "sherif",
+      "mclark",
+      "martinbaro",
+      "montero"
+    ]
+  },
+  {
+    "id": "si",
+    "code": "SI",
+    "title": "Enfoque sistémico",
+    "description": "Pensamiento sistémico, comunicación humana, terapia familiar estructural y ciclo vital.",
+    "category": "sistemica",
+    "level": "intermedio",
+    "lessons": [
+      {
+        "id": "si-1",
+        "title": "Pensamiento sistémico",
+        "minutes": 12,
+        "summary": "El enfoque sistémico mira a la persona dentro de sus relaciones: el todo es más que la suma de las partes.",
+        "keyPoints": [
+          "Teoría general de sistemas: von Bertalanffy (1968).",
+          "Causalidad circular: cada conducta es causa y efecto de otras.",
+          "Retroalimentación y homeostasis: los sistemas tienden a mantener su equilibrio."
+        ],
+        "references": [
+          "bertalanffy",
+          "bateson72"
+        ]
+      },
+      {
+        "id": "si-2",
+        "title": "Comunicación humana",
+        "minutes": 13,
+        "summary": "El grupo de Palo Alto estudió cómo la comunicación organiza las relaciones.",
+        "keyPoints": [
+          "Axiomas de Watzlawick, Beavin y Jackson (1967): la imposibilidad de no comunicar; los niveles de contenido y relación; la puntuación de la secuencia; la comunicación digital y analógica, y la interacción simétrica o complementaria.",
+          "Doble vínculo (Bateson et al., 1956): mensajes contradictorios de los que no es posible salir.",
+          "El síntoma puede entenderse como una forma de comunicación."
+        ],
+        "references": [
+          "watz",
+          "bateson56"
+        ]
+      },
+      {
+        "id": "si-3",
+        "title": "Enfoque estructural",
+        "minutes": 13,
+        "summary": "Minuchin describe a la familia por su estructura: subsistemas, límites y jerarquía.",
+        "keyPoints": [
+          "Subsistemas: conyugal, parental y fraterno.",
+          "Los límites pueden ser difusos (aglutinamiento), rígidos (desligamiento) o claros.",
+          "El genograma representa gráficamente al menos tres generaciones."
+        ],
+        "references": [
+          "minuchin",
+          "mcgoldrick"
+        ]
+      },
+      {
+        "id": "si-4",
+        "title": "Ciclo vital y técnicas",
+        "minutes": 12,
+        "summary": "Las familias atraviesan transiciones previsibles que pueden generar crisis normativas.",
+        "keyPoints": [
+          "Ciclo vital familiar (Carter y McGoldrick): de la pareja a la vejez.",
+          "Preguntas circulares, hipotetización y neutralidad (escuela de Milán, 1980).",
+          "El reencuadre le da un nuevo significado a la misma conducta."
+        ],
+        "references": [
+          "carter",
+          "milan"
+        ]
+      }
+    ],
+    "references": [
+      "bertalanffy",
+      "bateson56",
+      "bateson72",
+      "watz",
+      "minuchin",
+      "milan",
+      "mcgoldrick",
+      "carter"
+    ],
+    "authors": [
+      "bateson",
+      "watzlawick",
+      "satir",
+      "minuchin",
+      "selvini",
+      "berg",
+      "white",
+      "maturana",
+      "varela"
+    ]
+  },
+  {
+    "id": "ev",
+    "code": "EV",
+    "title": "Evaluación y tests",
+    "description": "Proceso de evaluación, psicometría básica e instrumentos más usados.",
+    "category": "transversal",
+    "level": "intermedio",
+    "lessons": [
+      {
+        "id": "ev-1",
+        "title": "El proceso de evaluación",
+        "minutes": 12,
+        "summary": "Evaluar es responder una pregunta concreta con información de varias fuentes.",
+        "keyPoints": [
+          "El proceso parte de la pregunta de derivación.",
+          "Formula hipótesis y elige instrumentos en función de ellas.",
+          "Integra entrevista, observación y tests."
+        ],
+        "references": [
+          "fb",
+          "groth"
+        ]
+      },
+      {
+        "id": "ev-2",
+        "title": "Psicometría básica",
+        "minutes": 16,
+        "summary": "Un test es útil solo si es confiable y válido para la población en que se usa.",
+        "keyPoints": [
+          "Confiabilidad: test-retest y consistencia interna (alfa de Cronbach).",
+          "Validez: de contenido, de criterio y de constructo.",
+          "Usa baremos adaptados a la población local."
+        ],
+        "references": [
+          "cronbach",
+          "standards",
+          "anastasi"
+        ]
+      },
+      {
+        "id": "ev-3",
+        "title": "Escalas de inteligencia",
+        "minutes": 14,
+        "summary": "Las escalas Wechsler son las más utilizadas para evaluar el funcionamiento intelectual.",
+        "keyPoints": [
+          "WAIS para adultos y WISC para niños y adolescentes.",
+          "El CI tiene media 100 y desviación estándar 15.",
+          "Interpreta los índices y el perfil, no solo el puntaje total."
+        ],
+        "references": [
+          "wais",
+          "groth"
+        ]
+      },
+      {
+        "id": "ev-4",
+        "title": "Instrumentos de autoinforme",
+        "minutes": 12,
+        "summary": "Los cuestionarios son rápidos y estandarizados, pero dependen de lo que la persona reporta.",
+        "keyPoints": [
+          "Por ejemplo, los inventarios de depresión y de ansiedad.",
+          "Sesgos posibles: deseabilidad social y aquiescencia.",
+          "Por sí solos, nunca bastan para diagnosticar."
+        ],
+        "references": [
+          "anastasi",
+          "fb"
+        ]
+      }
+    ],
+    "references": [
+      "anastasi",
+      "fb",
+      "groth",
+      "cronbach",
+      "standards",
+      "wais"
+    ],
+    "authors": [
+      "wundt",
+      "james",
+      "gardner",
+      "luria"
+    ]
+  },
+  {
+    "id": "ri",
+    "code": "RI",
+    "title": "Redacción de informes",
+    "description": "Estructura, lenguaje e integración de resultados en informes psicológicos.",
+    "category": "transversal",
+    "level": "basico",
+    "lessons": [
+      {
+        "id": "ri-1",
+        "title": "Estructura del informe",
+        "minutes": 12,
+        "summary": "Un informe claro sigue un orden predecible para quien lo lee.",
+        "keyPoints": [
+          "Identificación y motivo de evaluación.",
+          "Instrumentos y procedimiento.",
+          "Resultados, conclusiones y recomendaciones."
+        ],
+        "references": [
+          "lichten",
+          "apa7"
+        ]
+      },
+      {
+        "id": "ri-2",
+        "title": "Lenguaje claro y ético",
+        "minutes": 12,
+        "summary": "El informe lo leerán personas sin formación en psicología: escribe pensando en ellas.",
+        "keyPoints": [
+          "Evita jerga innecesaria.",
+          "Describe conductas observables antes que etiquetas.",
+          "Incluye solo la información pertinente al motivo de evaluación."
+        ],
+        "references": [
+          "groth06",
+          "lichten"
+        ]
+      },
+      {
+        "id": "ri-3",
+        "title": "Integración de resultados",
+        "minutes": 14,
+        "summary": "Integrar es mucho más que listar puntajes: es responder la pregunta de derivación.",
+        "keyPoints": [
+          "Triangula la información de la entrevista, la observación y los tests.",
+          "Explica las discrepancias entre fuentes.",
+          "Cada conclusión debe apoyarse en datos."
+        ],
+        "references": [
+          "groth",
+          "lichten"
+        ]
+      },
+      {
+        "id": "ri-4",
+        "title": "Devolución de resultados",
+        "minutes": 10,
+        "summary": "La devolución es parte de la evaluación y debe adaptarse a quien la recibe.",
+        "keyPoints": [
+          "Prepara los mensajes principales antes de la sesión.",
+          "Usa ejemplos concretos y verifica que se haya comprendido.",
+          "Cierra con recomendaciones concretas y aplicables."
+        ],
+        "references": [
+          "finn"
+        ]
+      }
+    ],
+    "references": [
+      "lichten",
+      "finn",
+      "groth06",
+      "groth",
+      "apa7"
+    ],
+    "authors": [
+      "luria"
+    ]
+  },
+  {
+    "id": "et",
+    "code": "ÉT",
+    "title": "Ética y secreto profesional",
+    "description": "Principios éticos, confidencialidad, relaciones duales y competencia.",
+    "category": "transversal",
+    "level": "basico",
+    "lessons": [
+      {
+        "id": "et-1",
+        "title": "Principios éticos",
+        "minutes": 10,
+        "summary": "Los códigos de ética orientan decisiones en situaciones complejas.",
+        "keyPoints": [
+          "Beneficencia y no maleficencia.",
+          "Respeto por la autonomía y la dignidad de las personas.",
+          "Justicia, fidelidad y responsabilidad profesional."
+        ],
+        "references": [
+          "beauchamp",
+          "kitchener"
+        ]
+      },
+      {
+        "id": "et-2",
+        "title": "Secreto profesional y sus límites",
+        "minutes": 14,
+        "summary": "La confidencialidad es la base de la confianza, pero tiene límites que el paciente debe conocer desde el inicio.",
+        "keyPoints": [
+          "Riesgo grave para la persona o para terceros.",
+          "Situaciones de vulneración de derechos de niños, niñas y adolescentes.",
+          "Requerimientos legales según la normativa y el código de ética vigentes."
+        ],
+        "references": [
+          "apaeth",
+          "colegio"
+        ]
+      },
+      {
+        "id": "et-3",
+        "title": "Relaciones duales",
+        "minutes": 12,
+        "summary": "Una relación dual ocurre cuando el profesional tiene, además, otro vínculo con el paciente.",
+        "keyPoints": [
+          "Estas relaciones pueden afectar la objetividad y dañar al paciente.",
+          "Evita atender a familiares, amigos o personas con quienes tienes otro rol.",
+          "Si tienes dudas, llévalas a supervisión."
+        ],
+        "references": [
+          "pope",
+          "koocher"
+        ]
+      },
+      {
+        "id": "et-4",
+        "title": "Competencia y supervisión",
+        "minutes": 12,
+        "summary": "Trabajar dentro de la propia competencia es una obligación ética.",
+        "keyPoints": [
+          "Deriva cuando el caso supera tu formación.",
+          "La supervisión es parte del aprendizaje continuo.",
+          "El autocuidado protege la calidad de la atención."
+        ],
+        "references": [
+          "koocher",
+          "apaeth"
+        ]
+      }
+    ],
+    "references": [
+      "apaeth",
+      "colegio",
+      "beauchamp",
+      "pope",
+      "kitchener",
+      "koocher"
+    ],
+    "authors": [
+      "foucault",
+      "basaglia",
+      "gilligan"
+    ]
+  }
+]

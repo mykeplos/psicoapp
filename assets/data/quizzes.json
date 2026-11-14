@@ -1,0 +1,4384 @@
+{
+  "ec": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Una adolescente llega a su primera sesión y dice: \"Mi mamá me obligó a venir\".",
+      "question": "¿Qué intervención abre mejor la exploración?",
+      "options": [
+        "\"¿Crees que tu mamá tiene razón?\"",
+        "\"¿Qué crees que le preocupa a tu mamá?\"",
+        "\"¿Te sientes deprimida?\"",
+        "\"¿Desde cuándo tienes problemas?\""
+      ],
+      "answer": 1,
+      "explanation": "Es abierta, no enjuicia y conecta la demanda de la madre con la perspectiva de la paciente."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena los momentos de una primera entrevista.",
+      "items": [
+        "Presentación y encuadre",
+        "Consentimiento informado y límites de la confidencialidad",
+        "Exploración del motivo de consulta",
+        "Historia y examen mental",
+        "Síntesis y acuerdo de próximos pasos"
+      ],
+      "explanation": "Primero se establece el marco de trabajo, luego se explora y al final se ordena lo conversado."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada componente de la alianza (Bordin) con su definición.",
+      "pairs": [
+        [
+          "Metas",
+          "Acuerdo sobre lo que se quiere lograr"
+        ],
+        [
+          "Tareas",
+          "Acuerdo sobre cómo se va a trabajar"
+        ],
+        [
+          "Vínculo",
+          "Confianza y aprecio mutuos"
+        ]
+      ],
+      "explanation": "Bordin (1979) define la alianza como el acuerdo en metas y tareas, sumado a un vínculo afectivo."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Hacer varias preguntas seguidas en una misma intervención ayuda a obtener más información.",
+      "answer": false,
+      "explanation": "Las preguntas múltiples confunden y el paciente suele responder solo la última."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Cuáles son áreas del examen mental?",
+      "options": [
+        "Orientación",
+        "Afecto",
+        "Honorarios",
+        "Juicio e insight",
+        "Genograma"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Los honorarios son parte del encuadre, y el genograma es una herramienta para explorar la historia familiar."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La técnica del ___ avanza de preguntas abiertas y generales a preguntas cerradas y específicas.",
+      "options": [
+        "embudo",
+        "espejo",
+        "eco",
+        "silencio"
+      ],
+      "answer": 0,
+      "explanation": "La técnica del embudo parte de lo general y avanza hacia lo específico."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "Clasifica cada pregunta como abierta o cerrada.",
+      "items": [
+        [
+          "¿Qué te trae por aquí?",
+          0
+        ],
+        [
+          "¿Duermes bien?",
+          1
+        ],
+        [
+          "¿Cómo ha sido este último tiempo para ti?",
+          0
+        ],
+        [
+          "¿Cuántas horas duermes?",
+          1
+        ],
+        [
+          "¿Qué pasó después?",
+          0
+        ]
+      ],
+      "categories": [
+        "Abierta",
+        "Cerrada"
+      ],
+      "explanation": "Las preguntas abiertas invitan a narrar; las cerradas buscan precisar un dato."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "El silencio del entrevistador siempre debe evitarse porque incomoda al paciente.",
+      "answer": false,
+      "explanation": "Un silencio bien usado da espacio para elaborar y profundizar."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué distingue al motivo latente del manifiesto?",
+      "options": [
+        "El latente es lo que el paciente dice explícitamente",
+        "El latente es la razón de fondo, a veces no consciente",
+        "El latente siempre es un diagnóstico",
+        "No hay diferencia entre ambos"
+      ],
+      "answer": 1,
+      "explanation": "El motivo manifiesto es lo que se dice explícitamente; el latente, lo que subyace a esa demanda."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Rogers planteó que la empatía, la congruencia y la aceptación positiva ___ son condiciones del cambio terapéutico.",
+      "options": [
+        "incondicional",
+        "condicionada",
+        "parcial",
+        "directiva"
+      ],
+      "answer": 0,
+      "explanation": "Rogers expuso estas condiciones en su trabajo de 1957."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "A mitad de la primera sesión, un paciente comenta que a veces piensa que \"sería mejor no despertar\".",
+      "question": "¿Qué corresponde hacer?",
+      "options": [
+        "Seguir con el motivo de consulta y dejarlo para otra sesión",
+        "Explorar directamente la ideación y evaluar el riesgo",
+        "Cambiar de tema para no angustiarlo",
+        "Derivar sin preguntar más"
+      ],
+      "answer": 1,
+      "explanation": "Cualquier mención de ideación suicida debe explorarse en el momento."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "El encuadre incluye acordar horarios, honorarios y política de cancelación.",
+      "answer": true,
+      "explanation": "Todos estos elementos forman parte del contrato terapéutico."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La primera entrevista suele comenzar con preguntas ___ para que la persona relate con libertad.",
+      "options": [
+        "abiertas",
+        "cerradas",
+        "dobles",
+        "sugestivas"
+      ],
+      "answer": 0,
+      "explanation": "Después se precisan los detalles con preguntas cerradas."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué recurso consiste en devolver con otras palabras lo que dijo el paciente?",
+      "options": [
+        "Paráfrasis",
+        "Confrontación",
+        "Interpretación",
+        "Señalamiento"
+      ],
+      "answer": 0,
+      "explanation": "La paráfrasis muestra escucha y permite verificar lo entendido."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Encuadre o examen mental?",
+      "items": [
+        [
+          "Duración de las sesiones",
+          0
+        ],
+        [
+          "Orientación en tiempo y espacio",
+          1
+        ],
+        [
+          "Honorarios",
+          0
+        ],
+        [
+          "Curso del pensamiento",
+          1
+        ],
+        [
+          "Política de inasistencias",
+          0
+        ],
+        [
+          "Juicio de realidad",
+          1
+        ]
+      ],
+      "categories": [
+        "Encuadre",
+        "Examen mental"
+      ],
+      "explanation": "El encuadre ordena la relación; el examen mental describe el funcionamiento psíquico."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "Un paciente habla sin parar, salta de un tema a otro por asociaciones sonoras y apenas puedes seguirlo.",
+      "question": "¿Qué alteración del curso del pensamiento presenta?",
+      "options": [
+        "Fuga de ideas",
+        "Bloqueo del pensamiento",
+        "Pensamiento circunstancial",
+        "Perseveración"
+      ],
+      "answer": 0,
+      "explanation": "La fuga de ideas es típica de los episodios maníacos."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena estas preguntas según la técnica del embudo, de la más abierta a la más cerrada.",
+      "items": [
+        "¿Qué te trae por aquí?",
+        "¿Cómo ha sido tu sueño este último tiempo?",
+        "¿Te cuesta más quedarte dormido o despiertas en la noche?",
+        "¿A qué hora despertaste hoy?"
+      ],
+      "explanation": "Las preguntas avanzan de lo general a lo específico."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "La alianza terapéutica se empieza a construir desde la primera sesión.",
+      "answer": true,
+      "explanation": "La alianza temprana es uno de los mejores predictores del resultado."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La escucha ___ implica atender tanto al contenido como a la emoción de lo que dice la persona.",
+      "options": [
+        "activa",
+        "pasiva",
+        "selectiva",
+        "directiva"
+      ],
+      "answer": 0,
+      "explanation": "La escucha activa se expresa mediante gestos, paráfrasis y reflejos."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Cuál es el objetivo principal del rapport?",
+      "options": [
+        "Crear un clima de confianza que facilite la conversación",
+        "Llegar rápido a un diagnóstico",
+        "Dar consejos desde la primera sesión",
+        "Evaluar la inteligencia"
+      ],
+      "answer": 0,
+      "explanation": "Sin confianza, la persona no comparte lo importante."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Qué conviene explorar al indagar el motivo de consulta?",
+      "options": [
+        "Desde cuándo ocurre",
+        "Qué lo desencadena o lo empeora",
+        "Qué ha intentado para resolverlo",
+        "Su signo zodiacal",
+        "Su preferencia política"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Conviene explorar el inicio, el curso, los factores asociados y los intentos previos de solución."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Una paciente llega con ropa sucia, el pelo desordenado y responde con lentitud.",
+      "question": "¿En qué área del examen mental registras su vestimenta?",
+      "options": [
+        "Apariencia",
+        "Afecto",
+        "Juicio",
+        "Curso del pensamiento"
+      ],
+      "answer": 0,
+      "explanation": "La vestimenta se registra en apariencia; la lentitud al responder, en conducta o curso del pensamiento."
+    },
+    {
+      "type": "classify",
+      "difficulty": 3,
+      "question": "¿Signo o síntoma?",
+      "items": [
+        [
+          "Temblor de manos visible",
+          0
+        ],
+        [
+          "Siente que el corazón se le acelera",
+          1
+        ],
+        [
+          "Habla muy rápido",
+          0
+        ],
+        [
+          "Tiene ideas de culpa",
+          1
+        ],
+        [
+          "Llora durante la sesión",
+          0
+        ],
+        [
+          "Dice que no disfruta nada",
+          1
+        ]
+      ],
+      "categories": [
+        "Signo (lo observa quien entrevista)",
+        "Síntoma (lo relata la persona)"
+      ],
+      "explanation": "Los signos los observa quien entrevista; los síntomas los relata la persona."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "En el examen mental, el insight se refiere a:",
+      "options": [
+        "La conciencia que tiene la persona de su propia condición",
+        "La capacidad de atención",
+        "La orientación en el tiempo",
+        "La velocidad del pensamiento"
+      ],
+      "answer": 0,
+      "explanation": "El insight puede ser total, parcial o nulo."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada técnica de entrevista con su ejemplo.",
+      "pairs": [
+        [
+          "Clarificación",
+          "\"¿A qué te refieres con que te sientes mal?\""
+        ],
+        [
+          "Confrontación",
+          "\"Dices que estás bien, pero lloras al hablar de él\""
+        ],
+        [
+          "Resumen",
+          "\"Hoy hablamos de tu trabajo y de tu pareja\""
+        ],
+        [
+          "Reflejo de sentimiento",
+          "\"Pareces muy triste al contarlo\""
+        ]
+      ],
+      "explanation": "Cada técnica cumple una función distinta en la conversación."
+    }
+  ],
+  "tcc": [
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena el modelo ABC de Albert Ellis.",
+      "items": [
+        "A: acontecimiento activador",
+        "B: creencia sobre el acontecimiento",
+        "C: consecuencia emocional y conductual"
+      ],
+      "explanation": "Para Ellis, la consecuencia (C) depende de la creencia (B) y no solo del acontecimiento (A)."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada distorsión cognitiva con su ejemplo.",
+      "pairs": [
+        [
+          "Catastrofización",
+          "\"Si repruebo, mi vida se arruina\""
+        ],
+        [
+          "Lectura de mente",
+          "\"Seguro piensan que soy incompetente\""
+        ],
+        [
+          "Pensamiento dicotómico",
+          "\"O lo hago perfecto o soy un fracaso\""
+        ],
+        [
+          "Personalización",
+          "\"Mi amiga está seria por algo que hice yo\""
+        ]
+      ],
+      "explanation": "Reconocer el tipo de distorsión ayuda a elegir la pregunta para evaluarla."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "En el diálogo socrático el terapeuta busca convencer al paciente de que su pensamiento es erróneo.",
+      "answer": false,
+      "explanation": "Busca que el paciente descubra y evalúe sus propias ideas (descubrimiento guiado)."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Un paciente con depresión dejó de salir, de ver a sus amigos y de hacer deporte.",
+      "question": "¿Con qué técnica conviene empezar?",
+      "options": [
+        "Activación conductual",
+        "Exposición en imaginación",
+        "Asociación libre",
+        "Relajación muscular progresiva"
+      ],
+      "answer": 0,
+      "explanation": "La activación conductual programa actividades de logro y agrado para romper el círculo de inactividad."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La exposición gradual se organiza con una ___ de situaciones temidas, de menor a mayor ansiedad.",
+      "options": [
+        "jerarquía",
+        "lista de refuerzos",
+        "línea de vida",
+        "escala Likert"
+      ],
+      "answer": 0,
+      "explanation": "La jerarquía permite avanzar paso a paso."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Qué preguntas sirven para evaluar un pensamiento automático?",
+      "options": [
+        "¿Qué datos apoyan esta idea?",
+        "¿Qué datos no la apoyan?",
+        "¿Por qué siempre te pasa esto a ti?",
+        "¿Cómo lo vería un amigo?",
+        "¿Quién tiene la culpa?"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Las preguntas útiles buscan evidencia y perspectivas alternativas; las demás refuerzan la distorsión."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "Clasifica cada técnica como cognitiva o conductual.",
+      "items": [
+        [
+          "Registro de pensamientos",
+          0
+        ],
+        [
+          "Activación conductual",
+          1
+        ],
+        [
+          "Diálogo socrático",
+          0
+        ],
+        [
+          "Exposición gradual",
+          1
+        ],
+        [
+          "Reestructuración cognitiva",
+          0
+        ],
+        [
+          "Entrenamiento en relajación",
+          1
+        ]
+      ],
+      "categories": [
+        "Cognitiva",
+        "Conductual"
+      ],
+      "explanation": "La TCC combina ambos tipos de técnicas."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Según Beck, la tríada cognitiva de la depresión es una visión negativa de uno mismo, del mundo y del futuro.",
+      "answer": true,
+      "explanation": "Así la describieron Beck y sus colaboradores en 1979."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "La técnica de la \"flecha descendente\" sirve para:",
+      "options": [
+        "Identificar la creencia nuclear detrás de un pensamiento",
+        "Programar actividades agradables",
+        "Medir la ansiedad",
+        "Relajar al paciente"
+      ],
+      "answer": 0,
+      "explanation": "Consiste en preguntar sucesivamente \"¿y qué significaría eso?\" hasta llegar a la creencia nuclear."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "En la TREC, Ellis llama creencias ___ a las exigencias absolutas como \"debo\" o \"tengo que\".",
+      "options": [
+        "irracionales",
+        "nucleares",
+        "intermedias",
+        "automáticas"
+      ],
+      "answer": 0,
+      "explanation": "Ellis las contrapone a las creencias racionales o preferenciales."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada terapia con su autor o autora.",
+      "pairs": [
+        [
+          "DBT",
+          "Marsha Linehan"
+        ],
+        [
+          "ACT",
+          "Steven C. Hayes"
+        ],
+        [
+          "Terapia cognitiva",
+          "Aaron T. Beck"
+        ],
+        [
+          "TREC",
+          "Albert Ellis"
+        ]
+      ],
+      "explanation": "DBT y ACT se consideran terapias de tercera generación."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "La TCC suele ser estructurada, con objetivos claros y tareas entre sesiones.",
+      "answer": true,
+      "explanation": "La estructura es una de sus características distintivas."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Los pensamientos que aparecen rápido y sin esfuerzo se llaman pensamientos ___.",
+      "options": [
+        "automáticos",
+        "nucleares",
+        "racionales",
+        "alternativos"
+      ],
+      "answer": 0,
+      "explanation": "Beck los describió como breves y aceptados sin cuestionamiento."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "En el modelo de Ellis, la \"D\" que sigue al ABC corresponde a:",
+      "options": [
+        "Debate de las creencias",
+        "Depresión",
+        "Deseo",
+        "Distracción"
+      ],
+      "answer": 0,
+      "explanation": "A continuación viene la \"E\": el nuevo efecto o filosofía eficaz."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Creencia nuclear o pensamiento automático?",
+      "items": [
+        [
+          "\"Soy incapaz\"",
+          0
+        ],
+        [
+          "\"Me va a ir mal en esta prueba\"",
+          1
+        ],
+        [
+          "\"Nadie me quiere\"",
+          0
+        ],
+        [
+          "\"Seguro se está riendo de mí\"",
+          1
+        ],
+        [
+          "\"El mundo es peligroso\"",
+          0
+        ]
+      ],
+      "categories": [
+        "Nuclear",
+        "Automático"
+      ],
+      "explanation": "Las creencias nucleares son globales y estables; los pensamientos automáticos, situacionales."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "Una paciente con fobia a los ascensores sube a uno con su terapeuta y se queda hasta que la ansiedad baja, sin escapar.",
+      "question": "¿Qué técnica y qué principio se aplican?",
+      "options": [
+        "Exposición con prevención de respuesta; habituación",
+        "Desensibilización sistemática; inhibición recíproca",
+        "Reestructuración cognitiva; debate",
+        "Activación conductual; refuerzo positivo"
+      ],
+      "answer": 0,
+      "explanation": "Es una exposición sin escape en la que la ansiedad baja por habituación; la desensibilización de Wolpe, en cambio, combina relajación con una jerarquía, generalmente en imaginación."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada distorsión con su ejemplo.",
+      "pairs": [
+        [
+          "Filtro mental",
+          "Solo recuerda el único comentario negativo de su evaluación"
+        ],
+        [
+          "Descalificar lo positivo",
+          "\"Aprobé, pero fue pura suerte\""
+        ],
+        [
+          "Razonamiento emocional",
+          "\"Me siento inútil, así que debo serlo\""
+        ],
+        [
+          "Etiquetado",
+          "\"Soy un fracasado\""
+        ]
+      ],
+      "explanation": "Burns (1980) popularizó este listado."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "En la TCC, las tareas entre sesiones son opcionales y casi no se usan.",
+      "answer": false,
+      "explanation": "Son centrales: permiten practicar y generalizar lo aprendido."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La técnica que expone gradualmente a lo temido mientras se practica relajación se llama desensibilización ___.",
+      "options": [
+        "sistemática",
+        "gradual",
+        "cognitiva",
+        "progresiva"
+      ],
+      "answer": 0,
+      "explanation": "Fue desarrollada por Joseph Wolpe."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Quién desarrolló la desensibilización sistemática?",
+      "options": [
+        "Joseph Wolpe",
+        "Aaron T. Beck",
+        "Albert Ellis",
+        "Carl Rogers"
+      ],
+      "answer": 0,
+      "explanation": "La técnica se basa en el principio de inhibición recíproca."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Terapia de tercera generación o cognitiva clásica?",
+      "items": [
+        [
+          "ACT",
+          0
+        ],
+        [
+          "Terapia cognitiva de Beck",
+          1
+        ],
+        [
+          "DBT",
+          0
+        ],
+        [
+          "TREC",
+          1
+        ],
+        [
+          "Terapia cognitiva basada en mindfulness",
+          0
+        ]
+      ],
+      "categories": [
+        "Tercera generación",
+        "Cognitiva clásica"
+      ],
+      "explanation": "Las de tercera generación enfatizan la aceptación y el contexto."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Una estudiante piensa: \"Si no me saco un 7, soy una fracasada\".",
+      "question": "¿Qué distorsión predomina?",
+      "options": [
+        "Pensamiento dicotómico",
+        "Personalización",
+        "Lectura de mente",
+        "Filtro mental"
+      ],
+      "answer": 0,
+      "explanation": "La estudiante solo ve dos opciones extremas: todo o nada."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "En ACT, la defusión cognitiva busca:",
+      "options": [
+        "Tomar distancia de los pensamientos sin intentar cambiarlos",
+        "Eliminar los pensamientos negativos",
+        "Reemplazarlos por pensamientos positivos",
+        "Descubrir su origen en la infancia"
+      ],
+      "answer": 0,
+      "explanation": "Se trata de ver el pensamiento como un pensamiento, no como un hecho."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Qué columnas incluye un registro de pensamientos típico?",
+      "options": [
+        "Situación",
+        "Emoción y su intensidad",
+        "Pensamiento automático",
+        "Respuesta alternativa",
+        "Diagnóstico según el DSM"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "El diagnóstico según el DSM no forma parte del registro de pensamientos."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena los pasos del entrenamiento en solución de problemas.",
+      "items": [
+        "Definir el problema",
+        "Generar alternativas",
+        "Evaluar y elegir una solución",
+        "Aplicarla y revisar el resultado"
+      ],
+      "explanation": "Esta secuencia corresponde al modelo de D’Zurilla y Goldfried."
+    }
+  ],
+  "pb": [
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada trastorno de ansiedad con su rasgo central.",
+      "pairs": [
+        [
+          "Ansiedad generalizada",
+          "Preocupación excesiva y difícil de controlar"
+        ],
+        [
+          "Trastorno de pánico",
+          "Crisis de angustia inesperadas y recurrentes"
+        ],
+        [
+          "Fobia específica",
+          "Miedo intenso a un objeto o situación concreta"
+        ],
+        [
+          "Ansiedad social",
+          "Miedo a ser evaluado negativamente por otros"
+        ]
+      ],
+      "explanation": "Diferenciar el foco del miedo orienta el diagnóstico."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Preguntar directamente por ideación suicida aumenta el riesgo.",
+      "answer": false,
+      "explanation": "La evidencia indica que preguntar no induce la conducta y permite intervenir a tiempo."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "Según el DSM-5-TR, ¿qué se requiere para diagnosticar un episodio depresivo mayor?",
+      "options": [
+        "Al menos 5 síntomas",
+        "Duración mínima de 2 semanas",
+        "Ánimo deprimido o anhedonia entre los síntomas",
+        "Presencia de alucinaciones",
+        "Antecedentes familiares"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Las alucinaciones y los antecedentes familiares no son criterios necesarios."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "En el trastorno de ansiedad generalizada la preocupación excesiva debe durar al menos ___.",
+      "options": [
+        "6 meses",
+        "2 semanas",
+        "1 mes",
+        "2 años"
+      ],
+      "answer": 0,
+      "explanation": "Es el criterio temporal que establece el DSM-5-TR."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena los pasos de una secuencia sugerida para evaluar el riesgo suicida.",
+      "items": [
+        "Preguntar directamente por ideación",
+        "Explorar plan y acceso a medios",
+        "Indagar intentos previos",
+        "Identificar factores protectores",
+        "Acordar un plan de seguridad"
+      ],
+      "explanation": "Se avanza de la ideación a la planificación y se cierra con un plan de seguridad (Stanley y Brown, 2012)."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "El enfoque dimensional entiende los síntomas como:",
+      "options": [
+        "Presencia o ausencia de un trastorno",
+        "Un continuo de intensidad",
+        "Fenómenos exclusivamente biológicos",
+        "Rasgos de personalidad fijos"
+      ],
+      "answer": 1,
+      "explanation": "Modelos como HiTOP (Kotov et al., 2017) describen la psicopatología en dimensiones continuas."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "Clasifica cada síntoma como propio de la ansiedad o de la depresión.",
+      "items": [
+        [
+          "Preocupación difícil de controlar",
+          0
+        ],
+        [
+          "Anhedonia",
+          1
+        ],
+        [
+          "Taquicardia ante lo temido",
+          0
+        ],
+        [
+          "Sentimientos de inutilidad",
+          1
+        ],
+        [
+          "Evitación de situaciones temidas",
+          0
+        ],
+        [
+          "Enlentecimiento psicomotor",
+          1
+        ]
+      ],
+      "categories": [
+        "Ansiedad",
+        "Depresión"
+      ],
+      "explanation": "Ambos cuadros pueden coexistir, pero sus síntomas centrales difieren."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "El DSM-5-TR y la CIE-11 son sistemas idénticos.",
+      "answer": false,
+      "explanation": "Son compatibles en muchos puntos, pero tienen criterios y organización distintos."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "Una crisis de angustia alcanza su máxima intensidad en:",
+      "options": [
+        "Minutos",
+        "Horas",
+        "Días",
+        "Semanas"
+      ],
+      "answer": 0,
+      "explanation": "Es un aumento súbito de miedo que llega a su máximo en minutos."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La pérdida de interés o placer en actividades antes gratificantes se llama ___.",
+      "options": [
+        "anhedonia",
+        "abulia",
+        "alexitimia",
+        "apatía"
+      ],
+      "answer": 0,
+      "explanation": "Es uno de los dos síntomas centrales del episodio depresivo."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Una paciente tiene miedo intenso a hablar en reuniones por temor a hacer el ridículo y las evita desde hace un año.",
+      "question": "¿Qué cuadro es más probable?",
+      "options": [
+        "Ansiedad social",
+        "Agorafobia",
+        "Ansiedad generalizada",
+        "Fobia específica"
+      ],
+      "answer": 0,
+      "explanation": "El foco es el miedo a la evaluación negativa de otros."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Sentir ansiedad antes de un examen importante es, por sí solo, un trastorno.",
+      "answer": false,
+      "explanation": "La ansiedad es adaptativa; se vuelve clínica cuando es desproporcionada y afecta el funcionamiento."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Una creencia falsa, firme e irreductible a la argumentación se llama ___.",
+      "options": [
+        "delirio",
+        "alucinación",
+        "obsesión",
+        "fobia"
+      ],
+      "answer": 0,
+      "explanation": "Es una alteración del contenido del pensamiento."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "Percibir algo sin que exista un estímulo externo real es una:",
+      "options": [
+        "Alucinación",
+        "Ilusión",
+        "Idea delirante",
+        "Despersonalización"
+      ],
+      "answer": 0,
+      "explanation": "En la ilusión sí hay un estímulo real, pero se percibe deformado."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Obsesión o compulsión?",
+      "items": [
+        [
+          "Idea intrusiva de haber dejado la puerta abierta",
+          0
+        ],
+        [
+          "Revisar la puerta diez veces",
+          1
+        ],
+        [
+          "Imagen no deseada de contaminarse",
+          0
+        ],
+        [
+          "Lavarse las manos de forma repetida",
+          1
+        ],
+        [
+          "Contar hasta cien para neutralizar un pensamiento",
+          1
+        ]
+      ],
+      "categories": [
+        "Obsesión",
+        "Compulsión"
+      ],
+      "explanation": "Las obsesiones generan malestar; las compulsiones, que también pueden ser mentales, buscan reducirlo."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "Un joven de 24 años presenta delirios y alucinaciones desde hace 3 meses, con deterioro funcional y sin síntomas afectivos mayores.",
+      "question": "Según el DSM-5-TR, el diagnóstico más probable es:",
+      "options": [
+        "Trastorno esquizofreniforme",
+        "Esquizofrenia",
+        "Trastorno psicótico breve",
+        "Trastorno delirante"
+      ],
+      "answer": 0,
+      "explanation": "El trastorno esquizofreniforme dura entre 1 y 6 meses; la esquizofrenia exige al menos 6 meses."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena según la duración mínima exigida por el DSM-5-TR, de menor a mayor.",
+      "items": [
+        "Trastorno psicótico breve",
+        "Episodio depresivo mayor",
+        "Trastorno esquizofreniforme",
+        "Ansiedad generalizada",
+        "Trastorno depresivo persistente (adultos)"
+      ],
+      "explanation": "Las duraciones mínimas son, respectivamente, 1 día, 2 semanas, 1 mes, 6 meses y 2 años."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Una alucinación es percibir algo sin que exista un estímulo externo real.",
+      "answer": true,
+      "explanation": "Las alucinaciones pueden ser auditivas, visuales, táctiles, olfativas o gustativas."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "El miedo intenso a situaciones de las que parece difícil escapar o recibir ayuda se asocia a la ___.",
+      "options": [
+        "agorafobia",
+        "fobia social",
+        "hipocondría",
+        "acrofobia"
+      ],
+      "answer": 0,
+      "explanation": "Es el caso, por ejemplo, del transporte público o de las multitudes."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué caracteriza a un episodio maníaco?",
+      "options": [
+        "Ánimo elevado o irritable y mayor energía durante al menos una semana",
+        "Tristeza persistente durante dos semanas",
+        "Miedo intenso a hablar en público",
+        "Recuerdos intrusivos de un trauma"
+      ],
+      "answer": 0,
+      "explanation": "Es el criterio central del trastorno bipolar I."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Síntoma positivo o negativo de la esquizofrenia?",
+      "items": [
+        [
+          "Alucinaciones",
+          0
+        ],
+        [
+          "Abulia",
+          1
+        ],
+        [
+          "Delirios",
+          0
+        ],
+        [
+          "Aplanamiento afectivo",
+          1
+        ],
+        [
+          "Lenguaje desorganizado",
+          0
+        ],
+        [
+          "Alogia",
+          1
+        ]
+      ],
+      "categories": [
+        "Positivo",
+        "Negativo"
+      ],
+      "explanation": "Los síntomas positivos añaden experiencias; los negativos implican la pérdida de funciones."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Tras un asalto, una persona tiene pesadillas, evita la calle donde ocurrió y se sobresalta con facilidad desde hace dos meses.",
+      "question": "¿Qué cuadro es más probable?",
+      "options": [
+        "Trastorno de estrés postraumático",
+        "Ansiedad generalizada",
+        "Trastorno de pánico",
+        "Fobia específica"
+      ],
+      "answer": 0,
+      "explanation": "Presenta reexperimentación, evitación e hiperactivación durante más de un mes."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "La principal diferencia entre el trastorno de estrés agudo y el TEPT es:",
+      "options": [
+        "La duración de los síntomas",
+        "El tipo de trauma",
+        "La edad de la persona",
+        "Que solo en uno se presentan pesadillas"
+      ],
+      "answer": 0,
+      "explanation": "El estrés agudo dura de 3 días a 1 mes; el TEPT, más de un mes."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Cuáles son factores de riesgo suicida?",
+      "options": [
+        "Intentos previos",
+        "Acceso a medios letales",
+        "Desesperanza",
+        "Red de apoyo sólida",
+        "Proyectos de vida claros"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La red de apoyo y los proyectos de vida son factores protectores."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada término con su definición.",
+      "pairs": [
+        [
+          "Anhedonia",
+          "Incapacidad de sentir placer"
+        ],
+        [
+          "Abulia",
+          "Falta de voluntad o iniciativa"
+        ],
+        [
+          "Alexitimia",
+          "Dificultad para identificar y expresar emociones"
+        ],
+        [
+          "Apatía",
+          "Falta de interés o motivación"
+        ]
+      ],
+      "explanation": "Son términos frecuentes en psicopatología."
+    }
+  ],
+  "or": [
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada concepto con su descripción.",
+      "pairs": [
+        [
+          "Teoría X",
+          "El trabajador necesita control y supervisión"
+        ],
+        [
+          "Teoría Y",
+          "El trabajador busca responsabilidad y autonomía"
+        ],
+        [
+          "Factores higiénicos",
+          "Evitan la insatisfacción (sueldo, condiciones)"
+        ],
+        [
+          "Motivadores",
+          "Generan satisfacción (logro, reconocimiento)"
+        ]
+      ],
+      "explanation": "Los aportes de McGregor (1960) y Herzberg (1959) son la base del estudio de la motivación laboral."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Según Herzberg, subir el sueldo basta para que un trabajador esté motivado.",
+      "answer": false,
+      "explanation": "El sueldo es un factor higiénico: evita la insatisfacción, pero no genera motivación por sí solo."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena la pirámide de Maslow desde la base.",
+      "items": [
+        "Fisiológicas",
+        "Seguridad",
+        "Afiliación",
+        "Reconocimiento",
+        "Autorrealización"
+      ],
+      "explanation": "Las necesidades fisiológicas ocupan la base, y la autorrealización, la cima."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Cuáles son dimensiones del burnout según Maslach?",
+      "options": [
+        "Agotamiento emocional",
+        "Despersonalización",
+        "Baja realización personal",
+        "Euforia",
+        "Hipersomnia"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "El Maslach Burnout Inventory evalúa esas tres dimensiones."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Un equipo baja su rendimiento tras la llegada de una jefatura que controla cada tarea y no delega nada.",
+      "question": "¿Qué enfoque describe mejor a esa jefatura?",
+      "options": [
+        "Teoría X",
+        "Teoría Y",
+        "Liderazgo transformacional",
+        "Laissez-faire"
+      ],
+      "answer": 0,
+      "explanation": "La Teoría X supone que las personas evitan el trabajo y deben ser controladas."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Los estudios ___ mostraron que la atención y las relaciones sociales influyen en la productividad.",
+      "options": [
+        "Hawthorne",
+        "de Milgram",
+        "de Asch",
+        "de Stanford"
+      ],
+      "answer": 0,
+      "explanation": "Dieron origen a la escuela de relaciones humanas (Mayo; Roethlisberger y Dickson)."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "Clasifica cada factor según Herzberg.",
+      "items": [
+        [
+          "Sueldo",
+          0
+        ],
+        [
+          "Reconocimiento",
+          1
+        ],
+        [
+          "Condiciones físicas",
+          0
+        ],
+        [
+          "Logro",
+          1
+        ],
+        [
+          "Supervisión",
+          0
+        ],
+        [
+          "Responsabilidad",
+          1
+        ]
+      ],
+      "categories": [
+        "Higiénico",
+        "Motivador"
+      ],
+      "explanation": "Los higiénicos evitan la insatisfacción; los motivadores generan satisfacción."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "La seguridad psicológica (Edmondson) es la creencia de que se puede opinar o equivocarse sin ser castigado.",
+      "answer": true,
+      "explanation": "Así la definió Edmondson en 1999."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "Según Schein, el nivel más profundo de la cultura organizacional son:",
+      "options": [
+        "Los supuestos básicos",
+        "Los artefactos",
+        "Los valores declarados",
+        "El organigrama"
+      ],
+      "answer": 0,
+      "explanation": "Son creencias que se dan por sentadas y guían la conducta sin que nadie las discuta."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "El burnout se evalúa habitualmente con el Maslach ___ Inventory.",
+      "options": [
+        "Burnout",
+        "Stress",
+        "Work",
+        "Anxiety"
+      ],
+      "answer": 0,
+      "explanation": "Su sigla, MBI, corresponde a Maslach Burnout Inventory."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "En una empresa, los trabajadores no reportan errores por miedo a ser sancionados.",
+      "question": "¿Qué conviene fortalecer?",
+      "options": [
+        "La seguridad psicológica",
+        "Los supuestos de la Teoría X",
+        "El control de asistencia",
+        "La competencia interna"
+      ],
+      "answer": 0,
+      "explanation": "Sin seguridad psicológica, los errores se ocultan y no se aprende de ellos."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "El clima laboral es la percepción compartida que tienen las personas sobre su ambiente de trabajo.",
+      "answer": true,
+      "explanation": "Suele medirse mediante encuestas aplicadas a los equipos."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La entrevista de selección que plantea las mismas preguntas a todos los candidatos se llama entrevista ___.",
+      "options": [
+        "estructurada",
+        "libre",
+        "grupal",
+        "proyectiva"
+      ],
+      "answer": 0,
+      "explanation": "Es más válida y justa que la no estructurada."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué caracteriza al liderazgo transformacional?",
+      "options": [
+        "Inspira y estimula intelectualmente",
+        "Intercambia premios por desempeño",
+        "No interviene",
+        "Controla cada tarea"
+      ],
+      "answer": 0,
+      "explanation": "Así lo describió Bass en 1985."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Liderazgo transformacional o transaccional?",
+      "items": [
+        [
+          "Bono por cumplir metas",
+          1
+        ],
+        [
+          "Visión inspiradora del equipo",
+          0
+        ],
+        [
+          "Sanción por atrasos",
+          1
+        ],
+        [
+          "Estimular ideas nuevas",
+          0
+        ],
+        [
+          "Atención al desarrollo de cada persona",
+          0
+        ]
+      ],
+      "categories": [
+        "Transformacional",
+        "Transaccional"
+      ],
+      "explanation": "El liderazgo transaccional se basa en el intercambio; el transformacional, en inspirar y desarrollar a las personas."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "Tras una fusión, el equipo cumple las normas nuevas, pero sigue pensando \"aquí siempre se ha hecho así\".",
+      "question": "Según Schein, lo que no ha cambiado son:",
+      "options": [
+        "Los supuestos básicos",
+        "Los artefactos",
+        "Los valores declarados",
+        "Los procedimientos"
+      ],
+      "answer": 0,
+      "explanation": "Los supuestos básicos son el nivel más profundo de la cultura y el más difícil de cambiar."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena las etapas del cambio según Lewin.",
+      "items": [
+        "Descongelar",
+        "Cambiar",
+        "Recongelar"
+      ],
+      "explanation": "Primero se cuestiona el equilibrio actual, luego se introduce el cambio y finalmente se estabiliza."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Una alta rotación de personal puede indicar problemas de clima laboral.",
+      "answer": true,
+      "explanation": "Por eso se monitorea como un indicador de la gestión de personas."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "El proceso de integrar a una persona recién contratada a la organización se llama ___.",
+      "options": [
+        "inducción",
+        "selección",
+        "reclutamiento",
+        "evaluación"
+      ],
+      "answer": 0,
+      "explanation": "Una buena inducción reduce la rotación temprana."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué diferencia al reclutamiento de la selección?",
+      "options": [
+        "Reclutar es atraer candidatos; seleccionar es elegir entre ellos",
+        "Reclutar es elegir; seleccionar es atraer",
+        "Son el mismo proceso",
+        "La selección ocurre antes del reclutamiento"
+      ],
+      "answer": 0,
+      "explanation": "Primero se atrae a los candidatos; luego se los evalúa y se elige entre ellos."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "Clasifica cada conducta según el estilo de liderazgo (Lewin, Lippitt y White).",
+      "items": [
+        [
+          "El líder decide todo solo",
+          0
+        ],
+        [
+          "Las decisiones se discuten en grupo",
+          1
+        ],
+        [
+          "El líder casi no interviene",
+          2
+        ],
+        [
+          "El líder da órdenes detalladas",
+          0
+        ],
+        [
+          "Se buscan acuerdos",
+          1
+        ],
+        [
+          "El grupo se organiza sin guía",
+          2
+        ]
+      ],
+      "categories": [
+        "Autocrático",
+        "Democrático",
+        "Laissez-faire"
+      ],
+      "explanation": "Estos estilos provienen del estudio clásico de 1939."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Una trabajadora se siente agotada, se ha vuelto distante con los clientes y cree que su trabajo no sirve.",
+      "question": "¿Qué describe mejor su situación?",
+      "options": [
+        "Burnout",
+        "Estrés agudo",
+        "Episodio depresivo mayor",
+        "Acoso laboral"
+      ],
+      "answer": 0,
+      "explanation": "Su situación coincide con las tres dimensiones del burnout según Maslach."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "Según Schmidt y Hunter (1998), ¿cuál de estos métodos predice mejor el desempeño laboral?",
+      "options": [
+        "Las pruebas de capacidad mental general",
+        "Los años de experiencia",
+        "La grafología",
+        "La edad"
+      ],
+      "answer": 0,
+      "explanation": "Las pruebas de capacidad mental general son el mejor predictor; la grafología prácticamente no predice el desempeño."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena el proceso de selección de personal.",
+      "items": [
+        "Análisis del puesto",
+        "Reclutamiento",
+        "Evaluación de candidatos",
+        "Entrevista final y decisión",
+        "Inducción"
+      ],
+      "explanation": "Todo el proceso parte de saber qué exige el puesto."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Cuáles de estos son riesgos psicosociales en el trabajo?",
+      "options": [
+        "Alta carga de trabajo",
+        "Bajo control sobre las tareas",
+        "Falta de apoyo social",
+        "Iluminación adecuada",
+        "Pausas regulares"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La iluminación adecuada y las pausas regulares son condiciones protectoras."
+    }
+  ],
+  "fo": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Durante una pericia, la persona evaluada pregunta si lo que cuente quedará en secreto.",
+      "question": "¿Qué corresponde responder?",
+      "options": [
+        "Asegurarle confidencialidad total",
+        "Explicarle que el informe irá al tribunal y cuáles son los límites de la confidencialidad",
+        "No responder para no sesgarla",
+        "Suspender la evaluación"
+      ],
+      "answer": 1,
+      "explanation": "El consentimiento en contexto forense exige informar el propósito y a quién llegará la información."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "El perito forense cumple el mismo rol que el psicoterapeuta de la persona evaluada.",
+      "answer": false,
+      "explanation": "Mezclar ambos roles es una relación dual: el perito evalúa para el tribunal, no trata."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "En el estudio de Loftus y Palmer (1974), cambiar el ___ de la pregunta alteró la velocidad estimada del choque.",
+      "options": [
+        "verbo",
+        "color",
+        "idioma",
+        "orden"
+      ],
+      "answer": 0,
+      "explanation": "Con el verbo \"smashed\" se obtuvieron estimaciones más altas que con \"hit\"."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada herramienta con su función.",
+      "pairs": [
+        [
+          "PCL-R",
+          "Evalúa rasgos de psicopatía"
+        ],
+        [
+          "HCR-20",
+          "Estructura el juicio sobre el riesgo de violencia"
+        ],
+        [
+          "CBCA",
+          "Analiza el contenido de un relato"
+        ],
+        [
+          "Entrevista cognitiva",
+          "Mejora el recuerdo sin sugestión"
+        ]
+      ],
+      "explanation": "Cada instrumento responde a una pregunta distinta."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Qué aumenta el riesgo de contaminar el recuerdo de un testigo?",
+      "options": [
+        "Preguntas sugestivas",
+        "Repetir entrevistas sin necesidad",
+        "Darle información posterior al hecho",
+        "Pedir un relato libre",
+        "Usar preguntas abiertas"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "El efecto de desinformación muestra cómo la información posterior altera el recuerdo."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena las etapas de una pericia psicológica.",
+      "items": [
+        "Precisar la pregunta del tribunal",
+        "Informar al evaluado el propósito y los límites",
+        "Evaluar con entrevistas, tests y otras fuentes",
+        "Integrar y contrastar la información",
+        "Emitir el informe pericial"
+      ],
+      "explanation": "La pregunta legal guía toda la evaluación."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Mejora o contamina el recuerdo?",
+      "items": [
+        [
+          "Relato libre inicial",
+          0
+        ],
+        [
+          "\"El auto era rojo, ¿verdad?\"",
+          1
+        ],
+        [
+          "Reinstaurar mentalmente el contexto",
+          0
+        ],
+        [
+          "Mostrar fotos del sospechoso antes de la rueda",
+          1
+        ],
+        [
+          "Pedir el relato en otro orden",
+          0
+        ],
+        [
+          "Repetir la entrevista muchas veces",
+          1
+        ]
+      ],
+      "categories": [
+        "Mejora",
+        "Contamina"
+      ],
+      "explanation": "La entrevista cognitiva usa técnicas que mejoran el recuerdo sin sugerir."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Walker describió un ciclo de la violencia con acumulación de tensión, agresión y reconciliación.",
+      "answer": true,
+      "explanation": "Walker lo describió en 1979."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿En qué rango se puntúa la PCL-R?",
+      "options": [
+        "0 a 40",
+        "0 a 20",
+        "1 a 100",
+        "0 a 10"
+      ],
+      "answer": 0,
+      "explanation": "Tiene 20 ítems, cada uno puntuado con 0, 1 o 2."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La Ley ___ regula en Chile la entrevista investigativa videograbada a niños, niñas y adolescentes víctimas.",
+      "options": [
+        "21.057",
+        "20.084",
+        "19.968",
+        "21.430"
+      ],
+      "answer": 0,
+      "explanation": "La ley busca evitar la victimización secundaria."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Un tribunal pide al perito determinar si un adolescente \"dice la verdad\" sobre un abuso.",
+      "question": "¿Cómo debe proceder?",
+      "options": [
+        "Afirmar con certeza si miente",
+        "Evaluar la calidad y consistencia del relato con criterios, sin actuar como detector de mentiras",
+        "Aplicar un polígrafo",
+        "Negarse a evaluar"
+      ],
+      "answer": 1,
+      "explanation": "La pericia informa sobre el relato, no sobre la verdad judicial."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "La memoria funciona como una grabación exacta de lo que ocurrió.",
+      "answer": false,
+      "explanation": "La memoria es reconstructiva y puede alterarse."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La información engañosa recibida después de un hecho puede alterar el recuerdo: es el efecto de ___.",
+      "options": [
+        "desinformación",
+        "primacía",
+        "recencia",
+        "halo"
+      ],
+      "answer": 0,
+      "explanation": "Loftus lo demostró en numerosos estudios."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "En contexto forense, la persona evaluada es principalmente:",
+      "options": [
+        "Alguien evaluado a solicitud de un tercero, como un tribunal",
+        "Un paciente en terapia",
+        "Un cliente del perito",
+        "Un testigo experto"
+      ],
+      "answer": 0,
+      "explanation": "Por eso cambian las condiciones del consentimiento y de la confidencialidad."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "Clasifica cada elemento según los factores del HCR-20.",
+      "items": [
+        [
+          "Violencia previa",
+          0
+        ],
+        [
+          "Falta de insight actual",
+          1
+        ],
+        [
+          "Planes futuros poco realistas",
+          2
+        ],
+        [
+          "Consumo problemático en el pasado",
+          0
+        ],
+        [
+          "Síntomas activos de trastorno mental grave",
+          1
+        ],
+        [
+          "Falta de apoyo personal al salir",
+          2
+        ]
+      ],
+      "categories": [
+        "Histórico",
+        "Clínico",
+        "Gestión del riesgo"
+      ],
+      "explanation": "Los factores históricos no cambian; los clínicos y los de gestión del riesgo, sí."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "Un testigo identifica al sospechoso en una rueda donde es el único con chaqueta roja, tal como lo había descrito.",
+      "question": "¿Cuál es el problema principal?",
+      "options": [
+        "Rueda sesgada: el sospechoso destaca",
+        "Efecto de desinformación",
+        "Sesgo de confirmación del testigo",
+        "Ninguno"
+      ],
+      "answer": 0,
+      "explanation": "En una rueda justa, los distractores deben coincidir con la descripción del testigo."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena las fases de una entrevista cognitiva.",
+      "items": [
+        "Establecer rapport",
+        "Relato libre sin interrupciones",
+        "Reinstaurar el contexto",
+        "Preguntas abiertas específicas",
+        "Cierre y resumen"
+      ],
+      "explanation": "Es la secuencia propuesta por Fisher y Geiselman (1992)."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "El informe pericial debe responder a la pregunta planteada por el tribunal.",
+      "answer": true,
+      "explanation": "No debe extenderse a temas que no fueron consultados."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La persona que evalúa por encargo de un tribunal se llama ___.",
+      "options": [
+        "perito",
+        "testigo",
+        "fiscal",
+        "querellante"
+      ],
+      "answer": 0,
+      "explanation": "Su rol es asesorar con conocimiento experto."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué es la victimización secundaria?",
+      "options": [
+        "El daño adicional que sufre la víctima por el trato de las instituciones",
+        "Ser víctima dos veces del mismo delito",
+        "La culpa que siente el agresor",
+        "Un tipo de pericia psicológica"
+      ],
+      "answer": 0,
+      "explanation": "Se busca evitarla, por ejemplo, con entrevistas únicas y videograbadas."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Psicología jurídica o psicología clínica?",
+      "items": [
+        [
+          "Pericia para un tribunal de familia",
+          0
+        ],
+        [
+          "Psicoterapia de un paciente con ansiedad",
+          1
+        ],
+        [
+          "Evaluación del daño psíquico de una víctima para un juicio",
+          0
+        ],
+        [
+          "Intervención en crisis en un consultorio",
+          1
+        ],
+        [
+          "Evaluación de competencias parentales solicitada por un juez",
+          0
+        ]
+      ],
+      "categories": [
+        "Jurídica o forense",
+        "Clínica"
+      ],
+      "explanation": "La diferencia está en el propósito de la evaluación y en su destinatario."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Una niña de 6 años es entrevistada muchas veces, por distintas personas, sobre un posible abuso.",
+      "question": "¿Cuál es el principal riesgo?",
+      "options": [
+        "La contaminación del relato y la victimización secundaria",
+        "Que su memoria mejore",
+        "Ninguno",
+        "Que aumente la credibilidad del relato"
+      ],
+      "answer": 0,
+      "explanation": "Las entrevistas repetidas pueden alterar el recuerdo y dañar a la niña."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "En la PCL-R, el factor 1 se relaciona principalmente con:",
+      "options": [
+        "Rasgos interpersonales y afectivos",
+        "Un estilo de vida antisocial",
+        "La inteligencia",
+        "El consumo de drogas"
+      ],
+      "answer": 0,
+      "explanation": "Incluye, por ejemplo, encanto superficial, falta de remordimiento y manipulación."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena las fases del ciclo de la violencia descrito por Walker.",
+      "items": [
+        "Acumulación de tensión",
+        "Episodio agudo de violencia",
+        "Reconciliación o \"luna de miel\""
+      ],
+      "explanation": "El ciclo tiende a repetirse y acelerarse."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Qué criterios pertenecen al CBCA?",
+      "options": [
+        "Estructura lógica",
+        "Cantidad de detalles",
+        "Correcciones espontáneas",
+        "Nerviosismo al declarar",
+        "Contacto visual"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "El CBCA analiza el contenido del relato, no la conducta de quien declara."
+    }
+  ],
+  "ed": [
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena las etapas del desarrollo según Piaget.",
+      "items": [
+        "Sensoriomotora",
+        "Preoperacional",
+        "Operaciones concretas",
+        "Operaciones formales"
+      ],
+      "explanation": "Cada etapa integra y supera a la anterior."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada concepto con su definición.",
+      "pairs": [
+        [
+          "Asimilación",
+          "Incorporar lo nuevo a esquemas existentes"
+        ],
+        [
+          "Acomodación",
+          "Modificar esquemas ante lo nuevo"
+        ],
+        [
+          "Zona de desarrollo próximo",
+          "Lo que se logra con ayuda de otro más competente"
+        ],
+        [
+          "Andamiaje",
+          "Apoyo temporal que se retira gradualmente"
+        ]
+      ],
+      "explanation": "Piaget, Vygotsky y Bruner comparten la idea de un aprendiz activo."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Para Vygotsky, el aprendizaje ocurre primero en el plano social y luego se internaliza.",
+      "answer": true,
+      "explanation": "Es la ley de la doble formación de las funciones psicológicas superiores."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La confianza en la propia capacidad para lograr una tarea se llama ___ (Bandura).",
+      "options": [
+        "autoeficacia",
+        "autoestima",
+        "autoconcepto",
+        "resiliencia"
+      ],
+      "answer": 0,
+      "explanation": "La autoeficacia es específica de la tarea; la autoestima es una valoración global."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "Según la teoría de la autodeterminación, ¿cuáles son necesidades psicológicas básicas?",
+      "options": [
+        "Autonomía",
+        "Competencia",
+        "Relación",
+        "Obediencia",
+        "Recompensa"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ryan y Deci (2000) proponen esas tres necesidades."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Un niño de 5 años afirma que hay más agua en un vaso alto y delgado que en uno ancho, aunque vio que se trasvasijó la misma cantidad.",
+      "question": "¿En qué etapa de Piaget se encuentra?",
+      "options": [
+        "Preoperacional",
+        "Sensoriomotora",
+        "Operaciones concretas",
+        "Operaciones formales"
+      ],
+      "answer": 0,
+      "explanation": "Todavía no ha adquirido la noción de conservación, propia de las operaciones concretas."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Piaget o Vygotsky?",
+      "items": [
+        [
+          "Asimilación",
+          0
+        ],
+        [
+          "Zona de desarrollo próximo",
+          1
+        ],
+        [
+          "Equilibración",
+          0
+        ],
+        [
+          "Mediación cultural",
+          1
+        ],
+        [
+          "Conservación",
+          0
+        ],
+        [
+          "Internalización",
+          1
+        ]
+      ],
+      "categories": [
+        "Piaget",
+        "Vygotsky"
+      ],
+      "explanation": "Piaget enfatiza la construcción individual; Vygotsky, la social."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Según Dweck, elogiar el esfuerzo y la estrategia favorece una mentalidad de crecimiento.",
+      "answer": true,
+      "explanation": "En cambio, elogiar la inteligencia tiende a promover una mentalidad fija."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "En la situación extraña, ¿qué tipo de apego muestra un niño que se angustia al separarse de su cuidador y se consuela al reencontrarse?",
+      "options": [
+        "Seguro",
+        "Evitativo",
+        "Ambivalente",
+        "Desorganizado"
+      ],
+      "answer": 0,
+      "explanation": "Es el patrón que Ainsworth y sus colaboradores (1978) describieron como apego seguro."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Kohlberg describió tres niveles de desarrollo moral: preconvencional, convencional y ___.",
+      "options": [
+        "posconvencional",
+        "formal",
+        "concreto",
+        "autónomo"
+      ],
+      "answer": 0,
+      "explanation": "Cada nivel se divide en dos estadios."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Una estudiante logra resolver ecuaciones cuando la profesora le da pistas, pero no por sí sola.",
+      "question": "Según Vygotsky, esa tarea está en su:",
+      "options": [
+        "Zona de desarrollo próximo",
+        "Nivel de desarrollo real",
+        "Etapa de operaciones formales",
+        "Zona de confort"
+      ],
+      "answer": 0,
+      "explanation": "Lo que hoy logra con ayuda, mañana podrá hacerlo sola."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Para Piaget, el niño aprende de forma activa, explorando su entorno.",
+      "answer": true,
+      "explanation": "El niño construye activamente su conocimiento."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "El apoyo temporal que da un adulto y que se retira gradualmente se llama ___.",
+      "options": [
+        "andamiaje",
+        "refuerzo",
+        "modelado",
+        "tutoría"
+      ],
+      "answer": 0,
+      "explanation": "El concepto fue propuesto por Wood, Bruner y Ross (1976)."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "Según Bronfenbrenner, la relación entre la familia de un niño y su escuela forma parte del:",
+      "options": [
+        "Mesosistema",
+        "Microsistema",
+        "Exosistema",
+        "Macrosistema"
+      ],
+      "answer": 0,
+      "explanation": "El mesosistema está formado por las relaciones entre microsistemas."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Motivación intrínseca o extrínseca?",
+      "items": [
+        [
+          "Leer porque le apasiona el tema",
+          0
+        ],
+        [
+          "Estudiar para obtener un premio",
+          1
+        ],
+        [
+          "Resolver problemas por el desafío",
+          0
+        ],
+        [
+          "Hacer tareas para evitar un castigo",
+          1
+        ],
+        [
+          "Aprender guitarra por gusto",
+          0
+        ]
+      ],
+      "categories": [
+        "Intrínseca",
+        "Extrínseca"
+      ],
+      "explanation": "La motivación intrínseca nace del interés por la actividad misma."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "Un bebé busca un juguete escondido bajo una manta porque sabe que sigue existiendo aunque no lo vea.",
+      "question": "¿Qué logro muestra?",
+      "options": [
+        "Permanencia del objeto",
+        "Conservación",
+        "Reversibilidad",
+        "Egocentrismo"
+      ],
+      "answer": 0,
+      "explanation": "Es un logro de la etapa sensoriomotora."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena las primeras cuatro etapas psicosociales de Erikson.",
+      "items": [
+        "Confianza vs. desconfianza",
+        "Autonomía vs. vergüenza y duda",
+        "Iniciativa vs. culpa",
+        "Laboriosidad vs. inferioridad"
+      ],
+      "explanation": "Después vienen las etapas de identidad, intimidad, generatividad e integridad."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Según Gardner, existe una sola inteligencia general.",
+      "answer": false,
+      "explanation": "Gardner propuso varias inteligencias relativamente independientes."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Para Piaget, un ___ es una estructura mental organizada que usamos para interpretar la realidad.",
+      "options": [
+        "esquema",
+        "reflejo",
+        "hábito",
+        "estímulo"
+      ],
+      "answer": 0,
+      "explanation": "Los esquemas se modifican por asimilación y acomodación."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "Según Bruner, ¿qué es el currículo en espiral?",
+      "options": [
+        "Volver a los mismos temas con mayor profundidad a lo largo del tiempo",
+        "Enseñar cada tema una sola vez",
+        "Enseñar solo a los más avanzados",
+        "Evaluar cada semana"
+      ],
+      "answer": 0,
+      "explanation": "Cada vuelta retoma lo aprendido y lo complejiza."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "Clasifica cada conducta según el estilo de apego (Ainsworth).",
+      "items": [
+        [
+          "Se consuela fácilmente cuando vuelve la madre",
+          0
+        ],
+        [
+          "Ignora a la madre cuando regresa",
+          1
+        ],
+        [
+          "Se angustia mucho y cuesta calmarlo",
+          2
+        ],
+        [
+          "Explora usando a la madre como base segura",
+          0
+        ],
+        [
+          "Parece indiferente a la separación",
+          1
+        ],
+        [
+          "Busca a la madre, pero la rechaza con enojo",
+          2
+        ]
+      ],
+      "categories": [
+        "Seguro",
+        "Evitativo",
+        "Ambivalente"
+      ],
+      "explanation": "Son conductas observadas en la situación extraña."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Un profesor le dice a una alumna \"eres muy inteligente\" cada vez que se saca una buena nota.",
+      "question": "Según Dweck, este tipo de elogio puede favorecer:",
+      "options": [
+        "Una mentalidad fija",
+        "Una mentalidad de crecimiento",
+        "Mayor motivación intrínseca",
+        "Más tolerancia al error"
+      ],
+      "answer": 0,
+      "explanation": "Es preferible elogiar el esfuerzo y las estrategias."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "Según Kohlberg, obedecer una norma para evitar un castigo corresponde al nivel:",
+      "options": [
+        "Preconvencional",
+        "Convencional",
+        "Posconvencional",
+        "Formal"
+      ],
+      "answer": 0,
+      "explanation": "Es el primer estadio del nivel preconvencional."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena los sistemas de Bronfenbrenner del más cercano al más amplio.",
+      "items": [
+        "Microsistema",
+        "Mesosistema",
+        "Exosistema",
+        "Macrosistema"
+      ],
+      "explanation": "Van del entorno más cercano al más amplio; el cronosistema agrega, además, la dimensión del tiempo."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Cuáles son principios del Diseño Universal para el Aprendizaje?",
+      "options": [
+        "Múltiples formas de representación",
+        "Múltiples formas de acción y expresión",
+        "Múltiples formas de implicación",
+        "Un único método para todos",
+        "Evaluación solo escrita"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Son los tres principios que plantea el marco de CAST (2018)."
+    }
+  ],
+  "so": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "En un grupo, todos dan una respuesta que te parece claramente errónea y dudas si dar la tuya.",
+      "question": "¿Qué fenómeno se está describiendo?",
+      "options": [
+        "Conformidad",
+        "Obediencia",
+        "Disonancia cognitiva",
+        "Difusión de responsabilidad"
+      ],
+      "answer": 0,
+      "explanation": "Es la situación que plantea el paradigma de Asch."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "En el experimento de Milgram (1963), cerca del ___ de los participantes llegó a la descarga máxima.",
+      "options": [
+        "65 %",
+        "10 %",
+        "30 %",
+        "95 %"
+      ],
+      "answer": 0,
+      "explanation": "En total, 26 de los 40 participantes llegaron a los 450 voltios."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada autor con su aporte.",
+      "pairs": [
+        [
+          "Asch",
+          "Conformidad al grupo"
+        ],
+        [
+          "Milgram",
+          "Obediencia a la autoridad"
+        ],
+        [
+          "Festinger",
+          "Disonancia cognitiva"
+        ],
+        [
+          "Tajfel",
+          "Identidad social"
+        ]
+      ],
+      "explanation": "Son cuatro pilares de la psicología social experimental."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "En Festinger y Carlsmith (1959), quienes recibieron 20 dólares valoraron más la tarea que quienes recibieron 1 dólar.",
+      "answer": false,
+      "explanation": "Fue al revés: con 1 dólar no había justificación externa, así que cambiaron su actitud."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Qué condiciones propone Allport para que el contacto reduzca el prejuicio?",
+      "options": [
+        "Igual estatus",
+        "Metas comunes",
+        "Cooperación",
+        "Apoyo institucional",
+        "Competencia entre grupos"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "La competencia suele aumentar el conflicto intergrupal."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena el ciclo de la investigación-acción.",
+      "items": [
+        "Planificar",
+        "Actuar",
+        "Observar",
+        "Reflexionar"
+      ],
+      "explanation": "El ciclo se repite en espiral, ajustando la acción."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Conformidad u obediencia?",
+      "items": [
+        [
+          "Cambiar tu respuesta porque todos opinan distinto",
+          0
+        ],
+        [
+          "Seguir la orden de un superior que contradice tus valores",
+          1
+        ],
+        [
+          "Vestirte como tu grupo",
+          0
+        ],
+        [
+          "Aplicar una sanción porque la jefatura lo exige",
+          1
+        ],
+        [
+          "Reírte de un chiste que no te gusta porque todos se ríen",
+          0
+        ]
+      ],
+      "categories": [
+        "Conformidad",
+        "Obediencia"
+      ],
+      "explanation": "La conformidad responde al grupo; la obediencia, a una autoridad."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Moscovici mostró que una minoría consistente puede influir en la mayoría.",
+      "answer": true,
+      "explanation": "La consistencia es la clave de la influencia minoritaria."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "En Robbers Cave (Sherif), ¿qué redujo el conflicto entre los grupos?",
+      "options": [
+        "Metas supraordinadas",
+        "Más competencia",
+        "Separación total",
+        "Castigos"
+      ],
+      "answer": 0,
+      "explanation": "Se plantearon objetivos que requerían la cooperación de ambos grupos."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Zimbardo usó el concepto de ___ para explicar la pérdida de identidad individual en el grupo.",
+      "options": [
+        "desindividuación",
+        "disonancia",
+        "conformidad",
+        "anomia"
+      ],
+      "answer": 0,
+      "explanation": "El anonimato y el rol disminuyen la autorregulación."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "En una calle concurrida, alguien se desmaya y nadie ayuda porque cada uno supone que otro lo hará.",
+      "question": "¿Qué fenómeno ilustra esta situación?",
+      "options": [
+        "Difusión de responsabilidad (efecto espectador)",
+        "Conformidad",
+        "Obediencia",
+        "Disonancia cognitiva"
+      ],
+      "answer": 0,
+      "explanation": "Darley y Latané mostraron que más testigos implican menos ayuda."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Los experimentos de Asch estudiaron la conformidad con el grupo.",
+      "answer": true,
+      "explanation": "Asch usó una tarea que consistía en comparar líneas de distinta longitud."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La incomodidad que produce sostener dos ideas contradictorias se llama disonancia ___.",
+      "options": [
+        "cognitiva",
+        "afectiva",
+        "social",
+        "grupal"
+      ],
+      "answer": 0,
+      "explanation": "Festinger propuso este concepto en 1957."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Quién propuso la teoría de las representaciones sociales?",
+      "options": [
+        "Serge Moscovici",
+        "Leon Festinger",
+        "Stanley Milgram",
+        "Solomon Asch"
+      ],
+      "answer": 0,
+      "explanation": "Moscovici la presentó en 1961."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Estereotipo, prejuicio o discriminación?",
+      "items": [
+        [
+          "Creer que todos los de un grupo son flojos",
+          0
+        ],
+        [
+          "Sentir rechazo hacia un grupo",
+          1
+        ],
+        [
+          "No contratar a alguien por su origen",
+          2
+        ],
+        [
+          "Pensar que las personas mayores no saben de tecnología",
+          0
+        ],
+        [
+          "Negar el arriendo a una familia migrante",
+          2
+        ],
+        [
+          "Sentir desconfianza al ver a alguien de otro grupo",
+          1
+        ]
+      ],
+      "categories": [
+        "Estereotipo",
+        "Prejuicio",
+        "Discriminación"
+      ],
+      "explanation": "Corresponden a los componentes cognitivo, afectivo y conductual, respectivamente."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "En una variante del experimento de Milgram, el experimentador daba las órdenes por teléfono.",
+      "question": "¿Qué pasó con la obediencia?",
+      "options": [
+        "Bajó mucho",
+        "Subió",
+        "Se mantuvo igual",
+        "Llegó al 100 %"
+      ],
+      "answer": 0,
+      "explanation": "La proximidad de la autoridad aumenta la obediencia."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena los procesos de la teoría de la identidad social.",
+      "items": [
+        "Categorización social",
+        "Identificación social",
+        "Comparación social"
+      ],
+      "explanation": "Es la secuencia que describen Tajfel y Turner (1979)."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Según el efecto espectador, es más probable recibir ayuda cuando hay muchas personas presentes.",
+      "answer": false,
+      "explanation": "Es al revés: con más testigos, cada uno se siente menos responsable."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La tendencia a favorecer al propio grupo se llama favoritismo ___.",
+      "options": [
+        "endogrupal",
+        "exogrupal",
+        "social",
+        "minoritario"
+      ],
+      "answer": 0,
+      "explanation": "Aparece incluso en grupos formados al azar."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "El error fundamental de atribución consiste en:",
+      "options": [
+        "Sobrestimar las causas personales y subestimar la situación al explicar la conducta ajena",
+        "Sobrestimar la situación al explicar la conducta ajena",
+        "Culparse siempre a uno mismo",
+        "Confiar ciegamente en la mayoría"
+      ],
+      "answer": 0,
+      "explanation": "Tendemos a pensar que el otro \"lo hizo porque es así\"."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Atribución interna o externa?",
+      "items": [
+        [
+          "Llegó tarde porque es irresponsable",
+          0
+        ],
+        [
+          "Llegó tarde porque había mucho taco",
+          1
+        ],
+        [
+          "Aprobó porque es inteligente",
+          0
+        ],
+        [
+          "Aprobó porque la prueba era fácil",
+          1
+        ],
+        [
+          "Se enojó porque tiene mal carácter",
+          0
+        ]
+      ],
+      "categories": [
+        "Interna",
+        "Externa"
+      ],
+      "explanation": "Las internas apuntan a la persona; las externas, a la situación."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Después de comprar un auto caro, una persona busca solo reseñas positivas de ese modelo.",
+      "question": "¿Qué está intentando reducir?",
+      "options": [
+        "La disonancia cognitiva",
+        "La conformidad",
+        "La identidad social",
+        "La obediencia"
+      ],
+      "answer": 0,
+      "explanation": "La persona busca información que confirme su decisión."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "¿Qué condición aumentaba la conformidad en los experimentos de Asch?",
+      "options": [
+        "Un grupo unánime",
+        "Tener un aliado en el grupo",
+        "Responder por escrito y en privado",
+        "Que la diferencia entre las líneas fuera muy evidente"
+      ],
+      "answer": 0,
+      "explanation": "En cambio, un solo aliado bastaba para reducir mucho la conformidad."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena las etapas del desarrollo de un grupo según Tuckman (1965).",
+      "items": [
+        "Formación",
+        "Conflicto",
+        "Normalización",
+        "Desempeño"
+      ],
+      "explanation": "En inglés, estas etapas se conocen como forming, storming, norming y performing."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Qué críticas ha recibido el experimento de la prisión de Stanford?",
+      "options": [
+        "La influencia de las instrucciones de los investigadores",
+        "Una muestra pequeña y poco representativa",
+        "Problemas éticos por el daño a los participantes",
+        "Que duró varios años",
+        "Que se hizo con animales"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "No duró años: se suspendió a los seis días."
+    }
+  ],
+  "si": [
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Desde la mirada sistémica, el síntoma de un miembro se entiende solo como un problema individual.",
+      "answer": false,
+      "explanation": "El síntoma se comprende en el contexto de las relaciones del sistema."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada axioma de la comunicación con su sentido.",
+      "pairs": [
+        [
+          "Imposible no comunicar",
+          "Toda conducta tiene valor de mensaje"
+        ],
+        [
+          "Contenido y relación",
+          "Cada mensaje informa y define el vínculo"
+        ],
+        [
+          "Simétrica o complementaria",
+          "Interacción basada en igualdad o diferencia"
+        ],
+        [
+          "Puntuación",
+          "Cada uno ordena la secuencia a su modo"
+        ]
+      ],
+      "explanation": "Estos axiomas fueron formulados por Watzlawick, Beavin y Jackson (1967)."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "En una familia, la madre y la hija de 15 años comparten todo y deciden juntas; el padre queda al margen.",
+      "question": "Según Minuchin, ¿cómo son los límites entre madre e hija?",
+      "options": [
+        "Difusos",
+        "Rígidos",
+        "Claros",
+        "Jerárquicos"
+      ],
+      "answer": 0,
+      "explanation": "Los límites difusos se asocian al aglutinamiento."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Las preguntas ___ de la escuela de Milán exploran diferencias y relaciones entre los miembros.",
+      "options": [
+        "circulares",
+        "cerradas",
+        "sugestivas",
+        "lineales"
+      ],
+      "answer": 0,
+      "explanation": "Las propuso el equipo de Selvini Palazzoli (1980)."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Cuáles son subsistemas familiares según Minuchin?",
+      "options": [
+        "Conyugal",
+        "Parental",
+        "Fraterno",
+        "Laboral",
+        "Escolar"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Laboral y escolar no son subsistemas familiares; los otros tres, sí."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena estas etapas del ciclo vital familiar.",
+      "items": [
+        "Joven adulto independiente",
+        "Formación de la pareja",
+        "Familia con hijos pequeños",
+        "Familia con adolescentes",
+        "Salida de los hijos",
+        "Familia en la vejez"
+      ],
+      "explanation": "Es la secuencia que propone el modelo de Carter y McGoldrick."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "Según Minuchin, ¿límites difusos o rígidos?",
+      "items": [
+        [
+          "Los padres leen el diario íntimo del hijo adolescente",
+          0
+        ],
+        [
+          "Nadie en la familia habla de cómo se siente",
+          1
+        ],
+        [
+          "La abuela decide por sobre los padres cómo educar a los nietos",
+          0
+        ],
+        [
+          "Hijos y padres no saben nada de la vida del otro",
+          1
+        ],
+        [
+          "Madre e hija comparten todo, sin espacio propio",
+          0
+        ]
+      ],
+      "categories": [
+        "Difusos",
+        "Rígidos"
+      ],
+      "explanation": "Los límites difusos llevan al aglutinamiento; los rígidos, al desligamiento."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "La pregunta del milagro es una técnica de la terapia breve centrada en soluciones.",
+      "answer": true,
+      "explanation": "Surgió en el equipo de Steve de Shazer e Insoo Kim Berg."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "En terapia narrativa, externalizar el problema significa:",
+      "options": [
+        "Hablar del problema como algo separado de la persona",
+        "Culpar a otros",
+        "Derivar el caso",
+        "Ignorar el problema"
+      ],
+      "answer": 0,
+      "explanation": "\"La persona no es el problema; el problema es el problema\" (White)."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Maturana y Varela llamaron ___ a la capacidad de los seres vivos de producirse a sí mismos.",
+      "options": [
+        "autopoiesis",
+        "homeostasis",
+        "entropía",
+        "sinergia"
+      ],
+      "answer": 0,
+      "explanation": "Es un concepto que nació en Chile a comienzos de los años 70."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Cada vez que los padres discuten, el hijo menor tiene una crisis y la discusión se detiene.",
+      "question": "Una lectura sistémica diría que:",
+      "options": [
+        "El síntoma cumple una función en el sistema",
+        "El hijo es el único problema",
+        "Los padres no influyen",
+        "Es un problema puramente biológico"
+      ],
+      "answer": 0,
+      "explanation": "El síntoma regula la tensión de la pareja."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "El genograma representa a la familia en al menos tres generaciones.",
+      "answer": true,
+      "explanation": "Así lo plantean McGoldrick, Gerson y Petry (2008)."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Según Watzlawick, es imposible no ___.",
+      "options": [
+        "comunicar",
+        "sentir",
+        "pensar",
+        "cambiar"
+      ],
+      "answer": 0,
+      "explanation": "Es el primer axioma de la comunicación."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué escuela propuso las preguntas circulares y la neutralidad?",
+      "options": [
+        "Escuela de Milán",
+        "Terapia estructural",
+        "Terapia narrativa",
+        "Terapia centrada en soluciones"
+      ],
+      "answer": 0,
+      "explanation": "Es el enfoque desarrollado por el equipo de Selvini Palazzoli (1980)."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿A qué enfoque sistémico corresponde?",
+      "items": [
+        [
+          "Límites y subsistemas",
+          0
+        ],
+        [
+          "Directivas y tareas",
+          1
+        ],
+        [
+          "Externalizar el problema",
+          2
+        ],
+        [
+          "Jerarquía familiar",
+          0
+        ],
+        [
+          "Relatos alternativos",
+          2
+        ],
+        [
+          "Diseñar una intervención para el problema presentado",
+          1
+        ]
+      ],
+      "categories": [
+        "Estructural",
+        "Estratégico",
+        "Narrativo"
+      ],
+      "explanation": "Sus principales exponentes son, respectivamente, Minuchin, Haley y White."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "Una madre le dice a su hijo \"ven a abrazarme\", pero cuando él se acerca se tensa y se aleja. El niño no puede comentar la contradicción.",
+      "question": "¿Qué ejemplifica esta situación?",
+      "options": [
+        "Doble vínculo",
+        "Triangulación",
+        "Límite difuso",
+        "Relación complementaria"
+      ],
+      "answer": 0,
+      "explanation": "Bateson y sus colaboradores describieron el doble vínculo en 1956."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena los pasos en la formación de un triángulo según Bowen.",
+      "items": [
+        "Aumenta la tensión en una pareja",
+        "Uno de ellos se acerca a un tercero",
+        "El tercero queda involucrado en el conflicto",
+        "La tensión de la pareja baja momentáneamente"
+      ],
+      "explanation": "El triángulo estabiliza la relación, pero no resuelve el conflicto."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "En la terapia sistémica, el foco está en las relaciones más que solo en el individuo.",
+      "answer": true,
+      "explanation": "El problema se entiende en su contexto relacional."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "En la terapia centrada en soluciones, las ___ son momentos en que el problema no ocurre o es menor.",
+      "options": [
+        "excepciones",
+        "recaídas",
+        "crisis",
+        "pautas"
+      ],
+      "answer": 0,
+      "explanation": "Se exploran para ampliar lo que ya funciona."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "En un genograma, ¿cómo se representa habitualmente a un hombre?",
+      "options": [
+        "Con un cuadrado",
+        "Con un círculo",
+        "Con un triángulo",
+        "Con una estrella"
+      ],
+      "answer": 0,
+      "explanation": "Las mujeres se representan con un círculo."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿A qué autor corresponde?",
+      "items": [
+        [
+          "Límites y subsistemas",
+          0
+        ],
+        [
+          "Doble vínculo",
+          1
+        ],
+        [
+          "Externalización del problema",
+          2
+        ],
+        [
+          "Terapia estructural",
+          0
+        ],
+        [
+          "Ecología de la mente",
+          1
+        ],
+        [
+          "Relatos alternativos",
+          2
+        ]
+      ],
+      "categories": [
+        "Minuchin",
+        "Bateson",
+        "White"
+      ],
+      "explanation": "Son tres autores clave del enfoque sistémico."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "En una pareja, él dice \"me alejo porque ella me critica\" y ella dice \"lo critico porque se aleja\".",
+      "question": "¿Qué axioma de la comunicación ilustra?",
+      "options": [
+        "La puntuación de la secuencia de hechos",
+        "Es imposible no comunicar",
+        "Comunicación digital y analógica",
+        "Relación complementaria"
+      ],
+      "answer": 0,
+      "explanation": "Cada uno marca un inicio distinto para la misma secuencia."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "Según Bowen, una persona con alta diferenciación del self:",
+      "options": [
+        "Puede sostener su postura sin romper el vínculo ni fusionarse con otros",
+        "Se aísla de su familia",
+        "Siempre complace a los demás",
+        "Evita cualquier conflicto"
+      ],
+      "answer": 0,
+      "explanation": "Logra equilibrar autonomía y cercanía."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena una intervención con la pregunta del milagro.",
+      "items": [
+        "Plantear la pregunta del milagro",
+        "Pedir detalles de cómo sería ese día",
+        "Identificar qué parte ya ocurre (excepciones)",
+        "Acordar un pequeño paso para la próxima semana"
+      ],
+      "explanation": "Se pasa de imaginar la solución a construirla."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Qué caracteriza a la escuela de Milán?",
+      "options": [
+        "Hipotetización",
+        "Circularidad",
+        "Neutralidad",
+        "Interpretación del inconsciente",
+        "Refuerzo positivo"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Son los principios que propuso el equipo de Selvini Palazzoli (1980)."
+    }
+  ],
+  "ev": [
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada propiedad psicométrica con lo que indica.",
+      "pairs": [
+        [
+          "Confiabilidad test-retest",
+          "Estabilidad de los puntajes en el tiempo"
+        ],
+        [
+          "Consistencia interna",
+          "Coherencia entre los ítems"
+        ],
+        [
+          "Validez de constructo",
+          "Grado en que mide el concepto teórico que pretende medir"
+        ],
+        [
+          "Validez de criterio",
+          "Relación con un resultado externo"
+        ]
+      ],
+      "explanation": "La confiabilidad indica precisión; la validez, que el test mida lo que corresponde."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "En las escalas Wechsler el CI tiene media 100 y desviación estándar ___.",
+      "options": [
+        "15",
+        "10",
+        "20",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "El CI se expresa con una media de 100 y una desviación estándar de 15."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena el proceso de evaluación psicológica.",
+      "items": [
+        "Pregunta de derivación",
+        "Formular hipótesis",
+        "Seleccionar y aplicar instrumentos",
+        "Integrar resultados",
+        "Informe y devolución"
+      ],
+      "explanation": "La pregunta inicial guía todas las decisiones posteriores."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Un puntaje alto en un inventario de autoinforme basta para establecer un diagnóstico.",
+      "answer": false,
+      "explanation": "Los autoinformes orientan, pero el diagnóstico integra entrevista, observación y criterio clínico."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Qué sesgos pueden afectar un autoinforme?",
+      "options": [
+        "Deseabilidad social",
+        "Aquiescencia",
+        "Simulación de síntomas",
+        "Tiempo de reacción",
+        "Baremo actualizado"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Los tres primeros sesgos distorsionan lo que la persona reporta."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿A cuántas desviaciones estándar sobre la media está un CI de 130?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0,5"
+      ],
+      "answer": 1,
+      "explanation": "Se calcula así: (130 − 100) / 15 = 2."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Confiabilidad o validez?",
+      "items": [
+        [
+          "Test-retest",
+          0
+        ],
+        [
+          "Correlación con un criterio externo",
+          1
+        ],
+        [
+          "Alfa de Cronbach",
+          0
+        ],
+        [
+          "Juicio de expertos sobre los ítems",
+          1
+        ],
+        [
+          "Acuerdo entre evaluadores",
+          0
+        ],
+        [
+          "Análisis factorial del constructo",
+          1
+        ]
+      ],
+      "categories": [
+        "Confiabilidad",
+        "Validez"
+      ],
+      "explanation": "La confiabilidad es precisión; la validez, que el test mida lo que dice medir."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Un test puede ser confiable sin ser válido.",
+      "answer": true,
+      "explanation": "Puede medir de forma consistente algo distinto de lo que pretende medir."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "Un puntaje en el percentil 84 significa que la persona:",
+      "options": [
+        "Supera aproximadamente al 84 % del grupo normativo",
+        "Respondió bien el 84 % de los ítems",
+        "Tiene un CI de 84",
+        "Está 84 puntos sobre la media"
+      ],
+      "answer": 0,
+      "explanation": "El percentil indica la posición relativa de la persona dentro del grupo normativo."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Las normas o ___ permiten comparar un puntaje con un grupo de referencia.",
+      "options": [
+        "baremos",
+        "ítems",
+        "reactivos",
+        "criterios"
+      ],
+      "answer": 0,
+      "explanation": "Sin baremos adecuados, el puntaje no se puede interpretar."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Debes evaluar a un adolescente chileno con un test cuyas normas son de otro país.",
+      "question": "¿Qué haces?",
+      "options": [
+        "Usarlo igual sin mencionarlo",
+        "Buscar baremos locales o interpretarlo con cautela e informar la limitación",
+        "Crear normas propias en el momento",
+        "No evaluar"
+      ],
+      "answer": 1,
+      "explanation": "Los estándares exigen advertir las limitaciones de las normas."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "La media del CI en las escalas Wechsler es 100.",
+      "answer": true,
+      "explanation": "Además, su desviación estándar es 15."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Un test ___ se aplica y puntúa de la misma forma para todas las personas.",
+      "options": [
+        "estandarizado",
+        "proyectivo",
+        "informal",
+        "abierto"
+      ],
+      "answer": 0,
+      "explanation": "La estandarización permite comparar puntajes."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué tipo de técnica es el test de Rorschach?",
+      "options": [
+        "Proyectiva",
+        "Psicométrica de inteligencia",
+        "Autoinforme",
+        "Neuropsicológica"
+      ],
+      "answer": 0,
+      "explanation": "Presenta estímulos ambiguos: manchas de tinta."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Evalúa inteligencia o personalidad?",
+      "items": [
+        [
+          "WAIS-IV",
+          0
+        ],
+        [
+          "MMPI-2",
+          1
+        ],
+        [
+          "WISC-V",
+          0
+        ],
+        [
+          "16PF",
+          1
+        ],
+        [
+          "Matrices de Raven",
+          0
+        ],
+        [
+          "NEO PI-R",
+          1
+        ]
+      ],
+      "categories": [
+        "Inteligencia",
+        "Personalidad"
+      ],
+      "explanation": "Conocer el propósito del instrumento es el primer paso para elegirlo."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "Un CI total de 85 en una escala Wechsler corresponde a:",
+      "options": [
+        "1 DE bajo la media (percentil ≈ 16)",
+        "2 DE bajo la media",
+        "Discapacidad intelectual",
+        "Rango promedio alto"
+      ],
+      "answer": 0,
+      "explanation": "Se calcula así: (85 − 100) / 15 = −1."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada puntaje con su equivalente.",
+      "pairs": [
+        [
+          "z = 0",
+          "Percentil 50"
+        ],
+        [
+          "T = 60",
+          "1 DE sobre la media"
+        ],
+        [
+          "CI = 70",
+          "2 DE bajo la media"
+        ],
+        [
+          "z = −1",
+          "Percentil ≈ 16"
+        ]
+      ],
+      "explanation": "El puntaje z tiene media 0 y DE 1; el puntaje T, media 50 y DE 10."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Un baremo permite comparar el puntaje de una persona con el de su grupo de referencia.",
+      "answer": true,
+      "explanation": "Por eso, los baremos deben ser adecuados a la población evaluada."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "El test de Rorschach presenta láminas con manchas de ___.",
+      "options": [
+        "tinta",
+        "café",
+        "pintura",
+        "agua"
+      ],
+      "answer": 0,
+      "explanation": "El test consta de 10 láminas creadas por Hermann Rorschach."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué evalúa principalmente el MMPI?",
+      "options": [
+        "Personalidad y psicopatología",
+        "Inteligencia",
+        "Memoria",
+        "Atención"
+      ],
+      "answer": 0,
+      "explanation": "Es uno de los inventarios de personalidad más usados."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Técnica proyectiva o psicométrica?",
+      "items": [
+        [
+          "Rorschach",
+          0
+        ],
+        [
+          "WAIS-IV",
+          1
+        ],
+        [
+          "Test de apercepción temática (TAT)",
+          0
+        ],
+        [
+          "MMPI-2",
+          1
+        ],
+        [
+          "Dibujo de la figura humana",
+          0
+        ],
+        [
+          "BDI-II",
+          1
+        ]
+      ],
+      "categories": [
+        "Proyectiva",
+        "Psicométrica"
+      ],
+      "explanation": "Las proyectivas usan estímulos ambiguos; las psicométricas, normas estandarizadas."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Un test de ansiedad da resultados muy distintos al aplicarlo dos veces a la misma persona en una semana, sin cambios en su vida.",
+      "question": "¿Qué propiedad está fallando?",
+      "options": [
+        "La confiabilidad test-retest",
+        "La validez de contenido",
+        "Los baremos",
+        "La equidad cultural"
+      ],
+      "answer": 0,
+      "explanation": "Un test confiable da resultados estables si el rasgo no ha cambiado."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "Una correlación de 0,85 entre dos aplicaciones del mismo test indica:",
+      "options": [
+        "Buena confiabilidad test-retest",
+        "Mala validez",
+        "Que el test mide el 85 % del constructo",
+        "Que el 85 % respondió igual"
+      ],
+      "answer": 0,
+      "explanation": "Una correlación sobre 0,80 suele considerarse indicio de buena estabilidad."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena estos CI del percentil más bajo al más alto.",
+      "items": [
+        "CI 70",
+        "CI 85",
+        "CI 100",
+        "CI 115",
+        "CI 130"
+      ],
+      "explanation": "Sus percentiles aproximados son 2, 16, 50, 84 y 98."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Qué índices primarios entrega el WISC-V?",
+      "options": [
+        "Comprensión verbal",
+        "Visoespacial",
+        "Memoria de trabajo",
+        "Creatividad",
+        "Velocidad de procesamiento"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "El quinto índice primario es el de razonamiento fluido."
+    }
+  ],
+  "ri": [
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena las secciones de un informe psicológico.",
+      "items": [
+        "Datos de identificación",
+        "Motivo de evaluación",
+        "Instrumentos y procedimiento",
+        "Resultados",
+        "Conclusiones",
+        "Recomendaciones"
+      ],
+      "explanation": "Un orden predecible facilita la lectura."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Es preferible describir conductas observables antes que usar etiquetas diagnósticas sin explicarlas.",
+      "answer": true,
+      "explanation": "Las conductas observables son claras y verificables para cualquier lector."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Qué hace útil una recomendación?",
+      "options": [
+        "Es concreta y aplicable",
+        "Está dirigida a quien la recibe",
+        "Usa muchos términos técnicos",
+        "Se basa en los hallazgos",
+        "Sirve para cualquier caso"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Las recomendaciones genéricas o demasiado técnicas rara vez se aplican."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Integrar resultados implica ___ la información de entrevista, observación y tests.",
+      "options": [
+        "triangular",
+        "copiar",
+        "promediar",
+        "omitir"
+      ],
+      "answer": 0,
+      "explanation": "Triangular las fuentes permite llegar a conclusiones más sólidas."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Un colegio solicita un informe sobre un estudiante de 10 años con bajo rendimiento.",
+      "question": "¿Qué información incluyes?",
+      "options": [
+        "Toda la historia familiar",
+        "Solo lo pertinente a la pregunta de derivación",
+        "Los puntajes brutos sin interpretar",
+        "Diagnósticos de otros familiares"
+      ],
+      "answer": 1,
+      "explanation": "El informe debe responder la pregunta y proteger la información no pertinente."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada sección con su contenido.",
+      "pairs": [
+        [
+          "Motivo",
+          "Por qué se solicitó la evaluación"
+        ],
+        [
+          "Procedimiento",
+          "Instrumentos aplicados y sesiones realizadas"
+        ],
+        [
+          "Conclusiones",
+          "Respuesta integrada a la pregunta"
+        ],
+        [
+          "Recomendaciones",
+          "Acciones sugeridas"
+        ]
+      ],
+      "explanation": "Cada sección cumple una función distinta."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Lenguaje adecuado o inadecuado para un informe?",
+      "items": [
+        [
+          "Mantuvo contacto visual y respondió con frases completas",
+          0
+        ],
+        [
+          "Es un psicópata manipulador",
+          1
+        ],
+        [
+          "Obtuvo un rendimiento en el rango promedio",
+          0
+        ],
+        [
+          "Claramente la madre tiene la culpa",
+          1
+        ],
+        [
+          "Se sugiere una evaluación neurológica complementaria",
+          0
+        ]
+      ],
+      "categories": [
+        "Adecuado",
+        "Inadecuado"
+      ],
+      "explanation": "El lenguaje adecuado describe, fundamenta y evita juicios o etiquetas sin respaldo."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Un informe debe incluir toda la información obtenida, aunque no responda la pregunta de derivación.",
+      "answer": false,
+      "explanation": "Incluir información no pertinente puede dañar a la persona evaluada."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "En la evaluación terapéutica de Finn, la devolución debe:",
+      "options": [
+        "Involucrar al consultante en la comprensión de los resultados",
+        "Evitarse",
+        "Limitarse a entregar puntajes",
+        "Hacerse solo por escrito"
+      ],
+      "answer": 0,
+      "explanation": "La evaluación se vuelve una experiencia terapéutica en sí misma."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "En APA 7, una cita con tres o más autores se abrevia con el primer autor seguido de ___.",
+      "options": [
+        "et al.",
+        "y otros",
+        "ibid.",
+        "op. cit."
+      ],
+      "answer": 0,
+      "explanation": "A partir de la séptima edición, \"et al.\" se usa desde la primera cita."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada elemento del informe con su ejemplo.",
+      "pairs": [
+        [
+          "Dato observado",
+          "\"Lloró al hablar de su padre\""
+        ],
+        [
+          "Interpretación",
+          "\"Presenta dolor asociado al vínculo paterno\""
+        ],
+        [
+          "Recomendación",
+          "\"Explorar el duelo en psicoterapia\""
+        ],
+        [
+          "Limitación",
+          "\"La evaluación se hizo en una sola sesión\""
+        ]
+      ],
+      "explanation": "Separar datos e interpretaciones hace el informe más confiable."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Un informe psicológico debe escribirse pensando en quién lo va a leer.",
+      "answer": true,
+      "explanation": "El destinatario define el lenguaje y el foco."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "La sección de ___ responde de forma integrada a la pregunta de derivación.",
+      "options": [
+        "conclusiones",
+        "anexos",
+        "identificación",
+        "portada"
+      ],
+      "answer": 0,
+      "explanation": "Las conclusiones son el corazón del informe."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Cuál de estas frases es una interpretación y no un dato?",
+      "options": [
+        "\"Presenta baja tolerancia a la frustración\"",
+        "\"Rompió la hoja al equivocarse\"",
+        "\"Tardó 12 minutos en la tarea\"",
+        "\"Dijo: no sirvo para esto\""
+      ],
+      "answer": 0,
+      "explanation": "Las otras tres frases describen conductas observables."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Dato o interpretación?",
+      "items": [
+        [
+          "Obtuvo 92 en el índice de comprensión verbal",
+          0
+        ],
+        [
+          "Su funcionamiento intelectual es promedio",
+          1
+        ],
+        [
+          "Evitó el contacto visual",
+          0
+        ],
+        [
+          "Muestra rasgos de ansiedad social",
+          1
+        ],
+        [
+          "Llegó 20 minutos tarde a ambas sesiones",
+          0
+        ]
+      ],
+      "categories": [
+        "Dato",
+        "Interpretación"
+      ],
+      "explanation": "Separar datos e interpretaciones permite que el lector evalúe tus conclusiones."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "Una madre te pide una copia completa del informe de su hija de 16 años, que te contó cosas en confianza.",
+      "question": "¿Qué haces?",
+      "options": [
+        "Entregar todo",
+        "Conversar con la adolescente, entregar a la madre lo pertinente y resguardar lo demás según la normativa",
+        "Negarte a entregar cualquier información",
+        "Pedirle a la hija que no cuente nada más"
+      ],
+      "answer": 1,
+      "explanation": "Se equilibran los derechos de la adolescente con los de sus padres."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena los elementos de una referencia APA 7 de un libro.",
+      "items": [
+        "Autor",
+        "Año",
+        "Título en cursiva",
+        "Editorial"
+      ],
+      "explanation": "Un ejemplo es: Beck, J. S. (2021). Cognitive behavior therapy. Guilford Press."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Las recomendaciones de un informe deben basarse en los resultados de la evaluación.",
+      "answer": true,
+      "explanation": "Cada recomendación debe poder vincularse con un hallazgo."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "En un informe, el verbo \"refiere\" indica algo que la persona ___.",
+      "options": [
+        "relata",
+        "observa",
+        "mide",
+        "diagnostica"
+      ],
+      "answer": 0,
+      "explanation": "Este verbo permite distinguir lo relatado de lo observado."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué frase respeta mejor la confidencialidad en un informe para el colegio?",
+      "options": [
+        "\"Presenta dificultades emocionales que se sugiere abordar en psicoterapia\"",
+        "\"Sus padres se están separando por una infidelidad\"",
+        "\"Su abuelo tiene esquizofrenia\"",
+        "\"Relató un secreto familiar\""
+      ],
+      "answer": 0,
+      "explanation": "Se informa lo necesario para actuar, sin revelar detalles privados."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿En qué sección va cada frase?",
+      "items": [
+        [
+          "Se aplicó el WISC-V en dos sesiones",
+          0
+        ],
+        [
+          "Obtuvo un CI total de 104",
+          1
+        ],
+        [
+          "Se sugiere apoyo psicopedagógico",
+          2
+        ],
+        [
+          "Se entrevistó a la madre y a la profesora",
+          0
+        ],
+        [
+          "Rindió bajo en velocidad de procesamiento",
+          1
+        ],
+        [
+          "Se recomienda reevaluar en un año",
+          2
+        ]
+      ],
+      "categories": [
+        "Procedimiento",
+        "Resultados",
+        "Recomendaciones"
+      ],
+      "explanation": "Cada sección responde a una pregunta distinta."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "El informe va dirigido a una profesora sin formación en psicología.",
+      "question": "¿Cómo presentas un CI total de 85?",
+      "options": [
+        "Explicando que está en el rango promedio bajo, con ejemplos de lo que significa en clases",
+        "Anotando solo el número",
+        "Diciendo que tiene una discapacidad",
+        "Omitiéndolo"
+      ],
+      "answer": 0,
+      "explanation": "Se traduce el dato a un lenguaje útil para el lector."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "En APA 7, ¿cómo se cita en el texto un libro de García, López y Soto (2020)?",
+      "options": [
+        "(García et al., 2020)",
+        "(García, López y Soto, 2020)",
+        "(García y otros, 2020)",
+        "(García, 2020)"
+      ],
+      "answer": 0,
+      "explanation": "Con tres o más autores se usa \"et al.\" desde la primera cita."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena el proceso de escritura de un informe.",
+      "items": [
+        "Releer la pregunta de derivación",
+        "Organizar los datos por fuente",
+        "Integrar e interpretar",
+        "Redactar conclusiones y recomendaciones",
+        "Revisar el lenguaje y la confidencialidad"
+      ],
+      "explanation": "Escribir un buen informe también requiere un proceso ordenado."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Qué errores son frecuentes en los informes psicológicos?",
+      "options": [
+        "Exceso de jerga técnica",
+        "Conclusiones sin datos que las respalden",
+        "Copiar interpretaciones genéricas del manual",
+        "Responder la pregunta de derivación",
+        "Describir conductas observables"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Responder la pregunta de derivación y describir conductas observables son buenas prácticas."
+    }
+  ],
+  "et": [
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada principio ético con su significado.",
+      "pairs": [
+        [
+          "Beneficencia",
+          "Buscar el bienestar del paciente"
+        ],
+        [
+          "No maleficencia",
+          "Evitar causar daño"
+        ],
+        [
+          "Autonomía",
+          "Respetar decisiones informadas"
+        ],
+        [
+          "Justicia",
+          "Tratar a todos con equidad"
+        ]
+      ],
+      "explanation": "Son principios descritos por Beauchamp y Childress y adaptados a la psicología por Kitchener (1984)."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Atender en terapia a un amigo cercano es una relación dual que conviene evitar.",
+      "answer": true,
+      "explanation": "Dos roles simultáneos comprometen la objetividad y pueden dañar al paciente."
+    },
+    {
+      "type": "multi",
+      "difficulty": 2,
+      "question": "¿Cuáles son límites reconocidos de la confidencialidad?",
+      "options": [
+        "Riesgo grave para la vida del paciente",
+        "Riesgo grave para terceros",
+        "Sospecha de vulneración de derechos de un niño",
+        "Curiosidad de un familiar",
+        "Término del proceso terapéutico"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La confidencialidad se mantiene incluso después de terminar la terapia."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Una estudiante en práctica recibe un caso de trastorno alimentario grave para el que no tiene formación.",
+      "question": "¿Qué corresponde hacer?",
+      "options": [
+        "Atenderlo igual para aprender",
+        "Consultar en supervisión y evaluar una derivación",
+        "Rechazarlo sin dar explicación",
+        "Buscar técnicas en internet"
+      ],
+      "answer": 1,
+      "explanation": "Trabajar dentro de la propia competencia exige supervisión y, si corresponde, derivar."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "El consentimiento informado debe incluir los ___ de la confidencialidad.",
+      "options": [
+        "límites",
+        "costos",
+        "beneficios",
+        "horarios"
+      ],
+      "answer": 0,
+      "explanation": "La persona debe saber en qué casos la confidencialidad puede romperse."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena los pasos para resolver un dilema ético.",
+      "items": [
+        "Identificar el problema",
+        "Revisar el código de ética y la normativa",
+        "Consultar en supervisión o con colegas",
+        "Evaluar alternativas y consecuencias",
+        "Decidir, actuar y documentar"
+      ],
+      "explanation": "Un proceso explícito protege al paciente y al profesional."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Se puede romper la confidencialidad en cada caso?",
+      "items": [
+        [
+          "Riesgo vital inminente del paciente",
+          0
+        ],
+        [
+          "La jefatura del paciente pide información",
+          1
+        ],
+        [
+          "Sospecha de abuso a un niño",
+          0
+        ],
+        [
+          "Un periodista pregunta",
+          1
+        ],
+        [
+          "Orden judicial",
+          0
+        ],
+        [
+          "Un familiar adulto quiere saber de qué habla",
+          1
+        ]
+      ],
+      "categories": [
+        "Sí",
+        "No"
+      ],
+      "explanation": "Solo los límites legales y el riesgo grave justifican romperla."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Una relación sexual con un paciente es aceptable si ambos la consienten.",
+      "answer": false,
+      "explanation": "Está prohibida por todos los códigos de ética: la asimetría de poder invalida el consentimiento."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "¿Qué principio se vulnera al usar una técnica sin formación adecuada?",
+      "options": [
+        "Competencia profesional",
+        "Autonomía",
+        "Justicia",
+        "Fidelidad"
+      ],
+      "answer": 0,
+      "explanation": "Trabajar dentro de la propia competencia es una obligación ética."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "El secreto profesional se mantiene ___ de terminada la terapia.",
+      "options": [
+        "después",
+        "solo antes",
+        "hasta un año",
+        "nunca"
+      ],
+      "answer": 0,
+      "explanation": "La obligación no termina con el proceso."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Un paciente te ofrece un regalo costoso al terminar el proceso.",
+      "question": "¿Qué es lo más adecuado?",
+      "options": [
+        "Aceptarlo siempre",
+        "Rechazarlo con brusquedad",
+        "Reflexionar sobre su significado, considerar su valor y lo que dice el código, y conversarlo",
+        "Aceptarlo sin mencionarlo"
+      ],
+      "answer": 2,
+      "explanation": "Los regalos se analizan según su valor, contexto y significado clínico."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "El consentimiento informado debe pedirse antes de comenzar la intervención.",
+      "answer": true,
+      "explanation": "Además, puede revisarse durante el proceso."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "Un vínculo profesional y personal simultáneo con un paciente se llama relación ___.",
+      "options": [
+        "dual",
+        "paralela",
+        "cruzada",
+        "mixta"
+      ],
+      "answer": 0,
+      "explanation": "Este tipo de relación compromete la objetividad."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "Un colega te cuenta en un café detalles identificables de un paciente. ¿Qué se vulnera?",
+      "options": [
+        "La confidencialidad",
+        "La autonomía",
+        "La competencia",
+        "La justicia"
+      ],
+      "answer": 0,
+      "explanation": "Los casos se comentan solo en supervisión y sin datos identificables."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Qué principio se aplica en cada caso?",
+      "items": [
+        [
+          "Respetar que el paciente rechace una técnica",
+          0
+        ],
+        [
+          "Elegir la intervención con mejor evidencia",
+          1
+        ],
+        [
+          "Atender sin discriminar",
+          2
+        ],
+        [
+          "Informar alternativas de tratamiento",
+          0
+        ],
+        [
+          "Ofrecer tarifas diferenciadas según ingresos",
+          2
+        ],
+        [
+          "Buscar el bienestar del paciente",
+          1
+        ]
+      ],
+      "categories": [
+        "Autonomía",
+        "Beneficencia",
+        "Justicia"
+      ],
+      "explanation": "Los principios orientan decisiones concretas."
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "case": "Atiendes a una adolescente de 15 años que te pide no contar a sus padres que bebe alcohol algunos fines de semana. No hay otros riesgos.",
+      "question": "¿Qué es lo más adecuado?",
+      "options": [
+        "Informar de inmediato a los padres",
+        "Mantener la confidencialidad trabajando el tema, habiendo explicado desde el inicio en qué casos se rompería",
+        "Suspender la terapia",
+        "Pedir autorización al colegio"
+      ],
+      "answer": 1,
+      "explanation": "Si no hay riesgo grave, se prioriza la alianza, siempre de acuerdo con la normativa local."
+    },
+    {
+      "type": "match",
+      "difficulty": 3,
+      "question": "Une cada situación con el deber ético que cumple.",
+      "pairs": [
+        [
+          "Derivar un caso fuera de tu formación",
+          "Competencia"
+        ],
+        [
+          "Explicar los límites de la confidencialidad",
+          "Consentimiento informado"
+        ],
+        [
+          "No atender a tu cuñado",
+          "Evitar relaciones duales"
+        ],
+        [
+          "Reportar sospecha de maltrato infantil",
+          "Deber de protección"
+        ]
+      ],
+      "explanation": "Los códigos de ética también se aplican en decisiones cotidianas."
+    },
+    {
+      "type": "tf",
+      "difficulty": 1,
+      "question": "Un psicólogo puede publicar el caso de un paciente con su nombre si el caso es interesante.",
+      "answer": false,
+      "explanation": "Nunca puede hacerlo sin consentimiento, y siempre debe resguardar la identidad del paciente."
+    },
+    {
+      "type": "fill",
+      "difficulty": 1,
+      "question": "El principio de ___ exige respetar las decisiones informadas del paciente.",
+      "options": [
+        "autonomía",
+        "justicia",
+        "beneficencia",
+        "fidelidad"
+      ],
+      "answer": 0,
+      "explanation": "Esto supone entregarle información suficiente para decidir."
+    },
+    {
+      "type": "mc",
+      "difficulty": 2,
+      "question": "Un paciente te envía una solicitud de amistad a tu red social personal. ¿Qué corresponde?",
+      "options": [
+        "No aceptarla y, si es necesario, conversarlo en sesión",
+        "Aceptarla para fortalecer el vínculo",
+        "Bloquearlo y terminar la terapia",
+        "Aceptarla y no mencionarlo"
+      ],
+      "answer": 0,
+      "explanation": "Así se cuidan los límites sin dañar la alianza."
+    },
+    {
+      "type": "classify",
+      "difficulty": 2,
+      "question": "¿Práctica adecuada o falta ética?",
+      "items": [
+        [
+          "Supervisar un caso difícil",
+          0
+        ],
+        [
+          "Atender a un familiar",
+          1
+        ],
+        [
+          "Derivar cuando corresponde",
+          0
+        ],
+        [
+          "Comentar un caso con amigos",
+          1
+        ],
+        [
+          "Informar los honorarios desde el inicio",
+          0
+        ],
+        [
+          "Prometer resultados garantizados",
+          1
+        ]
+      ],
+      "categories": [
+        "Adecuada",
+        "Falta ética"
+      ],
+      "explanation": "Los códigos de ética orientan cada una de estas situaciones."
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "case": "Durante una sesión, un paciente relata un plan concreto para dañar a su expareja.",
+      "question": "¿Qué corresponde hacer?",
+      "options": [
+        "Evaluar el riesgo y activar el deber de protección según la normativa",
+        "Mantener el secreto en cualquier caso",
+        "Terminar la terapia de inmediato",
+        "Ignorarlo si parece solo enojado"
+      ],
+      "answer": 0,
+      "explanation": "El riesgo grave para terceros es un límite de la confidencialidad."
+    },
+    {
+      "type": "mc",
+      "difficulty": 3,
+      "question": "Según Kitchener (1984), las decisiones éticas combinan:",
+      "options": [
+        "La intuición moral y una evaluación crítica basada en principios",
+        "Solo las reglas legales",
+        "Solo la opinión del paciente",
+        "Lo que hace la mayoría de los colegas"
+      ],
+      "answer": 0,
+      "explanation": "Su modelo es una de las bases de la ética en psicología."
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Ordena el proceso de consentimiento informado.",
+      "items": [
+        "Explicar objetivos y procedimientos",
+        "Informar los límites de la confidencialidad",
+        "Resolver dudas",
+        "Obtener el acuerdo voluntario",
+        "Registrar el consentimiento"
+      ],
+      "explanation": "El consentimiento es un proceso, no solo una firma."
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "question": "¿Cuáles son relaciones duales?",
+      "options": [
+        "Ser terapeuta y profesor de la misma persona",
+        "Atender al hijo de un amigo cercano",
+        "Tener un negocio con un paciente",
+        "Derivar a un colega",
+        "Supervisar tus casos con un colega"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Derivar a un colega y supervisar los casos son buenas prácticas."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fundadores",
+    "name": "Fundadores",
+    "color": "slate"
+  },
+  {
+    "id": "psicoanalisis",
+    "name": "Psicoanálisis",
+    "color": "rose"
+  },
+  {
+    "id": "conductismo",
+    "name": "Conductismo",
+    "color": "amber"
+  },
+  {
+    "id": "cognitivo",
+    "name": "Cognitivo-conductual",
+    "color": "blue"
+  },
+  {
+    "id": "cognicion",
+    "name": "Cognición y neurociencia",
+    "color": "violet"
+  },
+  {
+    "id": "humanismo",
+    "name": "Humanismo y existencial",
+    "color": "green"
+  },
+  {
+    "id": "desarrollo",
+    "name": "Desarrollo y educación",
+    "color": "teal"
+  },
+  {
+    "id": "sistemica",
+    "name": "Sistémica",
+    "color": "indigo"
+  },
+  {
+    "id": "social",
+    "name": "Psicología social",
+    "color": "coral"
+  },
+  {
+    "id": "critica",
+    "name": "Pensamiento crítico",
+    "color": "plum"
+  },
+  {
+    "id": "organizacional",
+    "name": "Organizacional",
+    "color": "sand"
+  },
+  {
+    "id": "forense",
+    "name": "Jurídica y forense",
+    "color": "lime"
+  }
+]

@@ -1,0 +1,1060 @@
+{
+  "clinica": {
+    "pairs": [
+      {
+        "term": "Encuadre",
+        "definition": "Acuerdos que ordenan el trabajo terapéutico: horarios, honorarios y reglas"
+      },
+      {
+        "term": "Rapport",
+        "definition": "Clima de confianza entre quien entrevista y quien consulta"
+      },
+      {
+        "term": "Alianza terapéutica",
+        "definition": "Acuerdo en metas y tareas, sumado a un vínculo de confianza"
+      },
+      {
+        "term": "Transferencia",
+        "definition": "Sentimientos del pasado que el paciente dirige hacia el terapeuta"
+      },
+      {
+        "term": "Contratransferencia",
+        "definition": "Reacciones emocionales del terapeuta hacia el paciente"
+      },
+      {
+        "term": "Insight",
+        "definition": "Conciencia de la propia condición o problema"
+      },
+      {
+        "term": "Anhedonia",
+        "definition": "Incapacidad de experimentar placer"
+      },
+      {
+        "term": "Delirio",
+        "definition": "Creencia falsa que no cede ante la argumentación"
+      },
+      {
+        "term": "Alucinación",
+        "definition": "Percepción sin un estímulo externo real"
+      },
+      {
+        "term": "Obsesión",
+        "definition": "Pensamiento intrusivo que genera malestar"
+      },
+      {
+        "term": "Compulsión",
+        "definition": "Conducta repetitiva que busca reducir el malestar"
+      },
+      {
+        "term": "Pensamiento automático",
+        "definition": "Idea rápida que surge espontáneamente ante una situación"
+      },
+      {
+        "term": "Creencia nuclear",
+        "definition": "Idea profunda y global sobre uno mismo, los demás o el mundo"
+      },
+      {
+        "term": "Reestructuración cognitiva",
+        "definition": "Evaluar un pensamiento y construir alternativas más ajustadas"
+      },
+      {
+        "term": "Exposición",
+        "definition": "Enfrentar gradualmente lo temido sin escapar"
+      },
+      {
+        "term": "Activación conductual",
+        "definition": "Programar actividades de logro y de agrado"
+      },
+      {
+        "term": "Comorbilidad",
+        "definition": "Presencia simultánea de dos o más trastornos"
+      },
+      {
+        "term": "Psicoeducación",
+        "definition": "Explicar al paciente su problema y su tratamiento"
+      }
+    ],
+    "trueFalse": [
+      {
+        "statement": "La contratransferencia corresponde a las reacciones emocionales del terapeuta hacia el paciente.",
+        "answer": true,
+        "explanation": "Bien trabajada, es una fuente de información clínica."
+      },
+      {
+        "statement": "El diagnóstico debe hacerse siempre en la primera entrevista.",
+        "answer": false,
+        "explanation": "Suele requerir varias sesiones y distintas fuentes de información."
+      },
+      {
+        "statement": "En la TCC, terapeuta y paciente trabajan de forma colaborativa.",
+        "answer": true,
+        "explanation": "Beck lo llamó empirismo colaborativo."
+      },
+      {
+        "statement": "Las compulsiones le producen placer a quien las realiza.",
+        "answer": false,
+        "explanation": "Buscan reducir el malestar que generan las obsesiones; no producen placer."
+      },
+      {
+        "statement": "Preguntar directamente por ideación suicida es parte de una buena evaluación.",
+        "answer": true,
+        "explanation": "Preguntar no aumenta el riesgo y permite intervenir a tiempo."
+      },
+      {
+        "statement": "Una ilusión es percibir algo sin que exista un estímulo.",
+        "answer": false,
+        "explanation": "Eso es una alucinación; en la ilusión hay un estímulo real que se percibe deformado."
+      },
+      {
+        "statement": "La evitación mantiene la ansiedad a largo plazo.",
+        "answer": true,
+        "explanation": "Alivia en el momento, pero impide aprender que lo temido es manejable."
+      },
+      {
+        "statement": "La psicoeducación reemplaza por completo a la psicoterapia.",
+        "answer": false,
+        "explanation": "Es un complemento valioso, no un reemplazo."
+      },
+      {
+        "statement": "El DSM-5-TR y la CIE-11 son sistemas de clasificación diagnóstica.",
+        "answer": true,
+        "explanation": "El primero es de la APA y el segundo, de la OMS."
+      },
+      {
+        "statement": "La anhedonia es un síntoma exclusivo de la esquizofrenia.",
+        "answer": false,
+        "explanation": "Es un síntoma central de la depresión y aparece en varios cuadros."
+      },
+      {
+        "statement": "La activación conductual es una intervención con respaldo empírico para la depresión.",
+        "answer": true,
+        "explanation": "Busca recuperar actividades de logro y agrado."
+      },
+      {
+        "statement": "En la exposición, lo ideal es escapar apenas aparece la ansiedad.",
+        "answer": false,
+        "explanation": "Escapar refuerza el miedo; la ansiedad debe bajar sin huir."
+      },
+      {
+        "statement": "El examen mental describe el funcionamiento psíquico observado durante la entrevista.",
+        "answer": true,
+        "explanation": "Incluye apariencia, afecto, pensamiento, juicio e insight, entre otras áreas."
+      },
+      {
+        "statement": "Freud desarrolló la terapia cognitiva.",
+        "answer": false,
+        "explanation": "La terapia cognitiva fue desarrollada por Aaron T. Beck."
+      },
+      {
+        "statement": "El encuadre incluye informar los límites de la confidencialidad.",
+        "answer": true,
+        "explanation": "Forma parte del consentimiento informado."
+      },
+      {
+        "statement": "Una persona sin insight siempre reconoce que tiene un problema.",
+        "answer": false,
+        "explanation": "Justamente, la falta de insight implica no reconocerlo."
+      }
+    ]
+  },
+  "organizacional": {
+    "pairs": [
+      {
+        "term": "Clima laboral",
+        "definition": "Percepción compartida del ambiente de trabajo"
+      },
+      {
+        "term": "Cultura organizacional",
+        "definition": "Supuestos, valores y prácticas compartidas por la organización"
+      },
+      {
+        "term": "Burnout",
+        "definition": "Agotamiento, despersonalización y baja realización por el trabajo"
+      },
+      {
+        "term": "Reclutamiento",
+        "definition": "Atraer candidatos para un puesto"
+      },
+      {
+        "term": "Selección",
+        "definition": "Elegir a la persona más idónea para el cargo"
+      },
+      {
+        "term": "Inducción",
+        "definition": "Integrar a una persona recién contratada"
+      },
+      {
+        "term": "Análisis del puesto",
+        "definition": "Describir las tareas y los requisitos de un cargo"
+      },
+      {
+        "term": "Competencia laboral",
+        "definition": "Conocimientos, habilidades y actitudes para desempeñar una tarea"
+      },
+      {
+        "term": "Motivación intrínseca",
+        "definition": "Impulso que nace del interés por la tarea misma"
+      },
+      {
+        "term": "Factores higiénicos",
+        "definition": "Condiciones que evitan la insatisfacción laboral"
+      },
+      {
+        "term": "Liderazgo transformacional",
+        "definition": "Liderazgo que inspira y estimula el desarrollo de las personas"
+      },
+      {
+        "term": "Seguridad psicológica",
+        "definition": "Confianza para opinar o equivocarse sin temor a castigo"
+      },
+      {
+        "term": "Rotación de personal",
+        "definition": "Salida y reemplazo de trabajadores en un período"
+      },
+      {
+        "term": "Riesgos psicosociales",
+        "definition": "Condiciones laborales que pueden dañar la salud mental"
+      },
+      {
+        "term": "Evaluación de desempeño",
+        "definition": "Valoración sistemática del trabajo de una persona"
+      },
+      {
+        "term": "Efecto Hawthorne",
+        "definition": "Cambio de conducta al sentirse observado"
+      }
+    ],
+    "trueFalse": [
+      {
+        "statement": "El clima laboral puede medirse con encuestas a los trabajadores.",
+        "answer": true,
+        "explanation": "Es una de las herramientas más usadas en diagnóstico organizacional."
+      },
+      {
+        "statement": "Según Herzberg, el sueldo es el principal factor motivador.",
+        "answer": false,
+        "explanation": "Para Herzberg, el sueldo es un factor higiénico: evita la insatisfacción, pero no motiva."
+      },
+      {
+        "statement": "La entrevista estructurada predice mejor el desempeño que la no estructurada.",
+        "answer": true,
+        "explanation": "Así lo muestran los metaanálisis, como el de Schmidt y Hunter (1998)."
+      },
+      {
+        "statement": "El burnout es lo mismo que el cansancio de fin de semana.",
+        "answer": false,
+        "explanation": "Es un síndrome crónico con tres dimensiones: agotamiento, despersonalización y baja realización."
+      },
+      {
+        "statement": "La Teoría Y supone que las personas pueden buscar responsabilidad en su trabajo.",
+        "answer": true,
+        "explanation": "McGregor la contrapuso a la Teoría X."
+      },
+      {
+        "statement": "Reclutar y seleccionar significan lo mismo.",
+        "answer": false,
+        "explanation": "Reclutar es atraer candidatos; seleccionar es elegir entre ellos."
+      },
+      {
+        "statement": "La seguridad psicológica favorece que los equipos reporten sus errores.",
+        "answer": true,
+        "explanation": "Edmondson (1999) lo mostró en equipos de trabajo."
+      },
+      {
+        "statement": "La grafología es un método válido para seleccionar personal.",
+        "answer": false,
+        "explanation": "Su capacidad para predecir el desempeño es prácticamente nula."
+      },
+      {
+        "statement": "Los estudios Hawthorne dieron origen a la escuela de relaciones humanas.",
+        "answer": true,
+        "explanation": "Mostraron la importancia de lo social en el trabajo."
+      },
+      {
+        "statement": "La cultura organizacional cambia rápidamente con un nuevo reglamento.",
+        "answer": false,
+        "explanation": "Sus supuestos básicos son profundos y cambian lentamente."
+      },
+      {
+        "statement": "Una buena inducción ayuda a disminuir la rotación temprana.",
+        "answer": true,
+        "explanation": "Facilita la adaptación a la organización."
+      },
+      {
+        "statement": "El liderazgo laissez-faire se caracteriza por una supervisión muy estricta.",
+        "answer": false,
+        "explanation": "Al contrario: el líder casi no interviene."
+      },
+      {
+        "statement": "Lillian Gilbreth fue pionera de la psicología industrial.",
+        "answer": true,
+        "explanation": "Unió la eficiencia con el bienestar del trabajador."
+      },
+      {
+        "statement": "Los riesgos psicosociales solo afectan a quienes trabajan en oficinas.",
+        "answer": false,
+        "explanation": "Están presentes en todo tipo de trabajo."
+      },
+      {
+        "statement": "El análisis del puesto es el punto de partida de la selección.",
+        "answer": true,
+        "explanation": "Define qué se necesita evaluar en los candidatos."
+      },
+      {
+        "statement": "Maslow propuso la teoría bifactorial de la motivación.",
+        "answer": false,
+        "explanation": "La teoría bifactorial es de Herzberg; Maslow propuso la jerarquía de necesidades."
+      }
+    ]
+  },
+  "forense": {
+    "pairs": [
+      {
+        "term": "Perito",
+        "definition": "Profesional que evalúa por encargo de un tribunal"
+      },
+      {
+        "term": "Pericia",
+        "definition": "Evaluación experta solicitada en un proceso judicial"
+      },
+      {
+        "term": "Victimización secundaria",
+        "definition": "Daño adicional causado por el trato de las instituciones"
+      },
+      {
+        "term": "Efecto de desinformación",
+        "definition": "Alteración del recuerdo por información posterior al hecho"
+      },
+      {
+        "term": "Entrevista cognitiva",
+        "definition": "Técnica que mejora el recuerdo sin sugestión"
+      },
+      {
+        "term": "CBCA",
+        "definition": "Análisis del contenido de un relato basado en criterios"
+      },
+      {
+        "term": "Psicopatía",
+        "definition": "Rasgos de manipulación, falta de empatía y de remordimiento"
+      },
+      {
+        "term": "PCL-R",
+        "definition": "Escala de Hare para evaluar psicopatía"
+      },
+      {
+        "term": "HCR-20",
+        "definition": "Guía de juicio profesional sobre riesgo de violencia"
+      },
+      {
+        "term": "Daño psíquico",
+        "definition": "Secuelas psicológicas de un hecho traumático"
+      },
+      {
+        "term": "Imputabilidad",
+        "definition": "Capacidad de responder penalmente por un acto"
+      },
+      {
+        "term": "Ciclo de la violencia",
+        "definition": "Tensión, agresión y reconciliación que se repiten"
+      },
+      {
+        "term": "Rueda de reconocimiento",
+        "definition": "Presentación de personas para identificar a un sospechoso"
+      },
+      {
+        "term": "Memoria reconstructiva",
+        "definition": "Recordar implica reconstruir y no reproducir"
+      },
+      {
+        "term": "Competencias parentales",
+        "definition": "Capacidades para cuidar y proteger a un hijo"
+      },
+      {
+        "term": "Credibilidad del relato",
+        "definition": "Calidad y consistencia de un testimonio según criterios"
+      }
+    ],
+    "trueFalse": [
+      {
+        "statement": "La memoria es reconstructiva y puede alterarse con preguntas sugestivas.",
+        "answer": true,
+        "explanation": "Loftus lo demostró en numerosos estudios."
+      },
+      {
+        "statement": "El perito debe actuar también como terapeuta de la persona evaluada.",
+        "answer": false,
+        "explanation": "Mezclar ambos roles es una relación dual."
+      },
+      {
+        "statement": "La Ley 21.057 busca evitar la victimización secundaria de niños, niñas y adolescentes.",
+        "answer": true,
+        "explanation": "Regula la entrevista investigativa videograbada."
+      },
+      {
+        "statement": "La PCL-R se puntúa de 0 a 100.",
+        "answer": false,
+        "explanation": "Se puntúa de 0 a 40: son 20 ítems con puntajes de 0 a 2."
+      },
+      {
+        "statement": "Repetir muchas veces una entrevista puede contaminar el relato.",
+        "answer": true,
+        "explanation": "Además, aumenta la victimización secundaria."
+      },
+      {
+        "statement": "El CBCA evalúa el nerviosismo de quien declara.",
+        "answer": false,
+        "explanation": "Analiza el contenido del relato, no la conducta de quien declara."
+      },
+      {
+        "statement": "Psicopatía y trastorno antisocial de la personalidad no son exactamente lo mismo.",
+        "answer": true,
+        "explanation": "La psicopatía incluye rasgos afectivos e interpersonales específicos."
+      },
+      {
+        "statement": "La confidencialidad es absoluta en una evaluación pericial.",
+        "answer": false,
+        "explanation": "El informe va al tribunal, y eso debe explicarse desde el inicio."
+      },
+      {
+        "statement": "Münsterberg fue un pionero de la psicología forense.",
+        "answer": true,
+        "explanation": "Publicó \"On the witness stand\" en 1908."
+      },
+      {
+        "statement": "La entrevista cognitiva usa preguntas sugestivas para ayudar a recordar.",
+        "answer": false,
+        "explanation": "Evita la sugestión: usa relato libre y reinstauración del contexto."
+      },
+      {
+        "statement": "El HCR-20 considera factores históricos, clínicos y de gestión del riesgo.",
+        "answer": true,
+        "explanation": "Es una guía de juicio profesional estructurado."
+      },
+      {
+        "statement": "Una rueda de reconocimiento es justa aunque el sospechoso sea el único que calza con la descripción.",
+        "answer": false,
+        "explanation": "Esa rueda está sesgada: los distractores deben parecerse a la descripción."
+      },
+      {
+        "statement": "La evaluación de riesgo busca estimar y gestionar la probabilidad de violencia.",
+        "answer": true,
+        "explanation": "No solo predice: también orienta la intervención."
+      },
+      {
+        "statement": "Un perito puede afirmar con certeza absoluta si alguien miente.",
+        "answer": false,
+        "explanation": "No existe un método psicológico infalible para detectar mentiras."
+      },
+      {
+        "statement": "Walker describió el ciclo de la violencia en relaciones de pareja.",
+        "answer": true,
+        "explanation": "Lo publicó en \"The battered woman\" (1979)."
+      },
+      {
+        "statement": "El informe pericial debe incluir toda la historia de la persona, sea pertinente o no.",
+        "answer": false,
+        "explanation": "Se limita a lo necesario para responder la pregunta del tribunal."
+      }
+    ]
+  },
+  "educacional": {
+    "pairs": [
+      {
+        "term": "Asimilación",
+        "definition": "Incorporar lo nuevo a esquemas existentes"
+      },
+      {
+        "term": "Acomodación",
+        "definition": "Modificar los esquemas ante información nueva"
+      },
+      {
+        "term": "Esquema",
+        "definition": "Estructura mental que organiza la experiencia"
+      },
+      {
+        "term": "Zona de desarrollo próximo",
+        "definition": "Lo que se logra con ayuda de alguien más competente"
+      },
+      {
+        "term": "Andamiaje",
+        "definition": "Apoyo temporal que se retira gradualmente"
+      },
+      {
+        "term": "Autoeficacia",
+        "definition": "Confianza en la propia capacidad para lograr una tarea"
+      },
+      {
+        "term": "Mentalidad de crecimiento",
+        "definition": "Creer que las habilidades se desarrollan con esfuerzo"
+      },
+      {
+        "term": "Apego seguro",
+        "definition": "Vínculo que permite explorar el mundo con confianza"
+      },
+      {
+        "term": "Permanencia del objeto",
+        "definition": "Saber que algo existe aunque no se vea"
+      },
+      {
+        "term": "Conservación",
+        "definition": "Entender que la cantidad no cambia con la forma"
+      },
+      {
+        "term": "Metacognición",
+        "definition": "Conocer y regular los propios procesos de pensamiento"
+      },
+      {
+        "term": "Aprendizaje significativo",
+        "definition": "Relacionar lo nuevo con lo que ya se sabe"
+      },
+      {
+        "term": "Motivación extrínseca",
+        "definition": "Impulso que depende de premios o castigos externos"
+      },
+      {
+        "term": "Diseño Universal para el Aprendizaje",
+        "definition": "Enfoque que ofrece múltiples formas de aprender"
+      },
+      {
+        "term": "Necesidades educativas especiales",
+        "definition": "Requerimientos de apoyos adicionales para aprender"
+      },
+      {
+        "term": "Mesosistema",
+        "definition": "Relaciones entre los entornos cercanos del niño"
+      }
+    ],
+    "trueFalse": [
+      {
+        "statement": "Según Piaget, el niño construye activamente su conocimiento.",
+        "answer": true,
+        "explanation": "Explora, asimila y acomoda sus esquemas."
+      },
+      {
+        "statement": "Para Vygotsky, el aprendizaje ocurre solo en el plano individual.",
+        "answer": false,
+        "explanation": "Para Vygotsky, primero ocurre en el plano social y luego se internaliza."
+      },
+      {
+        "statement": "El andamiaje se retira a medida que el estudiante gana autonomía.",
+        "answer": true,
+        "explanation": "Es un apoyo transitorio."
+      },
+      {
+        "statement": "La etapa de operaciones formales ocurre entre los 2 y los 7 años.",
+        "answer": false,
+        "explanation": "Ese rango corresponde a la etapa preoperacional; la formal comienza cerca de los 11 años."
+      },
+      {
+        "statement": "Elogiar el esfuerzo favorece una mentalidad de crecimiento.",
+        "answer": true,
+        "explanation": "Dweck recomienda valorar el proceso más que el talento."
+      },
+      {
+        "statement": "La autoeficacia es lo mismo que la autoestima.",
+        "answer": false,
+        "explanation": "La autoeficacia se refiere a una tarea concreta; la autoestima es una valoración global."
+      },
+      {
+        "statement": "Ainsworth diseñó la situación extraña para estudiar el apego.",
+        "answer": true,
+        "explanation": "Describió los estilos seguro, evitativo y ambivalente."
+      },
+      {
+        "statement": "El Diseño Universal para el Aprendizaje propone un único método de enseñanza para todos.",
+        "answer": false,
+        "explanation": "Propone múltiples formas de representación, expresión e implicación."
+      },
+      {
+        "statement": "Kohlberg describió los niveles preconvencional, convencional y posconvencional.",
+        "answer": true,
+        "explanation": "Cada nivel tiene dos estadios."
+      },
+      {
+        "statement": "Gilligan apoyó sin críticas la teoría de Kohlberg.",
+        "answer": false,
+        "explanation": "La criticó por basarse en muestras de varones y propuso la ética del cuidado."
+      },
+      {
+        "statement": "Bronfenbrenner propuso un modelo ecológico del desarrollo.",
+        "answer": true,
+        "explanation": "Incluye micro, meso, exo, macro y cronosistema."
+      },
+      {
+        "statement": "La motivación extrínseca nace del interés genuino por la tarea.",
+        "answer": false,
+        "explanation": "Esa es la motivación intrínseca."
+      },
+      {
+        "statement": "Ausubel planteó el concepto de aprendizaje significativo.",
+        "answer": true,
+        "explanation": "Lo nuevo se ancla en conocimientos previos."
+      },
+      {
+        "statement": "Según Gardner, existe una sola inteligencia general.",
+        "answer": false,
+        "explanation": "Gardner propuso inteligencias múltiples."
+      },
+      {
+        "statement": "La metacognición implica reflexionar sobre cómo uno aprende.",
+        "answer": true,
+        "explanation": "Permite planificar, monitorear y evaluar el propio aprendizaje."
+      },
+      {
+        "statement": "La permanencia del objeto se adquiere en la adolescencia.",
+        "answer": false,
+        "explanation": "Se adquiere en la etapa sensoriomotora, durante los primeros dos años."
+      }
+    ]
+  },
+  "social": {
+    "pairs": [
+      {
+        "term": "Conformidad",
+        "definition": "Ajustarse a la opinión o la conducta del grupo"
+      },
+      {
+        "term": "Obediencia",
+        "definition": "Seguir las órdenes de una autoridad"
+      },
+      {
+        "term": "Disonancia cognitiva",
+        "definition": "Malestar por tener cogniciones contradictorias"
+      },
+      {
+        "term": "Estereotipo",
+        "definition": "Creencia generalizada sobre los miembros de un grupo"
+      },
+      {
+        "term": "Prejuicio",
+        "definition": "Actitud negativa hacia un grupo"
+      },
+      {
+        "term": "Discriminación",
+        "definition": "Trato desigual hacia alguien por su pertenencia a un grupo"
+      },
+      {
+        "term": "Endogrupo",
+        "definition": "Grupo al que uno pertenece"
+      },
+      {
+        "term": "Exogrupo",
+        "definition": "Grupo al que uno no pertenece"
+      },
+      {
+        "term": "Efecto espectador",
+        "definition": "Hay menos ayuda cuantos más testigos hay"
+      },
+      {
+        "term": "Desindividuación",
+        "definition": "Pérdida de la identidad individual dentro del grupo"
+      },
+      {
+        "term": "Atribución interna",
+        "definition": "Explicar una conducta por rasgos de la persona"
+      },
+      {
+        "term": "Error fundamental de atribución",
+        "definition": "Sobrestimar lo personal y subestimar la situación"
+      },
+      {
+        "term": "Representaciones sociales",
+        "definition": "Conocimiento de sentido común compartido por un grupo"
+      },
+      {
+        "term": "Influencia minoritaria",
+        "definition": "Una minoría consistente logra cambiar a la mayoría"
+      },
+      {
+        "term": "Fortalecimiento comunitario",
+        "definition": "Proceso por el que una comunidad gana control sobre su vida"
+      },
+      {
+        "term": "Investigación-acción",
+        "definition": "Investigar y transformar la realidad al mismo tiempo"
+      }
+    ],
+    "trueFalse": [
+      {
+        "statement": "Asch estudió la conformidad con líneas de distinta longitud.",
+        "answer": true,
+        "explanation": "Los demás participantes eran cómplices que respondían mal a propósito."
+      },
+      {
+        "statement": "En el experimento de Milgram, casi nadie llegó a la descarga máxima.",
+        "answer": false,
+        "explanation": "Cerca del 65 % de los participantes llegó a los 450 voltios."
+      },
+      {
+        "statement": "Un solo aliado en el grupo reduce mucho la conformidad.",
+        "answer": true,
+        "explanation": "Romper la unanimidad debilita la presión grupal."
+      },
+      {
+        "statement": "Estereotipo y discriminación significan lo mismo.",
+        "answer": false,
+        "explanation": "El estereotipo es una creencia; la discriminación, una conducta."
+      },
+      {
+        "statement": "Festinger propuso la teoría de la disonancia cognitiva.",
+        "answer": true,
+        "explanation": "La publicó en 1957."
+      },
+      {
+        "statement": "Según el efecto espectador, más testigos aumentan la probabilidad de recibir ayuda.",
+        "answer": false,
+        "explanation": "Es al revés: la responsabilidad se diluye entre los presentes."
+      },
+      {
+        "statement": "Tajfel mostró que una categorización arbitraria basta para favorecer al propio grupo.",
+        "answer": true,
+        "explanation": "Es el paradigma del grupo mínimo."
+      },
+      {
+        "statement": "Las metas supraordinadas aumentan el conflicto entre grupos.",
+        "answer": false,
+        "explanation": "Lo reducen, porque exigen cooperar."
+      },
+      {
+        "statement": "Moscovici estudió la influencia de las minorías.",
+        "answer": true,
+        "explanation": "La consistencia es clave para que una minoría influya."
+      },
+      {
+        "statement": "El experimento de la prisión de Stanford no ha recibido críticas.",
+        "answer": false,
+        "explanation": "Ha sido muy cuestionado por problemas metodológicos y éticos."
+      },
+      {
+        "statement": "Martín-Baró propuso una psicología de la liberación.",
+        "answer": true,
+        "explanation": "La desarrolló desde El Salvador."
+      },
+      {
+        "statement": "La psicología comunitaria considera a la comunidad un objeto pasivo de intervención.",
+        "answer": false,
+        "explanation": "La considera protagonista de su propio cambio."
+      },
+      {
+        "statement": "La hipótesis del contacto requiere igualdad de estatus y metas comunes.",
+        "answer": true,
+        "explanation": "También cooperación y apoyo institucional."
+      },
+      {
+        "statement": "El error fundamental de atribución consiste en culpar siempre a la situación.",
+        "answer": false,
+        "explanation": "Consiste en sobrestimar las causas personales."
+      },
+      {
+        "statement": "Lewin impulsó la investigación-acción.",
+        "answer": true,
+        "explanation": "Une el conocimiento con la transformación social."
+      },
+      {
+        "statement": "En la variante de Milgram con órdenes por teléfono, la obediencia aumentó.",
+        "answer": false,
+        "explanation": "Bajó mucho: la cercanía de la autoridad aumenta la obediencia."
+      }
+    ]
+  },
+  "sistemica": {
+    "pairs": [
+      {
+        "term": "Causalidad circular",
+        "definition": "Cada conducta es causa y efecto de otras"
+      },
+      {
+        "term": "Homeostasis",
+        "definition": "Tendencia del sistema a mantener su equilibrio"
+      },
+      {
+        "term": "Retroalimentación",
+        "definition": "Información que regula el funcionamiento del sistema"
+      },
+      {
+        "term": "Doble vínculo",
+        "definition": "Mensajes contradictorios sin posibilidad de salir de la relación"
+      },
+      {
+        "term": "Límites difusos",
+        "definition": "Poca diferenciación entre los miembros (aglutinamiento)"
+      },
+      {
+        "term": "Límites rígidos",
+        "definition": "Distancia y escasa comunicación (desligamiento)"
+      },
+      {
+        "term": "Subsistema parental",
+        "definition": "Los padres en su función de cuidado y crianza"
+      },
+      {
+        "term": "Triangulación",
+        "definition": "Involucrar a un tercero en el conflicto de dos"
+      },
+      {
+        "term": "Genograma",
+        "definition": "Mapa gráfico de la familia en varias generaciones"
+      },
+      {
+        "term": "Pregunta circular",
+        "definition": "Explora diferencias y relaciones entre los miembros"
+      },
+      {
+        "term": "Reencuadre",
+        "definition": "Dar un nuevo significado a una misma conducta"
+      },
+      {
+        "term": "Externalización",
+        "definition": "Separar el problema de la identidad de la persona"
+      },
+      {
+        "term": "Pregunta del milagro",
+        "definition": "Imaginar cómo sería la vida sin el problema"
+      },
+      {
+        "term": "Excepciones",
+        "definition": "Momentos en que el problema no ocurre o es menor"
+      },
+      {
+        "term": "Autopoiesis",
+        "definition": "Capacidad de los seres vivos de producirse a sí mismos"
+      },
+      {
+        "term": "Diferenciación del self",
+        "definition": "Sostener la propia postura sin romper el vínculo"
+      }
+    ],
+    "trueFalse": [
+      {
+        "statement": "Para el enfoque sistémico, el síntoma puede cumplir una función en el sistema.",
+        "answer": true,
+        "explanation": "Por eso se analiza en su contexto relacional."
+      },
+      {
+        "statement": "La causalidad lineal es el principio central del pensamiento sistémico.",
+        "answer": false,
+        "explanation": "El principio central es la causalidad circular."
+      },
+      {
+        "statement": "Watzlawick planteó que es imposible no comunicar.",
+        "answer": true,
+        "explanation": "Es el primer axioma de la comunicación humana."
+      },
+      {
+        "statement": "Minuchin desarrolló la terapia narrativa.",
+        "answer": false,
+        "explanation": "Minuchin creó la terapia estructural; la narrativa es de White y Epston."
+      },
+      {
+        "statement": "El genograma representa a la familia en al menos tres generaciones.",
+        "answer": true,
+        "explanation": "Permite ver patrones que se repiten."
+      },
+      {
+        "statement": "Los límites difusos se asocian al desligamiento.",
+        "answer": false,
+        "explanation": "Se asocian al aglutinamiento; el desligamiento corresponde a límites rígidos."
+      },
+      {
+        "statement": "La escuela de Milán propuso la hipotetización, la circularidad y la neutralidad.",
+        "answer": true,
+        "explanation": "Selvini Palazzoli et al. (1980)."
+      },
+      {
+        "statement": "La terapia centrada en soluciones analiza en profundidad el origen del problema.",
+        "answer": false,
+        "explanation": "Se enfoca en construir soluciones y ampliar las excepciones."
+      },
+      {
+        "statement": "Maturana y Varela propusieron el concepto de autopoiesis.",
+        "answer": true,
+        "explanation": "Ambos eran biólogos chilenos."
+      },
+      {
+        "statement": "Gregory Bateson y Margaret Mead nunca trabajaron juntos.",
+        "answer": false,
+        "explanation": "Estuvieron casados e hicieron trabajo de campo juntos en Bali."
+      },
+      {
+        "statement": "En un genograma, las mujeres suelen representarse con un círculo.",
+        "answer": true,
+        "explanation": "Los hombres se representan con un cuadrado."
+      },
+      {
+        "statement": "El reencuadre cambia los hechos ocurridos.",
+        "answer": false,
+        "explanation": "Cambia el significado que se les da, no los hechos."
+      },
+      {
+        "statement": "Bowen describió la triangulación como una forma de bajar la tensión de una díada.",
+        "answer": true,
+        "explanation": "La tensión baja, pero el conflicto no se resuelve."
+      },
+      {
+        "statement": "Virginia Satir fue una terapeuta conductista.",
+        "answer": false,
+        "explanation": "Fue pionera de la terapia familiar, centrada en la comunicación y la autoestima."
+      },
+      {
+        "statement": "Jay Haley desarrolló la terapia estratégica.",
+        "answer": true,
+        "explanation": "Usa directivas y tareas fuera de sesión."
+      },
+      {
+        "statement": "La externalización busca que la persona se identifique con el problema.",
+        "answer": false,
+        "explanation": "Busca separar a la persona del problema."
+      }
+    ]
+  },
+  "transversal": {
+    "pairs": [
+      {
+        "term": "Confiabilidad",
+        "definition": "Consistencia de las mediciones"
+      },
+      {
+        "term": "Validez",
+        "definition": "Grado en que un test mide lo que dice medir"
+      },
+      {
+        "term": "Baremo",
+        "definition": "Norma para comparar un puntaje con un grupo"
+      },
+      {
+        "term": "Percentil",
+        "definition": "Porcentaje del grupo que obtiene un puntaje menor"
+      },
+      {
+        "term": "Test proyectivo",
+        "definition": "Técnica que usa estímulos ambiguos"
+      },
+      {
+        "term": "Estandarización",
+        "definition": "Aplicación y puntuación iguales para todas las personas"
+      },
+      {
+        "term": "Pregunta de derivación",
+        "definition": "Motivo concreto que origina la evaluación"
+      },
+      {
+        "term": "Devolución",
+        "definition": "Comunicación de los resultados a quien corresponde"
+      },
+      {
+        "term": "Consentimiento informado",
+        "definition": "Acuerdo voluntario tras recibir información suficiente"
+      },
+      {
+        "term": "Confidencialidad",
+        "definition": "Deber de resguardar la información del paciente"
+      },
+      {
+        "term": "Relación dual",
+        "definition": "Tener dos roles simultáneos con la misma persona"
+      },
+      {
+        "term": "Beneficencia",
+        "definition": "Buscar el bienestar del paciente"
+      },
+      {
+        "term": "No maleficencia",
+        "definition": "Evitar causar daño"
+      },
+      {
+        "term": "Autonomía",
+        "definition": "Respetar las decisiones informadas de la persona"
+      },
+      {
+        "term": "Competencia profesional",
+        "definition": "Trabajar dentro de la propia formación"
+      },
+      {
+        "term": "Triangulación de fuentes",
+        "definition": "Contrastar entrevista, observación y tests"
+      }
+    ],
+    "trueFalse": [
+      {
+        "statement": "Un test puede ser confiable y, aun así, no ser válido.",
+        "answer": true,
+        "explanation": "Puede medir algo de forma consistente, pero no lo que pretende medir."
+      },
+      {
+        "statement": "Un percentil 84 significa que la persona respondió bien el 84 % de los ítems.",
+        "answer": false,
+        "explanation": "Significa que supera aproximadamente al 84 % de su grupo de referencia."
+      },
+      {
+        "statement": "Los baremos deben corresponder a la población evaluada.",
+        "answer": true,
+        "explanation": "Si no, las comparaciones pierden sentido."
+      },
+      {
+        "statement": "Un autoinforme basta, por sí solo, para establecer un diagnóstico.",
+        "answer": false,
+        "explanation": "El diagnóstico integra varias fuentes y el juicio clínico."
+      },
+      {
+        "statement": "Un informe psicológico debe responder la pregunta de derivación.",
+        "answer": true,
+        "explanation": "Es su propósito central."
+      },
+      {
+        "statement": "Es adecuado usar jerga técnica sin explicarla en un informe para apoderados.",
+        "answer": false,
+        "explanation": "El lenguaje debe adaptarse a quien lo lee."
+      },
+      {
+        "statement": "El secreto profesional se mantiene después de terminada la terapia.",
+        "answer": true,
+        "explanation": "La obligación no termina con el proceso."
+      },
+      {
+        "statement": "Atender a un amigo cercano es una buena forma de generar confianza.",
+        "answer": false,
+        "explanation": "Es una relación dual que conviene evitar."
+      },
+      {
+        "statement": "El consentimiento informado es un proceso, no solo una firma.",
+        "answer": true,
+        "explanation": "Puede revisarse a lo largo de la intervención."
+      },
+      {
+        "statement": "La confidencialidad no tiene ningún límite.",
+        "answer": false,
+        "explanation": "Tiene límites, como el riesgo grave para la persona o para terceros."
+      },
+      {
+        "statement": "Derivar un caso que supera tu formación es una obligación ética.",
+        "answer": true,
+        "explanation": "Responde al principio de competencia profesional."
+      },
+      {
+        "statement": "En APA 7 se escriben todos los autores en cada cita dentro del texto, aunque sean muchos.",
+        "answer": false,
+        "explanation": "Con tres o más autores se usa \"et al.\" desde la primera cita."
+      },
+      {
+        "statement": "En las escalas Wechsler, el CI tiene media 100 y desviación estándar 15.",
+        "answer": true,
+        "explanation": "Así se interpreta la posición de cada puntaje."
+      },
+      {
+        "statement": "El Rorschach es una prueba psicométrica de inteligencia.",
+        "answer": false,
+        "explanation": "Es una técnica proyectiva de personalidad."
+      },
+      {
+        "statement": "La devolución de resultados es parte del proceso de evaluación.",
+        "answer": true,
+        "explanation": "Permite que la evaluación tenga sentido para quien consulta."
+      },
+      {
+        "statement": "Un regalo costoso de un paciente debe aceptarse siempre y sin comentarlo.",
+        "answer": false,
+        "explanation": "Conviene analizar su significado, su valor y lo que indica el código de ética."
+      }
+    ]
+  }
+}

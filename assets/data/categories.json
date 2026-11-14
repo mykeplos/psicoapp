@@ -1,0 +1,49 @@
+{
+  "categories": [
+    {
+      "id": "clinica",
+      "name": "Clínica",
+      "color": "blue"
+    },
+    {
+      "id": "organizacional",
+      "name": "Organizacional",
+      "color": "indigo"
+    },
+    {
+      "id": "forense",
+      "name": "Forense",
+      "color": "amber"
+    },
+    {
+      "id": "educacional",
+      "name": "Educacional",
+      "color": "green"
+    },
+    {
+      "id": "social",
+      "name": "Social",
+      "color": "rose"
+    },
+    {
+      "id": "sistemica",
+      "name": "Sistémica",
+      "color": "teal"
+    },
+    {
+      "id": "transversal",
+      "name": "Transversal",
+      "color": "gray"
+    }
+  ],
+  "levels": [
+    {
+      "id": "basico",
+      "name": "Básico"
+    },
+    {
+      "id": "intermedio",
+      "name": "Intermedio"
+    }
+  ]
+}
