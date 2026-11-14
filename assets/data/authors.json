@@ -1,0 +1,4169 @@
+[
+  {
+    "id": "freud",
+    "name": "Sigmund Freud",
+    "years": "1856–1939",
+    "birthYear": 1856,
+    "nationality": "Austria",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Fundó el psicoanálisis: gran parte de la vida psíquica es inconsciente y se expresa en síntomas, sueños y lapsus.",
+    "concepts": [
+      {
+        "term": "Inconsciente",
+        "definition": "Contenidos psíquicos fuera de la conciencia que influyen en la conducta"
+      },
+      {
+        "term": "Ello, yo y superyó",
+        "definition": "Instancias del aparato psíquico"
+      },
+      {
+        "term": "Mecanismos de defensa",
+        "definition": "Procesos que protegen al yo de la angustia"
+      },
+      {
+        "term": "Transferencia",
+        "definition": "Sentimientos hacia figuras del pasado que se dirigen al terapeuta"
+      }
+    ],
+    "works": [
+      {
+        "title": "Estudios sobre la histeria (con Breuer)",
+        "year": "1895"
+      },
+      {
+        "title": "La interpretación de los sueños",
+        "year": "1900"
+      },
+      {
+        "title": "Tres ensayos de teoría sexual",
+        "year": "1905"
+      },
+      {
+        "title": "Más allá del principio del placer",
+        "year": "1920"
+      },
+      {
+        "title": "El yo y el ello",
+        "year": "1923"
+      },
+      {
+        "title": "El malestar en la cultura",
+        "year": "1930"
+      }
+    ],
+    "related": [
+      "jung"
+    ],
+    "bio": "Médico neurólogo vienés. Tras estudiar la histeria con Charcot y Breuer, desarrolló el psicoanálisis como teoría de la mente y método terapéutico basado en la asociación libre. En 1938 huyó del nazismo a Londres, donde murió al año siguiente.",
+    "funFact": "Su chow chow Jofi solía acompañarlo en las sesiones: Freud decía que el perro ayudaba a calmar a los pacientes."
+  },
+  {
+    "id": "jung",
+    "name": "Carl Gustav Jung",
+    "years": "1875–1961",
+    "birthYear": 1875,
+    "nationality": "Suiza",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Creó la psicología analítica y amplió el inconsciente con una dimensión colectiva.",
+    "concepts": [
+      {
+        "term": "Inconsciente colectivo",
+        "definition": "Estrato psíquico compartido por la humanidad"
+      },
+      {
+        "term": "Arquetipos",
+        "definition": "Patrones universales como la sombra o el ánima"
+      },
+      {
+        "term": "Introversión y extraversión",
+        "definition": "Actitudes básicas de la personalidad"
+      }
+    ],
+    "works": [
+      {
+        "title": "Psicología de lo inconsciente",
+        "year": "1912"
+      },
+      {
+        "title": "Tipos psicológicos",
+        "year": "1921"
+      },
+      {
+        "title": "Los arquetipos y lo inconsciente colectivo",
+        "year": "1934"
+      },
+      {
+        "title": "Recuerdos, sueños, pensamientos",
+        "year": "1962"
+      }
+    ],
+    "related": [
+      "freud"
+    ],
+    "bio": "Psiquiatra suizo. Fue el colaborador más cercano de Freud hasta que rompieron en 1913. Fundó la psicología analítica e investigó mitos, religiones y símbolos de distintas culturas.",
+    "funFact": "Construyó con sus propias manos una torre de piedra en Bollingen, a orillas del lago de Zúrich, donde pasaba temporadas sin electricidad."
+  },
+  {
+    "id": "pavlov",
+    "name": "Iván Pávlov",
+    "years": "1849–1936",
+    "birthYear": 1849,
+    "nationality": "Rusia",
+    "school": "conductismo",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Describió el condicionamiento clásico al estudiar la salivación en perros. Recibió el Premio Nobel de Medicina en 1904 por sus trabajos sobre la digestión.",
+    "concepts": [
+      {
+        "term": "Estímulo incondicionado",
+        "definition": "Provoca una respuesta sin aprendizaje previo"
+      },
+      {
+        "term": "Estímulo condicionado",
+        "definition": "Estímulo neutro que, tras asociarse con el incondicionado, llega a provocar la respuesta"
+      },
+      {
+        "term": "Extinción",
+        "definition": "Debilitamiento de la respuesta cuando se interrumpe la asociación"
+      }
+    ],
+    "works": [
+      {
+        "title": "Lecciones sobre el trabajo de las glándulas digestivas",
+        "year": "1897"
+      },
+      {
+        "title": "Reflejos condicionados",
+        "year": "1927"
+      }
+    ],
+    "related": [
+      "watson",
+      "skinner"
+    ],
+    "bio": "Fisiólogo ruso que estudiaba la digestión en perros cuando notó que salivaban antes de recibir comida. Ese hallazgo lo llevó a describir el condicionamiento clásico, base del conductismo.",
+    "funFact": "Curiosamente, recibió el Nobel de Medicina en 1904 por sus estudios de la digestión, no por el condicionamiento que lo hizo famoso en psicología."
+  },
+  {
+    "id": "watson",
+    "name": "John B. Watson",
+    "years": "1878–1958",
+    "birthYear": 1878,
+    "nationality": "Estados Unidos",
+    "school": "conductismo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Propuso que la psicología estudiara solo la conducta observable. Su manifiesto conductista marcó el inicio de esa escuela.",
+    "concepts": [
+      {
+        "term": "Conducta observable",
+        "definition": "Único objeto válido de estudio científico"
+      },
+      {
+        "term": "Condicionamiento emocional",
+        "definition": "Los miedos pueden aprenderse por asociación"
+      }
+    ],
+    "works": [
+      {
+        "title": "Psychology as the behaviorist views it",
+        "year": "1913"
+      },
+      {
+        "title": "Conditioned emotional reactions (con Rayner)",
+        "year": "1920"
+      },
+      {
+        "title": "Behaviorism",
+        "year": "1924"
+      }
+    ],
+    "related": [
+      "pavlov",
+      "skinner"
+    ],
+    "bio": "Psicólogo estadounidense que en 1913 publicó el manifiesto conductista. Con Rosalie Rayner realizó el controvertido experimento del \"pequeño Albert\" sobre el condicionamiento del miedo.",
+    "funFact": "Tras dejar la universidad, hizo carrera en publicidad en la agencia J. Walter Thompson, donde aplicó la psicología a las ventas."
+  },
+  {
+    "id": "skinner",
+    "name": "B. F. Skinner",
+    "years": "1904–1990",
+    "birthYear": 1904,
+    "nationality": "Estados Unidos",
+    "school": "conductismo",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Desarrolló el conductismo radical y el condicionamiento operante: la conducta depende de sus consecuencias.",
+    "concepts": [
+      {
+        "term": "Refuerzo",
+        "definition": "Consecuencia que aumenta la probabilidad de una conducta"
+      },
+      {
+        "term": "Castigo",
+        "definition": "Consecuencia que disminuye la probabilidad de una conducta"
+      },
+      {
+        "term": "Programas de reforzamiento",
+        "definition": "Reglas que determinan con qué frecuencia se entrega el refuerzo"
+      },
+      {
+        "term": "Moldeamiento",
+        "definition": "Reforzar aproximaciones sucesivas a la conducta meta"
+      }
+    ],
+    "works": [
+      {
+        "title": "The behavior of organisms",
+        "year": "1938"
+      },
+      {
+        "title": "Walden dos",
+        "year": "1948"
+      },
+      {
+        "title": "Science and human behavior",
+        "year": "1953"
+      },
+      {
+        "title": "Verbal behavior",
+        "year": "1957"
+      },
+      {
+        "title": "Más allá de la libertad y la dignidad",
+        "year": "1971"
+      }
+    ],
+    "related": [
+      "watson",
+      "pavlov"
+    ],
+    "bio": "Psicólogo de Harvard que desarrolló el conductismo radical. Inventó la \"caja de Skinner\" para estudiar cómo las consecuencias moldean la conducta y aplicó sus ideas a la educación y la sociedad.",
+    "funFact": "Durante la Segunda Guerra Mundial entrenó palomas para guiar misiles (Proyecto Pigeon), y hasta les enseñó a jugar ping-pong."
+  },
+  {
+    "id": "ellis",
+    "name": "Albert Ellis",
+    "years": "1913–2007",
+    "birthYear": 1913,
+    "nationality": "Estados Unidos",
+    "school": "cognitivo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Creó la terapia racional emotiva conductual (TREC): las emociones dependen de nuestras creencias sobre los hechos.",
+    "concepts": [
+      {
+        "term": "Modelo ABC",
+        "definition": "Acontecimiento, creencia y consecuencia"
+      },
+      {
+        "term": "Creencias irracionales",
+        "definition": "Exigencias absolutas como \"debería\" o \"tengo que\""
+      },
+      {
+        "term": "Debate",
+        "definition": "Cuestionamiento activo de las creencias irracionales"
+      }
+    ],
+    "works": [
+      {
+        "title": "A guide to rational living (con Harper)",
+        "year": "1961"
+      },
+      {
+        "title": "Reason and emotion in psychotherapy",
+        "year": "1962"
+      },
+      {
+        "title": "Cómo controlar la ansiedad antes de que le controle a usted",
+        "year": "1998"
+      }
+    ],
+    "related": [
+      "beck"
+    ],
+    "bio": "Psicólogo clínico neoyorquino, formado inicialmente en psicoanálisis. Insatisfecho con sus resultados, creó en 1955 la terapia racional emotiva conductual, precursora de la TCC.",
+    "funFact": "De joven, para vencer su timidez, se propuso hablar con cien mujeres en un mes en el Jardín Botánico del Bronx."
+  },
+  {
+    "id": "beck",
+    "name": "Aaron T. Beck",
+    "years": "1921–2021",
+    "birthYear": 1921,
+    "nationality": "Estados Unidos",
+    "school": "cognitivo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Fundó la terapia cognitiva y describió cómo el pensamiento distorsionado mantiene la depresión y la ansiedad.",
+    "concepts": [
+      {
+        "term": "Tríada cognitiva",
+        "definition": "Visión negativa de uno mismo, del mundo y del futuro"
+      },
+      {
+        "term": "Pensamientos automáticos",
+        "definition": "Ideas rápidas que surgen ante una situación"
+      },
+      {
+        "term": "Distorsiones cognitivas",
+        "definition": "Errores sistemáticos al procesar información"
+      },
+      {
+        "term": "Esquemas",
+        "definition": "Creencias nucleares estables"
+      }
+    ],
+    "works": [
+      {
+        "title": "Depression: Clinical, experimental and theoretical aspects",
+        "year": "1967"
+      },
+      {
+        "title": "Cognitive therapy and the emotional disorders",
+        "year": "1976"
+      },
+      {
+        "title": "Cognitive therapy of depression",
+        "year": "1979"
+      }
+    ],
+    "related": [
+      "ellis",
+      "bandura"
+    ],
+    "bio": "Psiquiatra de la Universidad de Pensilvania. Al intentar validar la teoría psicoanalítica de la depresión, encontró, en cambio, patrones de pensamiento negativo, y creó la terapia cognitiva.",
+    "funFact": "Era famoso por usar siempre humita (corbata de lazo) en congresos y clases."
+  },
+  {
+    "id": "bandura",
+    "name": "Albert Bandura",
+    "years": "1925–2021",
+    "birthYear": 1925,
+    "nationality": "Canadá",
+    "school": "cognitivo",
+    "areas": [
+      "educacional",
+      "social",
+      "clinica"
+    ],
+    "idea": "Mostró que aprendemos observando a otros y propuso la teoría social cognitiva y el concepto de autoeficacia.",
+    "concepts": [
+      {
+        "term": "Aprendizaje vicario",
+        "definition": "Aprender observando modelos (experimento del muñeco Bobo)"
+      },
+      {
+        "term": "Autoeficacia",
+        "definition": "Confianza en la capacidad de lograr una tarea"
+      },
+      {
+        "term": "Determinismo recíproco",
+        "definition": "Persona, conducta y ambiente se influyen mutuamente"
+      }
+    ],
+    "works": [
+      {
+        "title": "Aggression: A social learning analysis",
+        "year": "1973"
+      },
+      {
+        "title": "Social learning theory",
+        "year": "1977"
+      },
+      {
+        "title": "Social foundations of thought and action",
+        "year": "1986"
+      },
+      {
+        "title": "Self-efficacy: The exercise of control",
+        "year": "1997"
+      }
+    ],
+    "related": [
+      "skinner",
+      "beck"
+    ],
+    "bio": "Psicólogo canadiense, profesor en Stanford. Sus experimentos con el muñeco Bobo mostraron que los niños imitan las conductas agresivas que observan. También desarrolló la teoría social cognitiva.",
+    "funFact": "Creció en Mundare, un pueblo de Alberta de unos 400 habitantes cuya escuela tenía solo dos profesores para toda la secundaria."
+  },
+  {
+    "id": "rogers",
+    "name": "Carl Rogers",
+    "years": "1902–1987",
+    "birthYear": 1902,
+    "nationality": "Estados Unidos",
+    "school": "humanismo",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Creó la terapia centrada en el cliente: la relación terapéutica, por sí misma, facilita el crecimiento.",
+    "concepts": [
+      {
+        "term": "Empatía",
+        "definition": "Comprender el mundo del cliente desde su perspectiva"
+      },
+      {
+        "term": "Congruencia",
+        "definition": "Autenticidad del terapeuta"
+      },
+      {
+        "term": "Aceptación positiva incondicional",
+        "definition": "Aprecio sin juicios hacia la persona"
+      },
+      {
+        "term": "Tendencia actualizante",
+        "definition": "Impulso natural hacia el desarrollo"
+      }
+    ],
+    "works": [
+      {
+        "title": "Counseling and psychotherapy",
+        "year": "1942"
+      },
+      {
+        "title": "Client-centered therapy",
+        "year": "1951"
+      },
+      {
+        "title": "On becoming a person",
+        "year": "1961"
+      },
+      {
+        "title": "Freedom to learn",
+        "year": "1969"
+      }
+    ],
+    "related": [
+      "maslow"
+    ],
+    "bio": "Psicólogo estadounidense, figura central de la psicología humanista. Propuso que el terapeuta no dirige, sino que acompaña con empatía y aceptación para que la persona encuentre su propio camino.",
+    "funFact": "Antes de dedicarse a la psicología, estudió para ser pastor protestante en el Union Theological Seminary."
+  },
+  {
+    "id": "maslow",
+    "name": "Abraham Maslow",
+    "years": "1908–1970",
+    "birthYear": 1908,
+    "nationality": "Estados Unidos",
+    "school": "humanismo",
+    "areas": [
+      "organizacional",
+      "educacional"
+    ],
+    "idea": "Propuso una jerarquía de necesidades que culmina en la autorrealización.",
+    "concepts": [
+      {
+        "term": "Jerarquía de necesidades",
+        "definition": "Fisiológicas, seguridad, afiliación, reconocimiento y autorrealización"
+      },
+      {
+        "term": "Autorrealización",
+        "definition": "Desarrollo pleno del propio potencial"
+      },
+      {
+        "term": "Experiencias cumbre",
+        "definition": "Momentos de plenitud intensa"
+      }
+    ],
+    "works": [
+      {
+        "title": "A theory of human motivation",
+        "year": "1943"
+      },
+      {
+        "title": "Motivation and personality",
+        "year": "1954"
+      },
+      {
+        "title": "Toward a psychology of being",
+        "year": "1962"
+      },
+      {
+        "title": "The farther reaches of human nature",
+        "year": "1971"
+      }
+    ],
+    "related": [
+      "rogers",
+      "herzberg"
+    ],
+    "bio": "Psicólogo estadounidense considerado el padre de la psicología humanista. Estudió a personas sanas y autorrealizadas en vez de centrarse en la patología.",
+    "funFact": "Su tesis doctoral no fue sobre personas: estudió la conducta de dominancia en monos, bajo la supervisión de Harry Harlow."
+  },
+  {
+    "id": "frankl",
+    "name": "Viktor Frankl",
+    "years": "1905–1997",
+    "birthYear": 1905,
+    "nationality": "Austria",
+    "school": "humanismo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Creó la logoterapia tras sobrevivir a los campos de concentración: la búsqueda de sentido es la motivación central.",
+    "concepts": [
+      {
+        "term": "Voluntad de sentido",
+        "definition": "Motivación básica del ser humano"
+      },
+      {
+        "term": "Vacío existencial",
+        "definition": "Sensación de falta de sentido"
+      },
+      {
+        "term": "Intención paradójica",
+        "definition": "Técnica que consiste en desear justamente aquello que se teme"
+      }
+    ],
+    "works": [
+      {
+        "title": "El hombre en busca de sentido",
+        "year": "1946"
+      },
+      {
+        "title": "Psicoanálisis y existencialismo",
+        "year": "1946"
+      },
+      {
+        "title": "La voluntad de sentido",
+        "year": "1969"
+      }
+    ],
+    "related": [
+      "rogers"
+    ],
+    "bio": "Neurólogo y psiquiatra vienés. Sobrevivió a varios campos de concentración nazis y a partir de esa experiencia desarrolló la logoterapia, la \"tercera escuela vienesa\" de psicoterapia.",
+    "funFact": "A los 67 años obtuvo su licencia de piloto de aviones."
+  },
+  {
+    "id": "piaget",
+    "name": "Jean Piaget",
+    "years": "1896–1980",
+    "birthYear": 1896,
+    "nationality": "Suiza",
+    "school": "desarrollo",
+    "areas": [
+      "educacional"
+    ],
+    "idea": "Fundó la epistemología genética: el niño construye su conocimiento a través de etapas.",
+    "concepts": [
+      {
+        "term": "Etapas del desarrollo",
+        "definition": "Sensoriomotora, preoperacional, operaciones concretas y formales"
+      },
+      {
+        "term": "Asimilación y acomodación",
+        "definition": "Incorporar lo nuevo y ajustar los esquemas"
+      },
+      {
+        "term": "Conservación",
+        "definition": "Comprender que la cantidad no cambia con la forma"
+      }
+    ],
+    "works": [
+      {
+        "title": "El lenguaje y el pensamiento en el niño",
+        "year": "1923"
+      },
+      {
+        "title": "El nacimiento de la inteligencia en el niño",
+        "year": "1936"
+      },
+      {
+        "title": "La psicología de la inteligencia",
+        "year": "1947"
+      },
+      {
+        "title": "Psicología del niño (con Inhelder)",
+        "year": "1966"
+      }
+    ],
+    "related": [
+      "vygotsky"
+    ],
+    "bio": "Biólogo y epistemólogo suizo. Observando cómo razonaban los niños (incluidos sus propios hijos), describió etapas del desarrollo cognitivo que transformaron la educación.",
+    "funFact": "A los 11 años publicó su primer artículo científico: una nota sobre un gorrión albino."
+  },
+  {
+    "id": "vygotsky",
+    "name": "Lev Vygotsky",
+    "years": "1896–1934",
+    "birthYear": 1896,
+    "nationality": "Imperio ruso (actual Bielorrusia)",
+    "school": "desarrollo",
+    "areas": [
+      "educacional"
+    ],
+    "idea": "Propuso el enfoque sociocultural: el desarrollo depende de la interacción social y de las herramientas culturales.",
+    "concepts": [
+      {
+        "term": "Zona de desarrollo próximo",
+        "definition": "Lo que se logra con ayuda de otro más competente"
+      },
+      {
+        "term": "Mediación",
+        "definition": "Uso de herramientas y signos, sobre todo el lenguaje"
+      },
+      {
+        "term": "Internalización",
+        "definition": "Paso de lo social a lo individual"
+      }
+    ],
+    "works": [
+      {
+        "title": "Psicología del arte",
+        "year": "1925"
+      },
+      {
+        "title": "Pensamiento y lenguaje",
+        "year": "1934"
+      },
+      {
+        "title": "El desarrollo de los procesos psicológicos superiores",
+        "year": "1978"
+      }
+    ],
+    "related": [
+      "piaget",
+      "bronfenbrenner"
+    ],
+    "bio": "Psicólogo soviético que en apenas una década de trabajo propuso que el desarrollo humano es inseparable de la cultura y las relaciones sociales.",
+    "funFact": "Murió de tuberculosis a los 37 años, y sus obras estuvieron prohibidas en la Unión Soviética durante unos veinte años."
+  },
+  {
+    "id": "bronfenbrenner",
+    "name": "Urie Bronfenbrenner",
+    "years": "1917–2005",
+    "birthYear": 1917,
+    "nationality": "Estados Unidos (nacido en Rusia)",
+    "school": "desarrollo",
+    "areas": [
+      "educacional",
+      "social"
+    ],
+    "idea": "Propuso el modelo ecológico: el desarrollo ocurre en sistemas anidados de influencia.",
+    "concepts": [
+      {
+        "term": "Microsistema",
+        "definition": "Entornos inmediatos, como la familia y la escuela"
+      },
+      {
+        "term": "Mesosistema",
+        "definition": "Relaciones entre microsistemas"
+      },
+      {
+        "term": "Exosistema",
+        "definition": "Entornos que influyen indirectamente"
+      },
+      {
+        "term": "Macrosistema",
+        "definition": "Cultura, valores y leyes"
+      }
+    ],
+    "works": [
+      {
+        "title": "Two worlds of childhood: US and USSR",
+        "year": "1970"
+      },
+      {
+        "title": "The ecology of human development",
+        "year": "1979"
+      },
+      {
+        "title": "Making human beings human",
+        "year": "2005"
+      }
+    ],
+    "related": [
+      "vygotsky"
+    ],
+    "bio": "Psicólogo del desarrollo nacido en Moscú y criado en Estados Unidos. Su modelo ecológico cambió la forma de estudiar la infancia: en sus contextos reales y no solo en el laboratorio.",
+    "funFact": "Fue uno de los cofundadores de Head Start, el programa público de educación preescolar de Estados Unidos."
+  },
+  {
+    "id": "bateson",
+    "name": "Gregory Bateson",
+    "years": "1904–1980",
+    "birthYear": 1904,
+    "nationality": "Reino Unido",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Antropólogo que llevó la cibernética a las ciencias humanas y formuló la teoría del doble vínculo.",
+    "concepts": [
+      {
+        "term": "Doble vínculo",
+        "definition": "Mensajes contradictorios en una relación de la que no se puede salir"
+      },
+      {
+        "term": "Cibernética",
+        "definition": "Estudio de la regulación y la retroalimentación"
+      },
+      {
+        "term": "Ecología de la mente",
+        "definition": "La mente como sistema de relaciones"
+      }
+    ],
+    "works": [
+      {
+        "title": "Naven",
+        "year": "1936"
+      },
+      {
+        "title": "Toward a theory of schizophrenia (con Jackson, Haley y Weakland)",
+        "year": "1956"
+      },
+      {
+        "title": "Steps to an ecology of mind",
+        "year": "1972"
+      },
+      {
+        "title": "Mind and nature",
+        "year": "1979"
+      }
+    ],
+    "related": [
+      "watzlawick"
+    ],
+    "bio": "Antropólogo británico que trabajó en Bali y Nueva Guinea. Llevó la cibernética a la psiquiatría y lideró el grupo de Palo Alto que dio origen a la terapia familiar sistémica.",
+    "funFact": "Estuvo casado con la antropóloga Margaret Mead, con quien hizo trabajo de campo en Bali."
+  },
+  {
+    "id": "watzlawick",
+    "name": "Paul Watzlawick",
+    "years": "1921–2007",
+    "birthYear": 1921,
+    "nationality": "Austria",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Fue miembro del Mental Research Institute de Palo Alto y formuló los axiomas de la comunicación humana.",
+    "concepts": [
+      {
+        "term": "Es imposible no comunicar",
+        "definition": "Toda conducta es un mensaje"
+      },
+      {
+        "term": "Contenido y relación",
+        "definition": "Cada mensaje informa y define el vínculo"
+      },
+      {
+        "term": "Simetría y complementariedad",
+        "definition": "Relaciones basadas en igualdad o diferencia"
+      }
+    ],
+    "works": [
+      {
+        "title": "Pragmática de la comunicación humana (con Beavin y Jackson)",
+        "year": "1967"
+      },
+      {
+        "title": "Cambio (con Weakland y Fisch)",
+        "year": "1974"
+      },
+      {
+        "title": "La realidad inventada",
+        "year": "1981"
+      },
+      {
+        "title": "El arte de amargarse la vida",
+        "year": "1983"
+      }
+    ],
+    "related": [
+      "bateson",
+      "minuchin"
+    ],
+    "bio": "Psicólogo austríaco, miembro del Mental Research Institute de Palo Alto. Estudió cómo la comunicación crea y mantiene los problemas humanos, y desarrolló la terapia breve.",
+    "funFact": "Escribió un irónico éxito de ventas titulado \"El arte de amargarse la vida\"."
+  },
+  {
+    "id": "minuchin",
+    "name": "Salvador Minuchin",
+    "years": "1921–2017",
+    "birthYear": 1921,
+    "nationality": "Argentina",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Creó la terapia familiar estructural: los problemas se entienden según la organización de la familia.",
+    "concepts": [
+      {
+        "term": "Subsistemas",
+        "definition": "Conyugal, parental y fraterno"
+      },
+      {
+        "term": "Límites",
+        "definition": "Reglas que definen quién participa y cómo"
+      },
+      {
+        "term": "Aglutinamiento y desligamiento",
+        "definition": "Límites difusos o rígidos"
+      }
+    ],
+    "works": [
+      {
+        "title": "Families of the slums",
+        "year": "1967"
+      },
+      {
+        "title": "Familias y terapia familiar",
+        "year": "1974"
+      },
+      {
+        "title": "Técnicas de terapia familiar (con Fishman)",
+        "year": "1981"
+      }
+    ],
+    "related": [
+      "watzlawick"
+    ],
+    "bio": "Psiquiatra argentino que trabajó con familias de barrios pobres de Nueva York y luego dirigió la Philadelphia Child Guidance Clinic. Creó la terapia familiar estructural.",
+    "funFact": "Sirvió como médico en el ejército israelí durante la guerra de 1948."
+  },
+  {
+    "id": "lewin",
+    "name": "Kurt Lewin",
+    "years": "1890–1947",
+    "birthYear": 1890,
+    "nationality": "Alemania",
+    "school": "social",
+    "areas": [
+      "social",
+      "organizacional"
+    ],
+    "idea": "Considerado el padre de la psicología social moderna, planteó que la conducta es función de la persona y su ambiente.",
+    "concepts": [
+      {
+        "term": "Teoría de campo",
+        "definition": "C = f(P, A): conducta según persona y ambiente"
+      },
+      {
+        "term": "Dinámica de grupos",
+        "definition": "Fuerzas que operan en los grupos"
+      },
+      {
+        "term": "Investigación-acción",
+        "definition": "Ciclos de planificar, actuar, observar y reflexionar"
+      },
+      {
+        "term": "Modelo de cambio",
+        "definition": "Descongelar, cambiar y recongelar"
+      }
+    ],
+    "works": [
+      {
+        "title": "A dynamic theory of personality",
+        "year": "1935"
+      },
+      {
+        "title": "Principles of topological psychology",
+        "year": "1936"
+      },
+      {
+        "title": "Patterns of aggressive behavior in experimentally created \"social climates\"",
+        "year": "1939"
+      },
+      {
+        "title": "Resolving social conflicts",
+        "year": "1948"
+      }
+    ],
+    "related": [
+      "festinger"
+    ],
+    "bio": "Psicólogo alemán de la escuela de la Gestalt que emigró a Estados Unidos en 1933. Fundó la dinámica de grupos y es considerado padre de la psicología social moderna y de la investigación-acción.",
+    "funFact": "Su frase más citada es: \"No hay nada tan práctico como una buena teoría\"."
+  },
+  {
+    "id": "asch",
+    "name": "Solomon Asch",
+    "years": "1907–1996",
+    "birthYear": 1907,
+    "nationality": "Estados Unidos (nacido en Polonia)",
+    "school": "social",
+    "areas": [
+      "social"
+    ],
+    "idea": "Demostró, con un experimento de líneas de distinta longitud, la presión que ejerce la mayoría sobre el juicio individual.",
+    "concepts": [
+      {
+        "term": "Conformidad",
+        "definition": "Ajustar el juicio o la conducta a los del grupo"
+      },
+      {
+        "term": "Presión de la mayoría",
+        "definition": "Influencia de un grupo unánime"
+      },
+      {
+        "term": "Disidente aliado",
+        "definition": "Un solo aliado reduce mucho la conformidad"
+      }
+    ],
+    "works": [
+      {
+        "title": "Forming impressions of personality",
+        "year": "1946"
+      },
+      {
+        "title": "Social psychology",
+        "year": "1952"
+      },
+      {
+        "title": "Studies of independence and conformity",
+        "year": "1956"
+      }
+    ],
+    "related": [
+      "milgram"
+    ],
+    "bio": "Psicólogo social nacido en Varsovia y criado en Nueva York. Estudió la formación de impresiones y la conformidad con un diseño experimental simple y célebre.",
+    "funFact": "Los otros \"participantes\" de su experimento eran en realidad cómplices que daban respuestas equivocadas a propósito."
+  },
+  {
+    "id": "festinger",
+    "name": "Leon Festinger",
+    "years": "1919–1989",
+    "birthYear": 1919,
+    "nationality": "Estados Unidos",
+    "school": "social",
+    "areas": [
+      "social"
+    ],
+    "idea": "Formuló la teoría de la disonancia cognitiva y la de la comparación social.",
+    "concepts": [
+      {
+        "term": "Disonancia cognitiva",
+        "definition": "Malestar por cogniciones contradictorias"
+      },
+      {
+        "term": "Comparación social",
+        "definition": "Nos evaluamos comparándonos con otros"
+      },
+      {
+        "term": "Justificación insuficiente",
+        "definition": "Sin razones externas, cambiamos la actitud"
+      }
+    ],
+    "works": [
+      {
+        "title": "A theory of social comparison processes",
+        "year": "1954"
+      },
+      {
+        "title": "When prophecy fails (con Riecken y Schachter)",
+        "year": "1956"
+      },
+      {
+        "title": "A theory of cognitive dissonance",
+        "year": "1957"
+      }
+    ],
+    "related": [
+      "lewin"
+    ],
+    "bio": "Psicólogo social estadounidense, alumno de Lewin. Propuso las teorías de la comparación social y de la disonancia cognitiva, dos de las más influyentes de la disciplina.",
+    "funFact": "Se infiltró con su equipo en una secta que anunciaba el fin del mundo para ver qué pasaba cuando la profecía no se cumplía."
+  },
+  {
+    "id": "milgram",
+    "name": "Stanley Milgram",
+    "years": "1933–1984",
+    "birthYear": 1933,
+    "nationality": "Estados Unidos",
+    "school": "social",
+    "areas": [
+      "social",
+      "forense"
+    ],
+    "idea": "Estudió la obediencia a la autoridad con un experimento que marcó la ética de la investigación.",
+    "concepts": [
+      {
+        "term": "Obediencia",
+        "definition": "Seguir órdenes de una autoridad percibida"
+      },
+      {
+        "term": "Estado agéntico",
+        "definition": "Verse como instrumento de la voluntad de otro"
+      },
+      {
+        "term": "Mundo pequeño",
+        "definition": "Pocas conexiones unen a personas lejanas"
+      }
+    ],
+    "works": [
+      {
+        "title": "Behavioral study of obedience",
+        "year": "1963"
+      },
+      {
+        "title": "The small world problem",
+        "year": "1967"
+      },
+      {
+        "title": "Obedience to authority",
+        "year": "1974"
+      }
+    ],
+    "related": [
+      "asch"
+    ],
+    "bio": "Psicólogo social estadounidense. Su experimento de obediencia, realizado en Yale, mostró cuánto puede llegar a hacer una persona común por seguir órdenes.",
+    "funFact": "Fue compañero de colegio de Philip Zimbardo en Nueva York, y su estudio del \"mundo pequeño\" inspiró la idea de los seis grados de separación."
+  },
+  {
+    "id": "tajfel",
+    "name": "Henri Tajfel",
+    "years": "1919–1982",
+    "birthYear": 1919,
+    "nationality": "Reino Unido (nacido en Polonia)",
+    "school": "social",
+    "areas": [
+      "social"
+    ],
+    "idea": "Desarrolló, con John Turner, la teoría de la identidad social para explicar el conflicto entre grupos.",
+    "concepts": [
+      {
+        "term": "Grupo mínimo",
+        "definition": "Una categorización arbitraria basta para discriminar"
+      },
+      {
+        "term": "Identidad social",
+        "definition": "Parte del autoconcepto que proviene de la pertenencia a grupos"
+      },
+      {
+        "term": "Favoritismo endogrupal",
+        "definition": "Preferencia por el propio grupo"
+      }
+    ],
+    "works": [
+      {
+        "title": "Experiments in intergroup discrimination",
+        "year": "1970"
+      },
+      {
+        "title": "An integrative theory of intergroup conflict (con Turner)",
+        "year": "1979"
+      },
+      {
+        "title": "Human groups and social categories",
+        "year": "1981"
+      }
+    ],
+    "related": [
+      "festinger"
+    ],
+    "bio": "Psicólogo social polaco-británico. Su experiencia en la Segunda Guerra Mundial lo llevó a estudiar el prejuicio y el conflicto entre grupos.",
+    "funFact": "Sobrevivió a la guerra como prisionero haciéndose pasar por francés y ocultando que era judío polaco."
+  },
+  {
+    "id": "martinbaro",
+    "name": "Ignacio Martín-Baró",
+    "years": "1942–1989",
+    "birthYear": 1942,
+    "nationality": "España / El Salvador",
+    "school": "social",
+    "areas": [
+      "social"
+    ],
+    "idea": "Sacerdote jesuita y psicólogo que propuso una psicología de la liberación desde la realidad latinoamericana.",
+    "concepts": [
+      {
+        "term": "Psicología de la liberación",
+        "definition": "Psicología al servicio de las mayorías populares"
+      },
+      {
+        "term": "Desideologizar",
+        "definition": "Cuestionar el sentido común dominante"
+      },
+      {
+        "term": "Trauma psicosocial",
+        "definition": "Daño producido por la guerra en el tejido social"
+      }
+    ],
+    "works": [
+      {
+        "title": "Acción e ideología",
+        "year": "1983"
+      },
+      {
+        "title": "Hacia una psicología de la liberación",
+        "year": "1986"
+      },
+      {
+        "title": "Sistema, grupo y poder",
+        "year": "1989"
+      }
+    ],
+    "related": [
+      "lewin"
+    ],
+    "bio": "Sacerdote jesuita español nacionalizado salvadoreño, psicólogo social y vicerrector de la Universidad Centroamericana (UCA). Propuso una psicología comprometida con las mayorías populares.",
+    "funFact": "Además de investigar, dirigía encuestas de opinión pública para conocer lo que pensaba la población salvadoreña durante la guerra."
+  },
+  {
+    "id": "munsterberg",
+    "name": "Hugo Münsterberg",
+    "years": "1863–1916",
+    "birthYear": 1863,
+    "nationality": "Alemania",
+    "school": "forense",
+    "areas": [
+      "forense",
+      "organizacional"
+    ],
+    "idea": "Pionero de la psicología aplicada: escribió los primeros libros de psicología forense y de psicología industrial.",
+    "concepts": [
+      {
+        "term": "Falibilidad del testigo",
+        "definition": "La percepción y la memoria son poco confiables"
+      },
+      {
+        "term": "Selección de personal",
+        "definition": "Pruebas para ajustar persona y puesto"
+      }
+    ],
+    "works": [
+      {
+        "title": "On the witness stand",
+        "year": "1908"
+      },
+      {
+        "title": "Psychology and industrial efficiency",
+        "year": "1913"
+      },
+      {
+        "title": "The photoplay: A psychological study",
+        "year": "1916"
+      }
+    ],
+    "related": [
+      "loftus",
+      "mayo"
+    ],
+    "bio": "Psicólogo alemán formado con Wundt. William James lo invitó a dirigir el laboratorio de psicología de Harvard, desde donde fundó la psicología aplicada.",
+    "funFact": "Escribió uno de los primeros libros de teoría del cine, \"The photoplay\", en 1916."
+  },
+  {
+    "id": "mayo",
+    "name": "Elton Mayo",
+    "years": "1880–1949",
+    "birthYear": 1880,
+    "nationality": "Australia",
+    "school": "organizacional",
+    "areas": [
+      "organizacional"
+    ],
+    "idea": "Lideró la interpretación de los estudios Hawthorne y fundó la escuela de relaciones humanas.",
+    "concepts": [
+      {
+        "term": "Efecto Hawthorne",
+        "definition": "Cambios de conducta al sentirse observado"
+      },
+      {
+        "term": "Relaciones humanas",
+        "definition": "Lo social influye en la productividad"
+      },
+      {
+        "term": "Grupo informal",
+        "definition": "Normas no escritas entre compañeros"
+      }
+    ],
+    "works": [
+      {
+        "title": "The human problems of an industrial civilization",
+        "year": "1933"
+      },
+      {
+        "title": "The social problems of an industrial civilization",
+        "year": "1945"
+      }
+    ],
+    "related": [
+      "munsterberg",
+      "mcgregor"
+    ],
+    "bio": "Investigador australiano radicado en Harvard. Su interpretación de los estudios Hawthorne en la Western Electric dio origen a la escuela de relaciones humanas.",
+    "funFact": "No era psicólogo de formación: estudió medicina sin terminarla y luego filosofía."
+  },
+  {
+    "id": "mcgregor",
+    "name": "Douglas McGregor",
+    "years": "1906–1964",
+    "birthYear": 1906,
+    "nationality": "Estados Unidos",
+    "school": "organizacional",
+    "areas": [
+      "organizacional"
+    ],
+    "idea": "Contrastó dos visiones de la gestión: la Teoría X y la Teoría Y.",
+    "concepts": [
+      {
+        "term": "Teoría X",
+        "definition": "Las personas evitan el trabajo y deben ser controladas"
+      },
+      {
+        "term": "Teoría Y",
+        "definition": "Las personas buscan responsabilidad y autonomía"
+      }
+    ],
+    "works": [
+      {
+        "title": "The human side of enterprise",
+        "year": "1960"
+      },
+      {
+        "title": "The professional manager",
+        "year": "1967"
+      }
+    ],
+    "related": [
+      "maslow",
+      "herzberg"
+    ],
+    "bio": "Profesor del MIT especializado en gestión. Su contraste entre la Teoría X y la Teoría Y cambió la forma de pensar el liderazgo en las empresas.",
+    "funFact": "Fue presidente del Antioch College, experiencia que lo llevó a repensar sus ideas sobre autoridad."
+  },
+  {
+    "id": "herzberg",
+    "name": "Frederick Herzberg",
+    "years": "1923–2000",
+    "birthYear": 1923,
+    "nationality": "Estados Unidos",
+    "school": "organizacional",
+    "areas": [
+      "organizacional"
+    ],
+    "idea": "Propuso la teoría bifactorial de la motivación laboral.",
+    "concepts": [
+      {
+        "term": "Factores higiénicos",
+        "definition": "Sueldo, condiciones, supervisión: evitan la insatisfacción"
+      },
+      {
+        "term": "Motivadores",
+        "definition": "Logro, reconocimiento, responsabilidad: generan satisfacción"
+      },
+      {
+        "term": "Enriquecimiento del puesto",
+        "definition": "Dar más autonomía y desafío"
+      }
+    ],
+    "works": [
+      {
+        "title": "The motivation to work",
+        "year": "1959"
+      },
+      {
+        "title": "Work and the nature of man",
+        "year": "1966"
+      },
+      {
+        "title": "One more time: How do you motivate employees?",
+        "year": "1968"
+      }
+    ],
+    "related": [
+      "maslow",
+      "mcgregor"
+    ],
+    "bio": "Psicólogo clínico estadounidense. Entrevistó a ingenieros y contadores sobre momentos de satisfacción e insatisfacción laboral; de ese trabajo nació su teoría bifactorial.",
+    "funFact": "Su artículo \"One more time: How do you motivate employees?\" (1968) es uno de los más vendidos de la Harvard Business Review."
+  },
+  {
+    "id": "loftus",
+    "name": "Elizabeth Loftus",
+    "years": "n. 1944",
+    "birthYear": 1944,
+    "nationality": "Estados Unidos",
+    "school": "forense",
+    "areas": [
+      "forense"
+    ],
+    "idea": "Demostró que la memoria es reconstructiva y que pueden implantarse recuerdos falsos.",
+    "concepts": [
+      {
+        "term": "Efecto de desinformación",
+        "definition": "La información posterior altera el recuerdo"
+      },
+      {
+        "term": "Memorias falsas",
+        "definition": "Recuerdos vívidos de hechos que no ocurrieron"
+      },
+      {
+        "term": "Preguntas sugestivas",
+        "definition": "La forma de preguntar cambia la respuesta"
+      }
+    ],
+    "works": [
+      {
+        "title": "Reconstruction of automobile destruction (con Palmer)",
+        "year": "1974"
+      },
+      {
+        "title": "Eyewitness testimony",
+        "year": "1979"
+      },
+      {
+        "title": "The myth of repressed memory (con Ketcham)",
+        "year": "1994"
+      },
+      {
+        "title": "The formation of false memories (con Pickrell)",
+        "year": "1995"
+      }
+    ],
+    "related": [
+      "munsterberg"
+    ],
+    "bio": "Psicóloga cognitiva estadounidense, profesora en la Universidad de California. Es una de las investigadoras más influyentes sobre la memoria y el testimonio.",
+    "funFact": "Ha participado como perita en cientos de juicios y demostró en laboratorio que se puede implantar el recuerdo falso de haberse perdido de niño en un centro comercial."
+  },
+  {
+    "id": "hare",
+    "name": "Robert D. Hare",
+    "years": "n. 1934",
+    "birthYear": 1934,
+    "nationality": "Canadá",
+    "school": "forense",
+    "areas": [
+      "forense"
+    ],
+    "idea": "Desarrolló la PCL-R, el instrumento de referencia para evaluar psicopatía.",
+    "concepts": [
+      {
+        "term": "Psicopatía",
+        "definition": "Rasgos interpersonales, afectivos y conductuales antisociales"
+      },
+      {
+        "term": "PCL-R",
+        "definition": "Escala de 20 ítems puntuada de 0 a 40"
+      },
+      {
+        "term": "Factores de la psicopatía",
+        "definition": "Interpersonal-afectivo y estilo de vida antisocial"
+      }
+    ],
+    "works": [
+      {
+        "title": "Psychopathy: Theory and research",
+        "year": "1970"
+      },
+      {
+        "title": "Without conscience",
+        "year": "1993"
+      },
+      {
+        "title": "The Hare Psychopathy Checklist—Revised (2.ª ed.)",
+        "year": "2003"
+      }
+    ],
+    "related": [
+      "loftus"
+    ],
+    "bio": "Psicólogo canadiense de la Universidad de British Columbia. Dedicó su carrera a estudiar la psicopatía y a crear instrumentos confiables para evaluarla.",
+    "funFact": "Su libro de divulgación \"Sin conciencia\" (1993) se convirtió en un éxito de ventas."
+  },
+  {
+    "id": "wundt",
+    "name": "Wilhelm Wundt",
+    "years": "1832–1920",
+    "birthYear": 1832,
+    "nationality": "Alemania",
+    "school": "fundadores",
+    "areas": [
+      "transversal"
+    ],
+    "idea": "Fundó en Leipzig (1879) el primer laboratorio de psicología experimental, lo que marca el nacimiento de la psicología como ciencia.",
+    "concepts": [
+      {
+        "term": "Psicología experimental",
+        "definition": "Estudio de la mente con métodos de laboratorio"
+      },
+      {
+        "term": "Introspección experimental",
+        "definition": "Observación sistemática de la propia experiencia"
+      },
+      {
+        "term": "Psicología de los pueblos",
+        "definition": "Estudio del lenguaje, los mitos y las costumbres"
+      }
+    ],
+    "works": [
+      {
+        "title": "Principios de psicología fisiológica",
+        "year": "1874"
+      },
+      {
+        "title": "Compendio de psicología",
+        "year": "1896"
+      },
+      {
+        "title": "Psicología de los pueblos (10 vols.)",
+        "year": "1900–1920"
+      }
+    ],
+    "related": [
+      "james"
+    ],
+    "bio": "Médico y filósofo alemán. En 1879 fundó en Leipzig el primer laboratorio de psicología experimental, donde se formaron muchos de los primeros psicólogos del mundo.",
+    "funFact": "Fue tan prolífico que se calcula que escribió decenas de miles de páginas a lo largo de su vida."
+  },
+  {
+    "id": "james",
+    "name": "William James",
+    "years": "1842–1910",
+    "birthYear": 1842,
+    "nationality": "Estados Unidos",
+    "school": "fundadores",
+    "areas": [
+      "transversal"
+    ],
+    "idea": "Padre de la psicología estadounidense y del funcionalismo: le interesaba para qué sirve la mente, no solo de qué está hecha.",
+    "concepts": [
+      {
+        "term": "Corriente de conciencia",
+        "definition": "La conciencia fluye de forma continua"
+      },
+      {
+        "term": "Funcionalismo",
+        "definition": "Estudia la función adaptativa de los procesos mentales"
+      },
+      {
+        "term": "Teoría James-Lange",
+        "definition": "La emoción surge de percibir los cambios corporales"
+      }
+    ],
+    "works": [
+      {
+        "title": "Principles of psychology",
+        "year": "1890"
+      },
+      {
+        "title": "Psychology: Briefer course",
+        "year": "1892"
+      },
+      {
+        "title": "Las variedades de la experiencia religiosa",
+        "year": "1902"
+      },
+      {
+        "title": "Pragmatismo",
+        "year": "1907"
+      }
+    ],
+    "related": [
+      "wundt",
+      "calkins"
+    ],
+    "bio": "Médico y filósofo estadounidense, profesor en Harvard. Su obra mezcla psicología, filosofía pragmatista y estudio de la experiencia religiosa.",
+    "funFact": "Dijo que la primera clase de psicología a la que asistió fue la que él mismo dictó."
+  },
+  {
+    "id": "calkins",
+    "name": "Mary Whiton Calkins",
+    "years": "1863–1930",
+    "birthYear": 1863,
+    "nationality": "Estados Unidos",
+    "school": "fundadores",
+    "areas": [
+      "transversal"
+    ],
+    "idea": "Completó todos los requisitos del doctorado en Harvard, pero se le negó el título por ser mujer. Fue la primera mujer presidenta de la APA (1905).",
+    "concepts": [
+      {
+        "term": "Pares asociados",
+        "definition": "Técnica para estudiar la memoria"
+      },
+      {
+        "term": "Psicología del self",
+        "definition": "El yo como centro de la experiencia psicológica"
+      }
+    ],
+    "works": [
+      {
+        "title": "An introduction to psychology",
+        "year": "1901"
+      },
+      {
+        "title": "A first book in psychology",
+        "year": "1909"
+      }
+    ],
+    "related": [
+      "james",
+      "washburn"
+    ],
+    "bio": "Psicóloga y filósofa estadounidense, profesora en Wellesley College, donde fundó uno de los primeros laboratorios de psicología dirigidos por una mujer.",
+    "funFact": "En 1902 le ofrecieron un doctorado de Radcliffe en lugar del de Harvard; lo rechazó por principios."
+  },
+  {
+    "id": "washburn",
+    "name": "Margaret Floy Washburn",
+    "years": "1871–1939",
+    "birthYear": 1871,
+    "nationality": "Estados Unidos",
+    "school": "fundadores",
+    "areas": [
+      "transversal"
+    ],
+    "idea": "Primera mujer en obtener un doctorado en psicología en Estados Unidos (Cornell, 1894) y pionera de la psicología comparada.",
+    "concepts": [
+      {
+        "term": "Psicología comparada",
+        "definition": "Estudio de la mente en distintas especies"
+      },
+      {
+        "term": "Teoría motora de la conciencia",
+        "definition": "Los procesos mentales se vinculan con movimientos"
+      }
+    ],
+    "works": [
+      {
+        "title": "The animal mind",
+        "year": "1908"
+      },
+      {
+        "title": "Movement and mental imagery",
+        "year": "1916"
+      }
+    ],
+    "related": [
+      "calkins"
+    ],
+    "bio": "Psicóloga estadounidense, profesora en Vassar College. Fue la segunda mujer en presidir la APA (1921) y una de las primeras en la Academia Nacional de Ciencias.",
+    "funFact": "Wundt publicó su tesis doctoral traducida al alemán en su propia revista científica."
+  },
+  {
+    "id": "annafreud",
+    "name": "Anna Freud",
+    "years": "1895–1982",
+    "birthYear": 1895,
+    "nationality": "Austria / Reino Unido",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Pionera del psicoanálisis infantil y de la psicología del yo; sistematizó los mecanismos de defensa.",
+    "concepts": [
+      {
+        "term": "Mecanismos de defensa",
+        "definition": "Represión, proyección, negación, identificación con el agresor, entre otros"
+      },
+      {
+        "term": "Psicoanálisis infantil",
+        "definition": "Adaptación de la técnica al trabajo con niños"
+      },
+      {
+        "term": "Líneas de desarrollo",
+        "definition": "Trayectorias del desarrollo infantil"
+      }
+    ],
+    "works": [
+      {
+        "title": "Introducción a la técnica del análisis de niños",
+        "year": "1927"
+      },
+      {
+        "title": "El yo y los mecanismos de defensa",
+        "year": "1936"
+      },
+      {
+        "title": "Normalidad y patología en la niñez",
+        "year": "1965"
+      }
+    ],
+    "related": [
+      "freud",
+      "klein",
+      "erikson"
+    ],
+    "bio": "Hija menor de Sigmund Freud, maestra de profesión. Desarrolló el psicoanálisis de niños y dirigió en Londres la Hampstead Clinic, hoy Anna Freud Centre.",
+    "funFact": "Fue analizada por su propio padre, algo impensable según las normas actuales."
+  },
+  {
+    "id": "klein",
+    "name": "Melanie Klein",
+    "years": "1882–1960",
+    "birthYear": 1882,
+    "nationality": "Austria / Reino Unido",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Creó la técnica del juego y sentó las bases de la teoría de las relaciones objetales.",
+    "concepts": [
+      {
+        "term": "Técnica del juego",
+        "definition": "El juego infantil equivale a la asociación libre"
+      },
+      {
+        "term": "Posición esquizo-paranoide",
+        "definition": "Ansiedades persecutorias y escisión"
+      },
+      {
+        "term": "Posición depresiva",
+        "definition": "Integración de los aspectos bueno y malo del objeto"
+      }
+    ],
+    "works": [
+      {
+        "title": "El psicoanálisis de niños",
+        "year": "1932"
+      },
+      {
+        "title": "Envidia y gratitud",
+        "year": "1957"
+      },
+      {
+        "title": "Relato del psicoanálisis de un niño",
+        "year": "1961"
+      }
+    ],
+    "related": [
+      "annafreud",
+      "winnicott"
+    ],
+    "bio": "Psicoanalista austríaca radicada en Londres. Analizó a niños muy pequeños a través del juego y propuso que la vida psíquica temprana es muy intensa.",
+    "funFact": "Sus debates con Anna Freud en la Sociedad Británica de Psicoanálisis (1941–1945) fueron tan intensos que se conocen como las \"Controversias\"."
+  },
+  {
+    "id": "adler",
+    "name": "Alfred Adler",
+    "years": "1870–1937",
+    "birthYear": 1870,
+    "nationality": "Austria",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Se separó de Freud y fundó la psicología individual, centrada en el sentimiento de comunidad.",
+    "concepts": [
+      {
+        "term": "Complejo de inferioridad",
+        "definition": "Sentimiento de insuficiencia que impulsa a compensar"
+      },
+      {
+        "term": "Sentimiento de comunidad",
+        "definition": "Interés por el bienestar de los demás"
+      },
+      {
+        "term": "Estilo de vida",
+        "definition": "Forma única de afrontar las tareas vitales"
+      }
+    ],
+    "works": [
+      {
+        "title": "El carácter neurótico",
+        "year": "1912"
+      },
+      {
+        "title": "Conocimiento del hombre",
+        "year": "1927"
+      },
+      {
+        "title": "El sentido de la vida",
+        "year": "1933"
+      }
+    ],
+    "related": [
+      "freud"
+    ],
+    "bio": "Médico vienés, uno de los primeros colaboradores de Freud. Se separó de él en 1911 y fundó la psicología individual, con fuerte interés en la educación y la prevención.",
+    "funFact": "De niño tuvo raquitismo y estuvo a punto de morir de neumonía, lo que, según él, lo llevó a estudiar medicina."
+  },
+  {
+    "id": "horney",
+    "name": "Karen Horney",
+    "years": "1885–1952",
+    "birthYear": 1885,
+    "nationality": "Alemania / Estados Unidos",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Cuestionó la visión freudiana de la mujer y destacó el papel de la cultura en la neurosis.",
+    "concepts": [
+      {
+        "term": "Ansiedad básica",
+        "definition": "Sensación de aislamiento en un mundo hostil"
+      },
+      {
+        "term": "Tendencias neuróticas",
+        "definition": "Moverse hacia, contra o lejos de las personas"
+      },
+      {
+        "term": "Psicología femenina",
+        "definition": "Crítica a la envidia del pene"
+      }
+    ],
+    "works": [
+      {
+        "title": "La personalidad neurótica de nuestro tiempo",
+        "year": "1937"
+      },
+      {
+        "title": "Nuestros conflictos interiores",
+        "year": "1945"
+      },
+      {
+        "title": "Neurosis y madurez",
+        "year": "1950"
+      },
+      {
+        "title": "Psicología femenina",
+        "year": "1967"
+      }
+    ],
+    "related": [
+      "freud",
+      "adler"
+    ],
+    "bio": "Psiquiatra y psicoanalista alemana que emigró a Estados Unidos. Discutió las ideas de Freud sobre la mujer y destacó los factores culturales en la neurosis.",
+    "funFact": "Fue una de las primeras mujeres admitidas a estudiar medicina en Alemania."
+  },
+  {
+    "id": "erikson",
+    "name": "Erik Erikson",
+    "years": "1902–1994",
+    "birthYear": 1902,
+    "nationality": "Alemania / Estados Unidos",
+    "school": "psicoanalisis",
+    "areas": [
+      "educacional",
+      "clinica"
+    ],
+    "idea": "Propuso ocho etapas psicosociales que abarcan toda la vida.",
+    "concepts": [
+      {
+        "term": "Etapas psicosociales",
+        "definition": "Ocho crisis, de confianza vs. desconfianza a integridad vs. desesperación"
+      },
+      {
+        "term": "Crisis de identidad",
+        "definition": "Tarea central de la adolescencia"
+      },
+      {
+        "term": "Generatividad",
+        "definition": "Interés por guiar a la siguiente generación"
+      }
+    ],
+    "works": [
+      {
+        "title": "Infancia y sociedad",
+        "year": "1950"
+      },
+      {
+        "title": "Identidad, juventud y crisis",
+        "year": "1968"
+      },
+      {
+        "title": "La verdad de Gandhi",
+        "year": "1969"
+      }
+    ],
+    "related": [
+      "annafreud"
+    ],
+    "bio": "Psicoanalista germano-estadounidense que no tenía título universitario de grado. Amplió la teoría freudiana a toda la vida y acuñó la expresión \"crisis de identidad\".",
+    "funFact": "Se inventó su propio apellido: \"Erikson\" significa \"hijo de Erik\", es decir, hijo de sí mismo."
+  },
+  {
+    "id": "winnicott",
+    "name": "Donald Winnicott",
+    "years": "1896–1971",
+    "birthYear": 1896,
+    "nationality": "Reino Unido",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Pediatra y psicoanalista que estudió el vínculo temprano madre-bebé.",
+    "concepts": [
+      {
+        "term": "Madre suficientemente buena",
+        "definition": "Cuidado que se adapta y luego frustra de forma gradual"
+      },
+      {
+        "term": "Objeto transicional",
+        "definition": "Objeto que ayuda a pasar de la dependencia a la autonomía"
+      },
+      {
+        "term": "Holding",
+        "definition": "Sostén físico y emocional"
+      }
+    ],
+    "works": [
+      {
+        "title": "El niño y el mundo externo",
+        "year": "1957"
+      },
+      {
+        "title": "Los procesos de maduración y el ambiente facilitador",
+        "year": "1965"
+      },
+      {
+        "title": "Realidad y juego",
+        "year": "1971"
+      }
+    ],
+    "related": [
+      "klein"
+    ],
+    "bio": "Pediatra y psicoanalista británico. Unió su experiencia clínica con madres y bebés a la teoría psicoanalítica de las relaciones objetales.",
+    "funFact": "Como pediatra, decía haber atendido a más de 60.000 madres con sus bebés."
+  },
+  {
+    "id": "lacan",
+    "name": "Jacques Lacan",
+    "years": "1901–1981",
+    "birthYear": 1901,
+    "nationality": "Francia",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Releyó a Freud desde la lingüística y el estructuralismo: el sujeto está marcado por el lenguaje.",
+    "concepts": [
+      {
+        "term": "Estadio del espejo",
+        "definition": "El yo se constituye a partir de una imagen de unidad"
+      },
+      {
+        "term": "Real, simbólico e imaginario",
+        "definition": "Tres registros de la experiencia"
+      },
+      {
+        "term": "El inconsciente estructurado como un lenguaje",
+        "definition": "El inconsciente funciona según las leyes del significante"
+      },
+      {
+        "term": "Objeto a",
+        "definition": "Causa del deseo, nunca alcanzable"
+      }
+    ],
+    "works": [
+      {
+        "title": "Seminario 1: Los escritos técnicos de Freud",
+        "year": "1953–1954"
+      },
+      {
+        "title": "El Seminario, libro 11: Los cuatro conceptos fundamentales del psicoanálisis",
+        "year": "1964"
+      },
+      {
+        "title": "Escritos",
+        "year": "1966"
+      }
+    ],
+    "related": [
+      "freud",
+      "dolto"
+    ],
+    "bio": "Psiquiatra y psicoanalista francés. Propuso un \"retorno a Freud\" usando la lingüística y el estructuralismo, y dictó durante casi tres décadas un seminario muy influyente.",
+    "funFact": "Sus sesiones tenían duración variable y a veces duraban solo unos minutos; esa práctica contribuyó a su salida de la Asociación Psicoanalítica Internacional."
+  },
+  {
+    "id": "spielrein",
+    "name": "Sabina Spielrein",
+    "years": "1885–1942",
+    "birthYear": 1885,
+    "nationality": "Rusia",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Una de las primeras psicoanalistas; anticipó ideas sobre la pulsión destructiva.",
+    "concepts": [
+      {
+        "term": "Destrucción como devenir",
+        "definition": "La destrucción forma parte de la creación"
+      },
+      {
+        "term": "Psicoanálisis y desarrollo infantil",
+        "definition": "Aplicación del psicoanálisis a la comprensión del desarrollo infantil"
+      }
+    ],
+    "works": [
+      {
+        "title": "Sobre el contenido psicológico de un caso de esquizofrenia",
+        "year": "1911"
+      },
+      {
+        "title": "La destrucción como causa del devenir",
+        "year": "1912"
+      }
+    ],
+    "related": [
+      "jung",
+      "freud",
+      "piaget"
+    ],
+    "bio": "Psiquiatra rusa, una de las primeras mujeres psicoanalistas. Trabajó en Viena, Ginebra y luego en Rusia, donde fundó un jardín infantil psicoanalítico.",
+    "funFact": "Fue paciente de Jung antes de convertirse en psicoanalista; su historia inspiró la película \"Un método peligroso\" (2011)."
+  },
+  {
+    "id": "dolto",
+    "name": "Françoise Dolto",
+    "years": "1908–1988",
+    "birthYear": 1908,
+    "nationality": "Francia",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Psicoanalista de niños que defendió escucharlos como sujetos desde el nacimiento.",
+    "concepts": [
+      {
+        "term": "Imagen inconsciente del cuerpo",
+        "definition": "Representación del cuerpo ligada a la relación con otros"
+      },
+      {
+        "term": "El niño como sujeto",
+        "definition": "Hablarle con la verdad sobre su historia"
+      },
+      {
+        "term": "Maison Verte",
+        "definition": "Espacio de acogida para niños pequeños y sus padres"
+      }
+    ],
+    "works": [
+      {
+        "title": "Psicoanálisis y pediatría",
+        "year": "1939"
+      },
+      {
+        "title": "La imagen inconsciente del cuerpo",
+        "year": "1984"
+      },
+      {
+        "title": "La causa de los niños",
+        "year": "1985"
+      }
+    ],
+    "related": [
+      "lacan"
+    ],
+    "bio": "Pediatra y psicoanalista francesa. Defendió hablarles con la verdad a los niños y creó la Maison Verte, un espacio de acogida para la primera infancia.",
+    "funFact": "Tuvo un programa de radio muy popular en Francia donde respondía cartas de madres y padres."
+  },
+  {
+    "id": "mahler",
+    "name": "Margaret Mahler",
+    "years": "1897–1985",
+    "birthYear": 1897,
+    "nationality": "Hungría / Estados Unidos",
+    "school": "psicoanalisis",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Describió cómo el bebé se separa psicológicamente de su madre.",
+    "concepts": [
+      {
+        "term": "Separación-individuación",
+        "definition": "Proceso por el que el niño se diferencia de la madre"
+      },
+      {
+        "term": "Fase simbiótica",
+        "definition": "Etapa de fusión con la madre"
+      },
+      {
+        "term": "Constancia objetal",
+        "definition": "Representación estable de la madre"
+      }
+    ],
+    "works": [
+      {
+        "title": "Simbiosis humana y las vicisitudes de la individuación",
+        "year": "1968"
+      },
+      {
+        "title": "El nacimiento psicológico del infante humano",
+        "year": "1975"
+      }
+    ],
+    "related": [
+      "annafreud"
+    ],
+    "bio": "Pediatra y psicoanalista húngara que emigró a Estados Unidos. Observó sistemáticamente a madres y bebés para describir cómo nace la individualidad.",
+    "funFact": "Estudió medicina y trabajó como pediatra antes de formarse como psicoanalista."
+  },
+  {
+    "id": "thorndike",
+    "name": "Edward Thorndike",
+    "years": "1874–1949",
+    "birthYear": 1874,
+    "nationality": "Estados Unidos",
+    "school": "conductismo",
+    "areas": [
+      "educacional"
+    ],
+    "idea": "Estudió el aprendizaje con gatos en cajas problema y formuló la ley del efecto.",
+    "concepts": [
+      {
+        "term": "Ley del efecto",
+        "definition": "Las respuestas seguidas de satisfacción se fortalecen"
+      },
+      {
+        "term": "Aprendizaje por ensayo y error",
+        "definition": "Se prueban respuestas hasta dar con la correcta"
+      },
+      {
+        "term": "Psicología educacional",
+        "definition": "Aplicación de la investigación a la enseñanza"
+      }
+    ],
+    "works": [
+      {
+        "title": "Educational psychology",
+        "year": "1903"
+      },
+      {
+        "title": "Animal intelligence",
+        "year": "1911"
+      },
+      {
+        "title": "The measurement of intelligence",
+        "year": "1927"
+      }
+    ],
+    "related": [
+      "skinner"
+    ],
+    "bio": "Psicólogo estadounidense, pionero de la psicología experimental del aprendizaje y de la psicología educacional en la Universidad de Columbia.",
+    "funFact": "Hizo sus primeros experimentos con pollitos en el sótano de la casa de William James."
+  },
+  {
+    "id": "coverjones",
+    "name": "Mary Cover Jones",
+    "years": "1897–1987",
+    "birthYear": 1897,
+    "nationality": "Estados Unidos",
+    "school": "conductismo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Conocida como la \"madre de la terapia de conducta\": eliminó el miedo de un niño a un conejo con contracondicionamiento.",
+    "concepts": [
+      {
+        "term": "Contracondicionamiento",
+        "definition": "Asociar el estímulo temido con algo agradable"
+      },
+      {
+        "term": "Caso Peter",
+        "definition": "Primer tratamiento conductual documentado de una fobia"
+      },
+      {
+        "term": "Desensibilización",
+        "definition": "Antecedente de la técnica de Wolpe"
+      }
+    ],
+    "works": [
+      {
+        "title": "A laboratory study of fear: The case of Peter",
+        "year": "1924"
+      },
+      {
+        "title": "The elimination of children’s fears",
+        "year": "1924"
+      }
+    ],
+    "related": [
+      "watson"
+    ],
+    "bio": "Psicóloga del desarrollo estadounidense. Su estudio del caso Peter fue el primer tratamiento conductual documentado de un miedo infantil.",
+    "funFact": "Peter terminó jugando tranquilamente con el conejo que antes lo aterraba: se lo fueron acercando poco a poco mientras él comía."
+  },
+  {
+    "id": "linehan",
+    "name": "Marsha Linehan",
+    "years": "n. 1943",
+    "birthYear": 1943,
+    "nationality": "Estados Unidos",
+    "school": "cognitivo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Creó la terapia dialéctico-conductual (DBT) para personas con conductas suicidas y trastorno límite.",
+    "concepts": [
+      {
+        "term": "Dialéctica",
+        "definition": "Equilibrar aceptación y cambio"
+      },
+      {
+        "term": "Validación",
+        "definition": "Reconocer lo comprensible de la experiencia"
+      },
+      {
+        "term": "Habilidades DBT",
+        "definition": "Mindfulness, tolerancia al malestar, regulación emocional y efectividad interpersonal"
+      }
+    ],
+    "works": [
+      {
+        "title": "Cognitive-behavioral treatment of borderline personality disorder",
+        "year": "1993"
+      },
+      {
+        "title": "Skills training manual for treating borderline personality disorder",
+        "year": "1993"
+      },
+      {
+        "title": "Building a life worth living",
+        "year": "2020"
+      }
+    ],
+    "related": [
+      "beck",
+      "hayes"
+    ],
+    "bio": "Psicóloga estadounidense de la Universidad de Washington. Creó la terapia dialéctico-conductual, una de las más estudiadas para conductas suicidas y el trastorno límite.",
+    "funFact": "Integró a la terapia prácticas de mindfulness inspiradas en su formación en la tradición zen."
+  },
+  {
+    "id": "hayes",
+    "name": "Steven C. Hayes",
+    "years": "n. 1948",
+    "birthYear": 1948,
+    "nationality": "Estados Unidos",
+    "school": "cognitivo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Desarrolló la terapia de aceptación y compromiso (ACT) y la teoría de los marcos relacionales.",
+    "concepts": [
+      {
+        "term": "Flexibilidad psicológica",
+        "definition": "Actuar según valores aun con malestar"
+      },
+      {
+        "term": "Defusión cognitiva",
+        "definition": "Tomar distancia de los pensamientos"
+      },
+      {
+        "term": "Valores",
+        "definition": "Direcciones vitales elegidas"
+      }
+    ],
+    "works": [
+      {
+        "title": "Acceptance and commitment therapy (con Strosahl y Wilson)",
+        "year": "1999"
+      },
+      {
+        "title": "Relational frame theory",
+        "year": "2001"
+      },
+      {
+        "title": "Sal de tu mente, entra en tu vida",
+        "year": "2005"
+      }
+    ],
+    "related": [
+      "skinner",
+      "linehan"
+    ],
+    "bio": "Psicólogo estadounidense de la Universidad de Nevada. Desarrolló la ACT y la teoría de los marcos relacionales sobre el lenguaje y la cognición.",
+    "funFact": "ACT se pronuncia como la palabra inglesa \"act\" (actuar), no letra por letra."
+  },
+  {
+    "id": "seligman",
+    "name": "Martin Seligman",
+    "years": "n. 1942",
+    "birthYear": 1942,
+    "nationality": "Estados Unidos",
+    "school": "cognitivo",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Describió la indefensión aprendida y luego impulsó la psicología positiva.",
+    "concepts": [
+      {
+        "term": "Indefensión aprendida",
+        "definition": "Pasividad tras experiencias incontrolables"
+      },
+      {
+        "term": "Estilo explicativo",
+        "definition": "Forma de explicar lo bueno y lo malo que nos pasa"
+      },
+      {
+        "term": "Modelo PERMA",
+        "definition": "Emociones positivas, compromiso, relaciones, sentido y logro"
+      }
+    ],
+    "works": [
+      {
+        "title": "Indefensión",
+        "year": "1975"
+      },
+      {
+        "title": "Aprenda optimismo",
+        "year": "1990"
+      },
+      {
+        "title": "La auténtica felicidad",
+        "year": "2002"
+      },
+      {
+        "title": "Flourish",
+        "year": "2011"
+      }
+    ],
+    "related": [
+      "beck"
+    ],
+    "bio": "Psicólogo estadounidense de la Universidad de Pensilvania. Tras estudiar la indefensión aprendida, impulsó la psicología positiva desde la presidencia de la APA (1998).",
+    "funFact": "Cuenta que la idea de la psicología positiva surgió cuando su hija de cinco años le reprochó ser un gruñón."
+  },
+  {
+    "id": "kelly",
+    "name": "George Kelly",
+    "years": "1905–1967",
+    "birthYear": 1905,
+    "nationality": "Estados Unidos",
+    "school": "cognitivo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Propuso que cada persona es como un científico que construye hipótesis sobre el mundo.",
+    "concepts": [
+      {
+        "term": "Constructos personales",
+        "definition": "Dimensiones bipolares con que interpretamos la realidad"
+      },
+      {
+        "term": "Alternativismo constructivo",
+        "definition": "Siempre hay otras formas de interpretar la realidad"
+      },
+      {
+        "term": "Técnica de rejilla",
+        "definition": "Método para evaluar los constructos"
+      }
+    ],
+    "works": [
+      {
+        "title": "The psychology of personal constructs",
+        "year": "1955"
+      },
+      {
+        "title": "A theory of personality",
+        "year": "1963"
+      }
+    ],
+    "related": [
+      "beck"
+    ],
+    "bio": "Psicólogo estadounidense que propuso ver a cada persona como un científico que anticipa el mundo. Su teoría es precursora del constructivismo en psicoterapia.",
+    "funFact": "Antes de dedicarse a la psicología, se tituló en física y matemáticas."
+  },
+  {
+    "id": "kahneman",
+    "name": "Daniel Kahneman",
+    "years": "1934–2024",
+    "birthYear": 1934,
+    "nationality": "Israel / Estados Unidos",
+    "school": "cognicion",
+    "areas": [
+      "organizacional",
+      "social"
+    ],
+    "idea": "Psicólogo que recibió el Nobel de Economía (2002) por mostrar cómo decidimos con atajos y sesgos.",
+    "concepts": [
+      {
+        "term": "Sistema 1 y sistema 2",
+        "definition": "Pensamiento rápido e intuitivo vs. lento y deliberado"
+      },
+      {
+        "term": "Teoría prospectiva",
+        "definition": "Las pérdidas pesan más que las ganancias"
+      },
+      {
+        "term": "Heurísticos y sesgos",
+        "definition": "Atajos mentales que producen errores sistemáticos"
+      }
+    ],
+    "works": [
+      {
+        "title": "Prospect theory (con Tversky)",
+        "year": "1979"
+      },
+      {
+        "title": "Pensar rápido, pensar despacio",
+        "year": "2011"
+      },
+      {
+        "title": "Ruido (con Sibony y Sunstein)",
+        "year": "2021"
+      }
+    ],
+    "related": [
+      "tversky"
+    ],
+    "bio": "Psicólogo israelí-estadounidense. Con Amos Tversky mostró que las decisiones humanas se apartan sistemáticamente de la racionalidad, y fundó la economía conductual.",
+    "funFact": "Ganó el Nobel de Economía en 2002 sin haber tomado nunca un curso de economía."
+  },
+  {
+    "id": "tversky",
+    "name": "Amos Tversky",
+    "years": "1937–1996",
+    "birthYear": 1937,
+    "nationality": "Israel",
+    "school": "cognicion",
+    "areas": [
+      "social"
+    ],
+    "idea": "Junto a Kahneman, describió los heurísticos del juicio en condiciones de incertidumbre.",
+    "concepts": [
+      {
+        "term": "Heurístico de disponibilidad",
+        "definition": "Juzgar según lo que viene con facilidad a la mente"
+      },
+      {
+        "term": "Heurístico de representatividad",
+        "definition": "Juzgar por el parecido con un prototipo"
+      },
+      {
+        "term": "Anclaje",
+        "definition": "Quedarse cerca de un valor inicial al estimar"
+      }
+    ],
+    "works": [
+      {
+        "title": "Judgment under uncertainty: Heuristics and biases (con Kahneman)",
+        "year": "1974"
+      },
+      {
+        "title": "Features of similarity",
+        "year": "1977"
+      },
+      {
+        "title": "The framing of decisions (con Kahneman)",
+        "year": "1981"
+      }
+    ],
+    "related": [
+      "kahneman"
+    ],
+    "bio": "Psicólogo cognitivo israelí, profesor en Stanford. Su colaboración con Kahneman es una de las más fructíferas de la historia de la psicología.",
+    "funFact": "Fue paracaidista del ejército israelí y recibió la máxima condecoración al valor por rescatar a un compañero."
+  },
+  {
+    "id": "zeigarnik",
+    "name": "Bluma Zeigarnik",
+    "years": "1900–1988",
+    "birthYear": 1900,
+    "nationality": "Lituania / Unión Soviética",
+    "school": "cognicion",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Alumna de Lewin; mostró que recordamos mejor las tareas interrumpidas y fundó la patopsicología soviética.",
+    "concepts": [
+      {
+        "term": "Efecto Zeigarnik",
+        "definition": "Las tareas inconclusas se recuerdan mejor"
+      },
+      {
+        "term": "Patopsicología",
+        "definition": "Estudio experimental de los trastornos del pensamiento"
+      }
+    ],
+    "works": [
+      {
+        "title": "Sobre el recuerdo de acciones terminadas e inconclusas",
+        "year": "1927"
+      }
+    ],
+    "related": [
+      "lewin",
+      "luria"
+    ],
+    "bio": "Psicóloga lituano-soviética, alumna de Lewin en Berlín. De regreso en Moscú, fundó la patopsicología, el estudio experimental de las alteraciones del pensamiento.",
+    "funFact": "La idea de su efecto surgió en un café: un mozo recordaba los pedidos no pagados, pero los olvidaba apenas se pagaban."
+  },
+  {
+    "id": "ekman",
+    "name": "Paul Ekman",
+    "years": "n. 1934",
+    "birthYear": 1934,
+    "nationality": "Estados Unidos",
+    "school": "cognicion",
+    "areas": [
+      "forense",
+      "social"
+    ],
+    "idea": "Investigó la expresión facial de las emociones y su universalidad.",
+    "concepts": [
+      {
+        "term": "Emociones básicas",
+        "definition": "Alegría, tristeza, miedo, ira, asco y sorpresa"
+      },
+      {
+        "term": "FACS",
+        "definition": "Sistema para codificar movimientos faciales"
+      },
+      {
+        "term": "Microexpresiones",
+        "definition": "Expresiones muy breves e involuntarias"
+      }
+    ],
+    "works": [
+      {
+        "title": "Facial Action Coding System (con Friesen)",
+        "year": "1978"
+      },
+      {
+        "title": "Cómo detectar mentiras",
+        "year": "1985"
+      },
+      {
+        "title": "El rostro de las emociones",
+        "year": "2003"
+      }
+    ],
+    "related": [
+      "kahneman"
+    ],
+    "bio": "Psicólogo estadounidense que viajó a Papúa Nueva Guinea para mostrar que ciertas expresiones faciales se reconocen en todas las culturas.",
+    "funFact": "Su trabajo inspiró la serie \"Lie to Me\", y él asesoró a Pixar en la película \"Intensamente\"."
+  },
+  {
+    "id": "luria",
+    "name": "Alexander Luria",
+    "years": "1902–1977",
+    "birthYear": 1902,
+    "nationality": "Unión Soviética",
+    "school": "cognicion",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Fundó la neuropsicología y colaboró con Vygotsky.",
+    "concepts": [
+      {
+        "term": "Unidades funcionales del cerebro",
+        "definition": "Tono y vigilia, información, programación y control"
+      },
+      {
+        "term": "Sistemas funcionales",
+        "definition": "Las funciones dependen de redes, no de un solo centro"
+      },
+      {
+        "term": "Evaluación neuropsicológica",
+        "definition": "Análisis cualitativo de los déficits"
+      }
+    ],
+    "works": [
+      {
+        "title": "La mente de un mnemonista",
+        "year": "1968"
+      },
+      {
+        "title": "El hombre con su mundo destrozado",
+        "year": "1972"
+      },
+      {
+        "title": "El cerebro en acción",
+        "year": "1973"
+      }
+    ],
+    "related": [
+      "vygotsky"
+    ],
+    "bio": "Neuropsicólogo soviético, colaborador de Vygotsky. Estudió a soldados con lesiones cerebrales en la Segunda Guerra Mundial y sentó las bases de la neuropsicología.",
+    "funFact": "Escribió \"La mente de un mnemonista\", sobre un hombre que prácticamente no podía olvidar nada."
+  },
+  {
+    "id": "gardner",
+    "name": "Howard Gardner",
+    "years": "n. 1943",
+    "birthYear": 1943,
+    "nationality": "Estados Unidos",
+    "school": "cognicion",
+    "areas": [
+      "educacional"
+    ],
+    "idea": "Propuso que no existe una sola inteligencia, sino varias.",
+    "concepts": [
+      {
+        "term": "Inteligencias múltiples",
+        "definition": "Lingüística, lógico-matemática, espacial, musical, corporal, interpersonal, intrapersonal y naturalista"
+      },
+      {
+        "term": "Educación personalizada",
+        "definition": "Enseñar considerando perfiles distintos"
+      }
+    ],
+    "works": [
+      {
+        "title": "Frames of mind",
+        "year": "1983"
+      },
+      {
+        "title": "La mente no escolarizada",
+        "year": "1991"
+      },
+      {
+        "title": "Mentes creativas",
+        "year": "1993"
+      }
+    ],
+    "related": [
+      "piaget"
+    ],
+    "bio": "Psicólogo de Harvard. Su teoría de las inteligencias múltiples tuvo enorme impacto en la educación, aunque su evidencia empírica sigue en discusión.",
+    "funFact": "De niño fue un pianista dedicado, así que la idea de una inteligencia musical le resultaba muy cercana."
+  },
+  {
+    "id": "fperls",
+    "name": "Fritz Perls",
+    "years": "1893–1970",
+    "birthYear": 1893,
+    "nationality": "Alemania",
+    "school": "humanismo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Cofundador de la terapia Gestalt, centrada en el darse cuenta en el aquí y ahora.",
+    "concepts": [
+      {
+        "term": "Aquí y ahora",
+        "definition": "Foco en la experiencia presente"
+      },
+      {
+        "term": "Darse cuenta",
+        "definition": "Conciencia de lo que se siente, piensa y hace"
+      },
+      {
+        "term": "Silla vacía",
+        "definition": "Diálogo con partes o personas ausentes"
+      }
+    ],
+    "works": [
+      {
+        "title": "Yo, hambre y agresión",
+        "year": "1942"
+      },
+      {
+        "title": "Terapia Gestalt (con Hefferline y Goodman)",
+        "year": "1951"
+      },
+      {
+        "title": "Sueños y existencia",
+        "year": "1969"
+      }
+    ],
+    "related": [
+      "lperls"
+    ],
+    "bio": "Psiquiatra alemán formado en psicoanálisis. Con Laura Perls y Paul Goodman creó la terapia Gestalt y pasó sus últimos años en el Instituto Esalen, en California.",
+    "funFact": "Es autor de la \"Oración gestáltica\": \"Yo hago lo mío y tú haces lo tuyo…\"."
+  },
+  {
+    "id": "lperls",
+    "name": "Laura Perls",
+    "years": "1905–1990",
+    "birthYear": 1905,
+    "nationality": "Alemania / Estados Unidos",
+    "school": "humanismo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Cofundadora de la terapia Gestalt y del Instituto Gestalt de Nueva York (1952).",
+    "concepts": [
+      {
+        "term": "Contacto",
+        "definition": "Encuentro entre la persona y su entorno"
+      },
+      {
+        "term": "Apoyo",
+        "definition": "Recursos que sostienen el contacto"
+      }
+    ],
+    "works": [
+      {
+        "title": "Living at the boundary",
+        "year": "1992"
+      }
+    ],
+    "related": [
+      "fperls"
+    ],
+    "bio": "Psicóloga alemana, formada en psicología de la Gestalt y en psicoanálisis. Cofundó la terapia Gestalt y dirigió por décadas el Instituto Gestalt de Nueva York.",
+    "funFact": "Era una pianista de muy buen nivel, y la música estaba presente en su forma de entender el contacto."
+  },
+  {
+    "id": "kublerross",
+    "name": "Elisabeth Kübler-Ross",
+    "years": "1926–2004",
+    "birthYear": 1926,
+    "nationality": "Suiza / Estados Unidos",
+    "school": "humanismo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Psiquiatra que humanizó el acompañamiento de personas en el final de la vida.",
+    "concepts": [
+      {
+        "term": "Etapas del duelo",
+        "definition": "Negación, ira, negociación, depresión y aceptación"
+      },
+      {
+        "term": "Cuidados paliativos",
+        "definition": "Acompañar al paciente y a su familia"
+      }
+    ],
+    "works": [
+      {
+        "title": "Sobre la muerte y los moribundos",
+        "year": "1969"
+      },
+      {
+        "title": "La rueda de la vida",
+        "year": "1997"
+      },
+      {
+        "title": "Sobre el duelo y el dolor (con Kessler)",
+        "year": "2005"
+      }
+    ],
+    "related": [
+      "frankl"
+    ],
+    "bio": "Psiquiatra suizo-estadounidense. Entrevistó a cientos de personas en etapa terminal y cambió la forma en que la medicina acompaña la muerte.",
+    "funFact": "Fue una de tres hermanas trillizas."
+  },
+  {
+    "id": "may",
+    "name": "Rollo May",
+    "years": "1909–1994",
+    "birthYear": 1909,
+    "nationality": "Estados Unidos",
+    "school": "humanismo",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Principal exponente de la psicología existencial en Estados Unidos.",
+    "concepts": [
+      {
+        "term": "Angustia normal y neurótica",
+        "definition": "La angustia es parte de la libertad"
+      },
+      {
+        "term": "Coraje de crear",
+        "definition": "La creatividad como afirmación del ser"
+      }
+    ],
+    "works": [
+      {
+        "title": "The meaning of anxiety",
+        "year": "1950"
+      },
+      {
+        "title": "Amor y voluntad",
+        "year": "1969"
+      },
+      {
+        "title": "La valentía de crear",
+        "year": "1975"
+      }
+    ],
+    "related": [
+      "rogers",
+      "frankl"
+    ],
+    "bio": "Psicólogo estadounidense, principal difusor de la psicología existencial en su país. Unió filosofía, literatura y clínica.",
+    "funFact": "Pasó cerca de dos años internado por tuberculosis, experiencia que inspiró sus ideas sobre la angustia."
+  },
+  {
+    "id": "bowlby",
+    "name": "John Bowlby",
+    "years": "1907–1990",
+    "birthYear": 1907,
+    "nationality": "Reino Unido",
+    "school": "desarrollo",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Formuló la teoría del apego: el vínculo temprano es una necesidad biológica.",
+    "concepts": [
+      {
+        "term": "Apego",
+        "definition": "Vínculo que busca proximidad y protección"
+      },
+      {
+        "term": "Base segura",
+        "definition": "Figura desde la que se explora el mundo"
+      },
+      {
+        "term": "Modelos operativos internos",
+        "definition": "Representaciones de sí y de los otros"
+      }
+    ],
+    "works": [
+      {
+        "title": "Cuidado maternal y salud mental",
+        "year": "1951"
+      },
+      {
+        "title": "Attachment",
+        "year": "1969"
+      },
+      {
+        "title": "La separación",
+        "year": "1973"
+      },
+      {
+        "title": "La pérdida",
+        "year": "1980"
+      }
+    ],
+    "related": [
+      "ainsworth",
+      "harlow"
+    ],
+    "bio": "Psiquiatra y psicoanalista británico. Un informe para la OMS sobre niños separados de sus familias lo llevó a formular la teoría del apego.",
+    "funFact": "De niño lo cuidaba una niñera a la que quería mucho y que dejó la casa cuando él tenía cuatro años."
+  },
+  {
+    "id": "ainsworth",
+    "name": "Mary Ainsworth",
+    "years": "1913–1999",
+    "birthYear": 1913,
+    "nationality": "Estados Unidos / Canadá",
+    "school": "desarrollo",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Diseñó la situación extraña y describió los estilos de apego.",
+    "concepts": [
+      {
+        "term": "Situación extraña",
+        "definition": "Procedimiento de separación y reencuentro"
+      },
+      {
+        "term": "Estilos de apego",
+        "definition": "Seguro, evitativo y ambivalente"
+      },
+      {
+        "term": "Sensibilidad materna",
+        "definition": "Responder a las señales del bebé"
+      }
+    ],
+    "works": [
+      {
+        "title": "Infancy in Uganda",
+        "year": "1967"
+      },
+      {
+        "title": "Patterns of attachment",
+        "year": "1978"
+      }
+    ],
+    "related": [
+      "bowlby"
+    ],
+    "bio": "Psicóloga del desarrollo estadounidense-canadiense. Estudió a madres y bebés en Uganda y Baltimore, y diseñó la situación extraña.",
+    "funFact": "Llegó a trabajar con Bowlby tras responder un aviso de empleo en un diario de Londres."
+  },
+  {
+    "id": "harlow",
+    "name": "Harry Harlow",
+    "years": "1905–1981",
+    "birthYear": 1905,
+    "nationality": "Estados Unidos",
+    "school": "desarrollo",
+    "areas": [
+      "educacional"
+    ],
+    "idea": "Mostró con monos rhesus que el contacto reconfortante importa más que el alimento.",
+    "concepts": [
+      {
+        "term": "Confort por contacto",
+        "definition": "Las crías preferían la madre de felpa a la de alambre"
+      },
+      {
+        "term": "Privación social",
+        "definition": "Efectos del aislamiento temprano"
+      }
+    ],
+    "works": [
+      {
+        "title": "The formation of learning sets",
+        "year": "1949"
+      },
+      {
+        "title": "The nature of love",
+        "year": "1958"
+      }
+    ],
+    "related": [
+      "bowlby"
+    ],
+    "bio": "Psicólogo estadounidense de la Universidad de Wisconsin. Sus experimentos con monos rhesus, hoy éticamente cuestionados, mostraron la importancia del afecto temprano.",
+    "funFact": "Nació como Harry Israel y cambió su apellido a Harlow en 1930."
+  },
+  {
+    "id": "kohlberg",
+    "name": "Lawrence Kohlberg",
+    "years": "1927–1987",
+    "birthYear": 1927,
+    "nationality": "Estados Unidos",
+    "school": "desarrollo",
+    "areas": [
+      "educacional"
+    ],
+    "idea": "Describió el desarrollo del razonamiento moral en niveles y estadios.",
+    "concepts": [
+      {
+        "term": "Niveles morales",
+        "definition": "Preconvencional, convencional y posconvencional"
+      },
+      {
+        "term": "Dilema de Heinz",
+        "definition": "Situación para evaluar el razonamiento moral"
+      }
+    ],
+    "works": [
+      {
+        "title": "The philosophy of moral development",
+        "year": "1981"
+      },
+      {
+        "title": "Essays on moral development, Vol. 2",
+        "year": "1984"
+      }
+    ],
+    "related": [
+      "piaget",
+      "gilligan"
+    ],
+    "bio": "Psicólogo estadounidense de Harvard. Amplió las ideas de Piaget sobre el juicio moral con entrevistas basadas en dilemas.",
+    "funFact": "Después de la Segunda Guerra Mundial trabajó en un barco que llevaba refugiados judíos a Palestina burlando el bloqueo británico, y fue detenido."
+  },
+  {
+    "id": "gilligan",
+    "name": "Carol Gilligan",
+    "years": "n. 1936",
+    "birthYear": 1936,
+    "nationality": "Estados Unidos",
+    "school": "desarrollo",
+    "areas": [
+      "educacional",
+      "social"
+    ],
+    "idea": "Criticó a Kohlberg por basarse en varones y propuso la ética del cuidado.",
+    "concepts": [
+      {
+        "term": "Ética del cuidado",
+        "definition": "Moral basada en las relaciones y la responsabilidad"
+      },
+      {
+        "term": "Voz diferente",
+        "definition": "Las mujeres fueron medidas con normas masculinas"
+      }
+    ],
+    "works": [
+      {
+        "title": "In a different voice",
+        "year": "1982"
+      },
+      {
+        "title": "Mapping the moral domain (ed.)",
+        "year": "1988"
+      },
+      {
+        "title": "The birth of pleasure",
+        "year": "2002"
+      }
+    ],
+    "related": [
+      "kohlberg"
+    ],
+    "bio": "Psicóloga estadounidense, colaboradora de Kohlberg en Harvard. Mostró que las mujeres habían sido evaluadas con normas construidas a partir de varones.",
+    "funFact": "Antes de criticar la teoría de Kohlberg trabajó con él como asistente de investigación."
+  },
+  {
+    "id": "bruner",
+    "name": "Jerome Bruner",
+    "years": "1915–2016",
+    "birthYear": 1915,
+    "nationality": "Estados Unidos",
+    "school": "desarrollo",
+    "areas": [
+      "educacional"
+    ],
+    "idea": "Impulsor de la revolución cognitiva y del aprendizaje por descubrimiento.",
+    "concepts": [
+      {
+        "term": "Andamiaje",
+        "definition": "Apoyo ajustado que se retira gradualmente"
+      },
+      {
+        "term": "Currículo en espiral",
+        "definition": "Volver a los temas con mayor profundidad"
+      },
+      {
+        "term": "Representación enactiva, icónica y simbólica",
+        "definition": "Tres modos de representar el conocimiento"
+      }
+    ],
+    "works": [
+      {
+        "title": "The process of education",
+        "year": "1960"
+      },
+      {
+        "title": "Hacia una teoría de la instrucción",
+        "year": "1966"
+      },
+      {
+        "title": "Actos de significado",
+        "year": "1990"
+      }
+    ],
+    "related": [
+      "vygotsky",
+      "piaget"
+    ],
+    "bio": "Psicólogo estadounidense, uno de los impulsores de la revolución cognitiva. Estudió la percepción, el aprendizaje, el lenguaje y la narrativa.",
+    "funFact": "Nació ciego por cataratas y recuperó la vista tras una operación a los dos años."
+  },
+  {
+    "id": "hollingworth",
+    "name": "Leta Hollingworth",
+    "years": "1886–1939",
+    "birthYear": 1886,
+    "nationality": "Estados Unidos",
+    "school": "desarrollo",
+    "areas": [
+      "educacional"
+    ],
+    "idea": "Refutó con datos la supuesta inferioridad intelectual de las mujeres y fue pionera en educación de estudiantes superdotados.",
+    "concepts": [
+      {
+        "term": "Periodicidad funcional",
+        "definition": "Investigación que mostró que el ciclo menstrual no afecta el rendimiento"
+      },
+      {
+        "term": "Superdotación",
+        "definition": "Necesidades educativas de niños con alta capacidad"
+      }
+    ],
+    "works": [
+      {
+        "title": "Gifted children",
+        "year": "1926"
+      },
+      {
+        "title": "Children above 180 IQ",
+        "year": "1942"
+      }
+    ],
+    "related": [
+      "thorndike"
+    ],
+    "bio": "Psicóloga estadounidense de la Universidad de Columbia. Usó datos para refutar prejuicios sobre la inferioridad femenina y abrió el estudio de la superdotación.",
+    "funFact": "Fue pionera en estudiar a niños con cocientes intelectuales sobre 180."
+  },
+  {
+    "id": "dweck",
+    "name": "Carol Dweck",
+    "years": "n. 1946",
+    "birthYear": 1946,
+    "nationality": "Estados Unidos",
+    "school": "desarrollo",
+    "areas": [
+      "educacional"
+    ],
+    "idea": "Estudió cómo las creencias sobre la inteligencia influyen en el aprendizaje.",
+    "concepts": [
+      {
+        "term": "Mentalidad fija",
+        "definition": "Creer que la habilidad no cambia"
+      },
+      {
+        "term": "Mentalidad de crecimiento",
+        "definition": "Creer que la habilidad se desarrolla con esfuerzo y estrategia"
+      },
+      {
+        "term": "Elogio al proceso",
+        "definition": "Valorar el esfuerzo y las estrategias"
+      }
+    ],
+    "works": [
+      {
+        "title": "Self-theories",
+        "year": "1999"
+      },
+      {
+        "title": "Mindset",
+        "year": "2006"
+      }
+    ],
+    "related": [
+      "bandura"
+    ],
+    "bio": "Psicóloga estadounidense de Stanford. Estudió cómo las creencias sobre la inteligencia afectan la motivación y la respuesta al fracaso.",
+    "funFact": "Cuenta que en sexto básico su profesora sentaba a los alumnos por orden de CI, algo que la marcó y la llevó a investigar el tema."
+  },
+  {
+    "id": "maccoby",
+    "name": "Eleanor Maccoby",
+    "years": "1917–2018",
+    "birthYear": 1917,
+    "nationality": "Estados Unidos",
+    "school": "desarrollo",
+    "areas": [
+      "educacional",
+      "social"
+    ],
+    "idea": "Investigó la socialización infantil y las diferencias de género.",
+    "concepts": [
+      {
+        "term": "Estilos parentales",
+        "definition": "Ampliación del modelo de Baumrind, junto con Martin (1983)"
+      },
+      {
+        "term": "Socialización de género",
+        "definition": "Forma en que niñas y niños aprenden los roles de género"
+      }
+    ],
+    "works": [
+      {
+        "title": "The psychology of sex differences (con Jacklin)",
+        "year": "1974"
+      },
+      {
+        "title": "The two sexes",
+        "year": "1998"
+      }
+    ],
+    "related": [
+      "bandura"
+    ],
+    "bio": "Psicóloga del desarrollo estadounidense de Stanford. Fue una de las primeras en revisar con rigor la evidencia sobre diferencias entre sexos.",
+    "funFact": "Vivió 101 años y siguió publicando hasta una edad muy avanzada."
+  },
+  {
+    "id": "satir",
+    "name": "Virginia Satir",
+    "years": "1916–1988",
+    "birthYear": 1916,
+    "nationality": "Estados Unidos",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Pionera de la terapia familiar, centrada en la comunicación y la autoestima.",
+    "concepts": [
+      {
+        "term": "Posturas comunicacionales",
+        "definition": "Aplacador, culpador, superrazonable e irrelevante"
+      },
+      {
+        "term": "Comunicación congruente",
+        "definition": "Coherencia entre lo que se dice y lo que se siente"
+      },
+      {
+        "term": "Autoestima familiar",
+        "definition": "La familia como fuente de valoración"
+      }
+    ],
+    "works": [
+      {
+        "title": "Terapia familiar conjunta",
+        "year": "1964"
+      },
+      {
+        "title": "Peoplemaking",
+        "year": "1972"
+      },
+      {
+        "title": "Nuevas relaciones humanas en el núcleo familiar",
+        "year": "1988"
+      }
+    ],
+    "related": [
+      "bateson",
+      "haley"
+    ],
+    "bio": "Trabajadora social estadounidense, pionera de la terapia familiar. Fue parte del MRI de Palo Alto y es conocida por su calidez y su foco en la autoestima.",
+    "funFact": "Se le atribuye la frase: \"Necesitamos 4 abrazos al día para sobrevivir, 8 para mantenernos y 12 para crecer\"."
+  },
+  {
+    "id": "selvini",
+    "name": "Mara Selvini Palazzoli",
+    "years": "1916–1999",
+    "birthYear": 1916,
+    "nationality": "Italia",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Fundó la escuela de Milán de terapia familiar sistémica.",
+    "concepts": [
+      {
+        "term": "Hipotetización, circularidad y neutralidad",
+        "definition": "Guías para conducir la sesión"
+      },
+      {
+        "term": "Paradoja terapéutica",
+        "definition": "Prescribir el síntoma para cambiarlo"
+      },
+      {
+        "term": "Juegos familiares",
+        "definition": "Patrones repetitivos de interacción"
+      }
+    ],
+    "works": [
+      {
+        "title": "Self-starvation",
+        "year": "1963"
+      },
+      {
+        "title": "Paradoja y contraparadoja",
+        "year": "1975"
+      },
+      {
+        "title": "Los juegos psicóticos en la familia",
+        "year": "1988"
+      }
+    ],
+    "related": [
+      "bateson"
+    ],
+    "bio": "Psiquiatra italiana formada en psicoanálisis. Tras tratar la anorexia desde ese enfoque, se volcó a la terapia familiar y fundó el Centro para el Estudio de la Familia en Milán.",
+    "funFact": "Su primer libro importante fue sobre anorexia y lo escribió desde el psicoanálisis, antes de su giro sistémico."
+  },
+  {
+    "id": "haley",
+    "name": "Jay Haley",
+    "years": "1923–2007",
+    "birthYear": 1923,
+    "nationality": "Estados Unidos",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Desarrolló la terapia estratégica, centrada en resolver el problema presentado.",
+    "concepts": [
+      {
+        "term": "Terapia estratégica",
+        "definition": "El terapeuta diseña intervenciones para cada problema"
+      },
+      {
+        "term": "Directivas",
+        "definition": "Tareas que la familia realiza fuera de sesión"
+      },
+      {
+        "term": "Jerarquía",
+        "definition": "Organización del poder en la familia"
+      }
+    ],
+    "works": [
+      {
+        "title": "Estrategias en psicoterapia",
+        "year": "1963"
+      },
+      {
+        "title": "Terapia no convencional",
+        "year": "1973"
+      },
+      {
+        "title": "Terapia para resolver problemas",
+        "year": "1976"
+      }
+    ],
+    "related": [
+      "bateson",
+      "minuchin"
+    ],
+    "bio": "Terapeuta estadounidense, miembro del grupo de Bateson. Estudió y difundió el trabajo de Milton Erickson y desarrolló la terapia estratégica.",
+    "funFact": "Su libro \"Terapia no convencional\", dedicado a Milton Erickson, hizo famoso al hipnoterapeuta."
+  },
+  {
+    "id": "berg",
+    "name": "Insoo Kim Berg",
+    "years": "1934–2007",
+    "birthYear": 1934,
+    "nationality": "Corea del Sur / Estados Unidos",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Cocreadora de la terapia breve centrada en soluciones en Milwaukee.",
+    "concepts": [
+      {
+        "term": "Pregunta del milagro",
+        "definition": "Imaginar cómo sería la vida sin el problema"
+      },
+      {
+        "term": "Preguntas de escala",
+        "definition": "Ubicar avances de 0 a 10"
+      },
+      {
+        "term": "Excepciones",
+        "definition": "Momentos en que el problema no ocurre"
+      }
+    ],
+    "works": [
+      {
+        "title": "Family based services",
+        "year": "1994"
+      },
+      {
+        "title": "Interviewing for solutions (con De Jong)",
+        "year": "1998"
+      }
+    ],
+    "related": [
+      "deshazer"
+    ],
+    "bio": "Terapeuta coreano-estadounidense. Con Steve de Shazer fundó el Brief Family Therapy Center de Milwaukee, cuna de la terapia centrada en soluciones.",
+    "funFact": "Steve de Shazer no solo era su compañero de trabajo: también era su esposo."
+  },
+  {
+    "id": "deshazer",
+    "name": "Steve de Shazer",
+    "years": "1940–2005",
+    "birthYear": 1940,
+    "nationality": "Estados Unidos",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Cocreador de la terapia breve centrada en soluciones.",
+    "concepts": [
+      {
+        "term": "Foco en soluciones",
+        "definition": "Construir lo que funciona en vez de analizar el problema"
+      },
+      {
+        "term": "Llaves",
+        "definition": "Intervenciones que sirven para muchos problemas"
+      }
+    ],
+    "works": [
+      {
+        "title": "Claves para la solución en terapia breve",
+        "year": "1985"
+      },
+      {
+        "title": "En un origen las palabras eran magia",
+        "year": "1994"
+      }
+    ],
+    "related": [
+      "berg",
+      "haley"
+    ],
+    "bio": "Terapeuta estadounidense. Con Insoo Kim Berg desarrolló la terapia breve centrada en soluciones.",
+    "funFact": "Antes de dedicarse a la terapia, fue saxofonista de jazz."
+  },
+  {
+    "id": "white",
+    "name": "Michael White",
+    "years": "1948–2008",
+    "birthYear": 1948,
+    "nationality": "Australia",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Cofundador de la terapia narrativa junto a David Epston.",
+    "concepts": [
+      {
+        "term": "Externalización",
+        "definition": "Separar el problema de la identidad de la persona"
+      },
+      {
+        "term": "Relato dominante",
+        "definition": "Historia saturada por el problema"
+      },
+      {
+        "term": "Relatos alternativos",
+        "definition": "Historias que muestran otras posibilidades"
+      }
+    ],
+    "works": [
+      {
+        "title": "Medios narrativos para fines terapéuticos (con Epston)",
+        "year": "1990"
+      },
+      {
+        "title": "Mapas de la práctica narrativa",
+        "year": "2007"
+      }
+    ],
+    "related": [
+      "foucault",
+      "bateson"
+    ],
+    "bio": "Trabajador social australiano del Dulwich Centre de Adelaida. Con David Epston creó la terapia narrativa, inspirada en Bateson y Foucault.",
+    "funFact": "Su frase más citada es: \"La persona no es el problema; el problema es el problema\"."
+  },
+  {
+    "id": "bowen",
+    "name": "Murray Bowen",
+    "years": "1913–1990",
+    "birthYear": 1913,
+    "nationality": "Estados Unidos",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Formuló una teoría de la familia como unidad emocional multigeneracional.",
+    "concepts": [
+      {
+        "term": "Diferenciación del self",
+        "definition": "Capacidad de separar emoción e intelecto en las relaciones"
+      },
+      {
+        "term": "Triángulos",
+        "definition": "Inclusión de un tercero para reducir la tensión de una díada"
+      },
+      {
+        "term": "Transmisión multigeneracional",
+        "definition": "Patrones que pasan entre generaciones"
+      }
+    ],
+    "works": [
+      {
+        "title": "Toward the differentiation of self in one’s family",
+        "year": "1972"
+      },
+      {
+        "title": "Family therapy in clinical practice",
+        "year": "1978"
+      }
+    ],
+    "related": [
+      "minuchin"
+    ],
+    "bio": "Psiquiatra estadounidense. Desarrolló una de las teorías más completas sobre la familia como sistema emocional.",
+    "funFact": "En los años 50 internó a familias completas en un hospital para estudiar cómo interactuaban."
+  },
+  {
+    "id": "maturana",
+    "name": "Humberto Maturana",
+    "years": "1928–2021",
+    "birthYear": 1928,
+    "nationality": "Chile",
+    "school": "sistemica",
+    "areas": [
+      "clinica",
+      "educacional"
+    ],
+    "idea": "Biólogo chileno que, con Varela, propuso la autopoiesis; su biología del conocer influyó en la terapia sistémica. Recibió el Premio Nacional de Ciencias en 1994.",
+    "concepts": [
+      {
+        "term": "Autopoiesis",
+        "definition": "Los seres vivos se producen a sí mismos"
+      },
+      {
+        "term": "Objetividad entre paréntesis",
+        "definition": "Todo lo dicho es dicho por un observador"
+      },
+      {
+        "term": "Biología del amor",
+        "definition": "El amor como emoción que funda lo social"
+      }
+    ],
+    "works": [
+      {
+        "title": "El árbol del conocimiento (con Varela)",
+        "year": "1984"
+      },
+      {
+        "title": "Emociones y lenguaje en educación y política",
+        "year": "1990"
+      },
+      {
+        "title": "La objetividad: un argumento para obligar",
+        "year": "1997"
+      }
+    ],
+    "related": [
+      "varela"
+    ],
+    "bio": "Biólogo chileno, académico de la Universidad de Chile. Con Francisco Varela propuso la autopoiesis y una biología del conocer que influyó en la terapia sistémica y la educación.",
+    "funFact": "Recibió el Premio Nacional de Ciencias en 1994 y su frase \"todo lo dicho es dicho por un observador\" se cita en todo el mundo."
+  },
+  {
+    "id": "varela",
+    "name": "Francisco Varela",
+    "years": "1946–2001",
+    "birthYear": 1946,
+    "nationality": "Chile",
+    "school": "sistemica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Biólogo chileno que desarrolló la autopoiesis y la enacción, un puente entre la ciencia cognitiva y la experiencia.",
+    "concepts": [
+      {
+        "term": "Enacción",
+        "definition": "El conocimiento surge de la acción corporizada"
+      },
+      {
+        "term": "Neurofenomenología",
+        "definition": "Integrar la experiencia vivida con la neurociencia"
+      }
+    ],
+    "works": [
+      {
+        "title": "De máquinas y seres vivos (con Maturana)",
+        "year": "1973"
+      },
+      {
+        "title": "Conocer: las ciencias cognitivas",
+        "year": "1988"
+      },
+      {
+        "title": "The embodied mind",
+        "year": "1991"
+      }
+    ],
+    "related": [
+      "maturana"
+    ],
+    "bio": "Biólogo chileno, alumno de Maturana. Trabajó en Francia y unió biología, ciencia cognitiva y meditación.",
+    "funFact": "Fue uno de los fundadores de los encuentros \"Mind and Life\" con el Dalai Lama."
+  },
+  {
+    "id": "montero",
+    "name": "Maritza Montero",
+    "years": "Contemporánea",
+    "birthYear": 1939,
+    "nationality": "Venezuela",
+    "school": "social",
+    "areas": [
+      "social"
+    ],
+    "idea": "Referente de la psicología comunitaria latinoamericana.",
+    "concepts": [
+      {
+        "term": "Fortalecimiento",
+        "definition": "Las comunidades desarrollan control sobre su vida"
+      },
+      {
+        "term": "Participación",
+        "definition": "La comunidad es actora, no objeto de intervención"
+      },
+      {
+        "term": "Problematización",
+        "definition": "Cuestionar lo naturalizado"
+      }
+    ],
+    "works": [
+      {
+        "title": "Teoría y práctica de la psicología comunitaria",
+        "year": "2003"
+      },
+      {
+        "title": "Introducción a la psicología comunitaria",
+        "year": "2004"
+      }
+    ],
+    "related": [
+      "martinbaro"
+    ],
+    "bio": "Psicóloga social venezolana, profesora de la Universidad Central de Venezuela. Sistematizó la psicología comunitaria latinoamericana.",
+    "funFact": "Es una de las autoras más citadas en psicología comunitaria de habla hispana."
+  },
+  {
+    "id": "zimbardo",
+    "name": "Philip Zimbardo",
+    "years": "1933–2024",
+    "birthYear": 1933,
+    "nationality": "Estados Unidos",
+    "school": "social",
+    "areas": [
+      "social",
+      "forense"
+    ],
+    "idea": "Dirigió el experimento de la prisión de Stanford (1971), hoy muy cuestionado metodológica y éticamente.",
+    "concepts": [
+      {
+        "term": "Poder de la situación",
+        "definition": "Los roles y contextos moldean la conducta"
+      },
+      {
+        "term": "Desindividuación",
+        "definition": "Pérdida de identidad individual en el grupo"
+      },
+      {
+        "term": "Efecto Lucifer",
+        "definition": "Personas comunes que actúan con crueldad"
+      }
+    ],
+    "works": [
+      {
+        "title": "El efecto Lucifer",
+        "year": "2007"
+      },
+      {
+        "title": "La paradoja del tiempo (con Boyd)",
+        "year": "2008"
+      }
+    ],
+    "related": [
+      "milgram"
+    ],
+    "bio": "Psicólogo social estadounidense de Stanford. Además del experimento de la prisión, estudió la timidez, la perspectiva temporal y el heroísmo cotidiano.",
+    "funFact": "Fue compañero de colegio de Stanley Milgram en Nueva York."
+  },
+  {
+    "id": "moscovici",
+    "name": "Serge Moscovici",
+    "years": "1925–2014",
+    "birthYear": 1925,
+    "nationality": "Rumania / Francia",
+    "school": "social",
+    "areas": [
+      "social"
+    ],
+    "idea": "Propuso la teoría de las representaciones sociales y estudió la influencia de las minorías.",
+    "concepts": [
+      {
+        "term": "Representaciones sociales",
+        "definition": "Conocimiento de sentido común compartido por un grupo"
+      },
+      {
+        "term": "Influencia minoritaria",
+        "definition": "Una minoría consistente puede cambiar a la mayoría"
+      }
+    ],
+    "works": [
+      {
+        "title": "El psicoanálisis, su imagen y su público",
+        "year": "1961"
+      },
+      {
+        "title": "Psicología de las minorías activas",
+        "year": "1979"
+      }
+    ],
+    "related": [
+      "asch"
+    ],
+    "bio": "Psicólogo social rumano-francés. Criticó la psicología social estadounidense y propuso estudiar el conocimiento de sentido común.",
+    "funFact": "Su hijo, Pierre Moscovici, fue ministro de Economía de Francia."
+  },
+  {
+    "id": "sherif",
+    "name": "Muzafer Sherif",
+    "years": "1906–1988",
+    "birthYear": 1906,
+    "nationality": "Turquía / Estados Unidos",
+    "school": "social",
+    "areas": [
+      "social"
+    ],
+    "idea": "Estudió la formación de normas y el conflicto entre grupos.",
+    "concepts": [
+      {
+        "term": "Metas supraordinadas",
+        "definition": "Objetivos comunes que reducen el conflicto"
+      },
+      {
+        "term": "Robbers Cave",
+        "definition": "Experimento de campo con grupos de niños"
+      },
+      {
+        "term": "Normas grupales",
+        "definition": "Normas que Sherif estudió mediante el efecto autocinético"
+      }
+    ],
+    "works": [
+      {
+        "title": "The psychology of social norms",
+        "year": "1936"
+      },
+      {
+        "title": "Intergroup conflict and cooperation",
+        "year": "1961"
+      }
+    ],
+    "related": [
+      "tajfel"
+    ],
+    "bio": "Psicólogo social turco-estadounidense. Con Carolyn Wood Sherif estudió las normas grupales y el conflicto entre grupos.",
+    "funFact": "En Robbers Cave, los grupos de niños se bautizaron a sí mismos: las Águilas y los Cascabeles."
+  },
+  {
+    "id": "mclark",
+    "name": "Mamie Phipps Clark",
+    "years": "1917–1983",
+    "birthYear": 1917,
+    "nationality": "Estados Unidos",
+    "school": "social",
+    "areas": [
+      "social",
+      "educacional"
+    ],
+    "idea": "Con Kenneth Clark realizó el test de las muñecas, clave en el fallo que declaró inconstitucional la segregación escolar en EE. UU. (1954).",
+    "concepts": [
+      {
+        "term": "Test de las muñecas",
+        "definition": "Preferencias de niños afroamericanos por muñecas blancas o negras"
+      },
+      {
+        "term": "Efectos de la segregación",
+        "definition": "Daño en la autoimagen infantil"
+      }
+    ],
+    "works": [
+      {
+        "title": "Racial identification and preference in Negro children (con K. Clark)",
+        "year": "1947"
+      },
+      {
+        "title": "Emotional factors in racial identification (con K. Clark)",
+        "year": "1950"
+      }
+    ],
+    "related": [
+      "tajfel"
+    ],
+    "bio": "Psicóloga estadounidense. Fue la primera mujer afroamericana en doctorarse en psicología en la Universidad de Columbia y fundó un centro de atención infantil en Harlem.",
+    "funFact": "Su investigación con muñecas fue citada por la Corte Suprema de EE. UU. en el fallo Brown v. Board of Education (1954)."
+  },
+  {
+    "id": "fiske",
+    "name": "Susan Fiske",
+    "years": "n. 1952",
+    "birthYear": 1952,
+    "nationality": "Estados Unidos",
+    "school": "social",
+    "areas": [
+      "social"
+    ],
+    "idea": "Investigadora de la cognición social y los estereotipos.",
+    "concepts": [
+      {
+        "term": "Modelo del contenido de los estereotipos",
+        "definition": "Juzgamos a los grupos por calidez y competencia"
+      },
+      {
+        "term": "Tacaño cognitivo",
+        "definition": "Ahorramos esfuerzo mental al juzgar"
+      }
+    ],
+    "works": [
+      {
+        "title": "Social cognition (con Taylor)",
+        "year": "1984"
+      },
+      {
+        "title": "A model of (often mixed) stereotype content",
+        "year": "2002"
+      }
+    ],
+    "related": [
+      "tajfel"
+    ],
+    "bio": "Psicóloga social estadounidense de Princeton. Estudia cómo percibimos a otros grupos y cómo se forman los estereotipos.",
+    "funFact": "Su modelo se resume en dos preguntas: ¿Tiene buenas intenciones hacia mí? ¿Es capaz de cumplirlas?"
+  },
+  {
+    "id": "foucault",
+    "name": "Michel Foucault",
+    "years": "1926–1984",
+    "birthYear": 1926,
+    "nationality": "Francia",
+    "school": "critica",
+    "areas": [
+      "clinica",
+      "forense",
+      "social"
+    ],
+    "idea": "Filósofo que analizó cómo el saber y el poder producen categorías como locura, delincuencia o normalidad.",
+    "concepts": [
+      {
+        "term": "Poder-saber",
+        "definition": "El conocimiento y el poder se producen mutuamente"
+      },
+      {
+        "term": "Disciplina y panóptico",
+        "definition": "Vigilancia que produce sujetos dóciles"
+      },
+      {
+        "term": "Biopoder",
+        "definition": "Gestión de la vida de las poblaciones"
+      },
+      {
+        "term": "Historia de la locura",
+        "definition": "La locura como construcción histórica"
+      }
+    ],
+    "works": [
+      {
+        "title": "Historia de la locura en la época clásica",
+        "year": "1961"
+      },
+      {
+        "title": "El nacimiento de la clínica",
+        "year": "1963"
+      },
+      {
+        "title": "Las palabras y las cosas",
+        "year": "1966"
+      },
+      {
+        "title": "Vigilar y castigar",
+        "year": "1975"
+      },
+      {
+        "title": "Historia de la sexualidad, vol. 1",
+        "year": "1976"
+      }
+    ],
+    "related": [
+      "goffman",
+      "basaglia"
+    ],
+    "bio": "Filósofo e historiador francés, profesor del Collège de France. Estudió la locura, la clínica, la prisión y la sexualidad como formas de relación entre saber y poder.",
+    "funFact": "Se licenció en psicología y trabajó en el hospital psiquiátrico Sainte-Anne de París antes de dedicarse de lleno a la filosofía."
+  },
+  {
+    "id": "goffman",
+    "name": "Erving Goffman",
+    "years": "1922–1982",
+    "birthYear": 1922,
+    "nationality": "Canadá",
+    "school": "critica",
+    "areas": [
+      "social",
+      "clinica"
+    ],
+    "idea": "Sociólogo que describió las instituciones totales y el estigma.",
+    "concepts": [
+      {
+        "term": "Institución total",
+        "definition": "Lugar que regula toda la vida de sus internos, como el manicomio"
+      },
+      {
+        "term": "Estigma",
+        "definition": "Atributo que desacredita socialmente"
+      },
+      {
+        "term": "Presentación de la persona",
+        "definition": "La vida social como actuación"
+      }
+    ],
+    "works": [
+      {
+        "title": "La presentación de la persona en la vida cotidiana",
+        "year": "1959"
+      },
+      {
+        "title": "Internados",
+        "year": "1961"
+      },
+      {
+        "title": "Estigma",
+        "year": "1963"
+      },
+      {
+        "title": "Frame analysis",
+        "year": "1974"
+      }
+    ],
+    "related": [
+      "foucault"
+    ],
+    "bio": "Sociólogo canadiense-estadounidense. Observó con detalle la vida cotidiana y las instituciones, y describió cómo se construye la identidad en la interacción.",
+    "funFact": "Para escribir \"Internados\" trabajó un año como ayudante en el hospital psiquiátrico St. Elizabeths de Washington, observando desde dentro."
+  },
+  {
+    "id": "gergen",
+    "name": "Kenneth Gergen",
+    "years": "n. 1935",
+    "birthYear": 1935,
+    "nationality": "Estados Unidos",
+    "school": "critica",
+    "areas": [
+      "social",
+      "clinica"
+    ],
+    "idea": "Principal exponente del construccionismo social en psicología.",
+    "concepts": [
+      {
+        "term": "Construccionismo social",
+        "definition": "La realidad se construye en el lenguaje y las relaciones"
+      },
+      {
+        "term": "Yo saturado",
+        "definition": "Identidades múltiples en la sociedad actual"
+      }
+    ],
+    "works": [
+      {
+        "title": "Social psychology as history",
+        "year": "1973"
+      },
+      {
+        "title": "The saturated self",
+        "year": "1991"
+      },
+      {
+        "title": "Realidades y relaciones",
+        "year": "1994"
+      }
+    ],
+    "related": [
+      "white",
+      "foucault"
+    ],
+    "bio": "Psicólogo social estadounidense del Swarthmore College. Cuestionó que la psicología pueda descubrir leyes universales y propuso el construccionismo social.",
+    "funFact": "Es hermano de David Gergen, quien fue asesor de cuatro presidentes de Estados Unidos."
+  },
+  {
+    "id": "basaglia",
+    "name": "Franco Basaglia",
+    "years": "1924–1980",
+    "birthYear": 1924,
+    "nationality": "Italia",
+    "school": "critica",
+    "areas": [
+      "clinica"
+    ],
+    "idea": "Psiquiatra que impulsó el cierre de los manicomios en Italia (Ley 180, 1978).",
+    "concepts": [
+      {
+        "term": "Desinstitucionalización",
+        "definition": "Reemplazar el manicomio por atención comunitaria"
+      },
+      {
+        "term": "Psiquiatría democrática",
+        "definition": "Devolver derechos a las personas internadas"
+      }
+    ],
+    "works": [
+      {
+        "title": "¿Qué es la psiquiatría?",
+        "year": "1967"
+      },
+      {
+        "title": "La institución negada",
+        "year": "1968"
+      }
+    ],
+    "related": [
+      "goffman",
+      "foucault"
+    ],
+    "bio": "Psiquiatra italiano que dirigió los hospitales de Gorizia y Trieste, donde abrió las puertas del manicomio y creó servicios comunitarios.",
+    "funFact": "En 1973, pacientes y trabajadores del manicomio de Trieste desfilaron por la ciudad con \"Marco Cavallo\", un gran caballo azul de papel maché."
+  },
+  {
+    "id": "butler",
+    "name": "Judith Butler",
+    "years": "n. 1956",
+    "birthYear": 1956,
+    "nationality": "Estados Unidos",
+    "school": "critica",
+    "areas": [
+      "social"
+    ],
+    "idea": "Filósofa cuya teoría de la performatividad del género influyó en la psicología del género.",
+    "concepts": [
+      {
+        "term": "Performatividad",
+        "definition": "El género se produce en actos repetidos"
+      },
+      {
+        "term": "Normas de género",
+        "definition": "Regulan qué cuerpos y vidas son reconocidos"
+      }
+    ],
+    "works": [
+      {
+        "title": "El género en disputa",
+        "year": "1990"
+      },
+      {
+        "title": "Cuerpos que importan",
+        "year": "1993"
+      },
+      {
+        "title": "Vida precaria",
+        "year": "2004"
+      }
+    ],
+    "related": [
+      "foucault"
+    ],
+    "bio": "Filósofa estadounidense, profesora en Berkeley. Su trabajo sobre género, cuerpo y vulnerabilidad influyó en la psicología social y clínica.",
+    "funFact": "Su libro \"El género en disputa\" es uno de los textos académicos más citados de las humanidades en las últimas décadas."
+  },
+  {
+    "id": "fanon",
+    "name": "Frantz Fanon",
+    "years": "1925–1961",
+    "birthYear": 1925,
+    "nationality": "Martinica / Francia",
+    "school": "critica",
+    "areas": [
+      "clinica",
+      "social"
+    ],
+    "idea": "Psiquiatra que analizó los efectos psicológicos del racismo y la colonización.",
+    "concepts": [
+      {
+        "term": "Alienación colonial",
+        "definition": "El colonizado interioriza la mirada del colonizador"
+      },
+      {
+        "term": "Sociogenia",
+        "definition": "Origen social del sufrimiento psíquico"
+      }
+    ],
+    "works": [
+      {
+        "title": "Piel negra, máscaras blancas",
+        "year": "1952"
+      },
+      {
+        "title": "Los condenados de la tierra",
+        "year": "1961"
+      }
+    ],
+    "related": [
+      "martinbaro"
+    ],
+    "bio": "Psiquiatra martiniqués que trabajó en el hospital de Blida, en Argelia. Analizó el sufrimiento psíquico producido por el colonialismo y el racismo.",
+    "funFact": "Fue soldado de las Fuerzas Francesas Libres en la Segunda Guerra Mundial y resultó herido en combate."
+  },
+  {
+    "id": "gilbreth",
+    "name": "Lillian Gilbreth",
+    "years": "1878–1972",
+    "birthYear": 1878,
+    "nationality": "Estados Unidos",
+    "school": "organizacional",
+    "areas": [
+      "organizacional"
+    ],
+    "idea": "Pionera de la psicología industrial y la ergonomía; unió eficiencia y bienestar del trabajador.",
+    "concepts": [
+      {
+        "term": "Estudio de tiempos y movimientos",
+        "definition": "Eliminar esfuerzos innecesarios"
+      },
+      {
+        "term": "Factor humano",
+        "definition": "La eficiencia depende del bienestar"
+      }
+    ],
+    "works": [
+      {
+        "title": "The psychology of management",
+        "year": "1914"
+      },
+      {
+        "title": "Fatigue study (con F. Gilbreth)",
+        "year": "1916"
+      }
+    ],
+    "related": [
+      "munsterberg"
+    ],
+    "bio": "Psicóloga e ingeniera industrial estadounidense. Junto a su esposo Frank estudió cómo hacer el trabajo más eficiente y menos agotador.",
+    "funFact": "Tuvo doce hijos, y su familia inspiró el libro y la película \"Más barato por docena\"."
+  },
+  {
+    "id": "maslach",
+    "name": "Christina Maslach",
+    "years": "n. 1946",
+    "birthYear": 1946,
+    "nationality": "Estados Unidos",
+    "school": "organizacional",
+    "areas": [
+      "organizacional",
+      "clinica"
+    ],
+    "idea": "Referente mundial en el estudio del burnout.",
+    "concepts": [
+      {
+        "term": "Burnout",
+        "definition": "Agotamiento emocional, despersonalización y baja realización personal"
+      },
+      {
+        "term": "MBI",
+        "definition": "Maslach Burnout Inventory"
+      },
+      {
+        "term": "Desajuste persona-trabajo",
+        "definition": "Carga, control, recompensa, comunidad, justicia y valores"
+      }
+    ],
+    "works": [
+      {
+        "title": "The measurement of experienced burnout (con Jackson)",
+        "year": "1981"
+      },
+      {
+        "title": "The truth about burnout (con Leiter)",
+        "year": "1997"
+      }
+    ],
+    "related": [
+      "zimbardo"
+    ],
+    "bio": "Psicóloga social estadounidense de la Universidad de California. Transformó el burnout en un fenómeno medible y estudiado en todo el mundo.",
+    "funFact": "Fue ella quien pidió detener el experimento de la prisión de Stanford: era la novia de Zimbardo y quedó impactada con lo que vio. Luego se casaron."
+  },
+  {
+    "id": "schein",
+    "name": "Edgar Schein",
+    "years": "1928–2023",
+    "birthYear": 1928,
+    "nationality": "Estados Unidos",
+    "school": "organizacional",
+    "areas": [
+      "organizacional"
+    ],
+    "idea": "Definió la cultura organizacional en tres niveles.",
+    "concepts": [
+      {
+        "term": "Niveles de la cultura",
+        "definition": "Artefactos, valores declarados y supuestos básicos"
+      },
+      {
+        "term": "Consultoría de procesos",
+        "definition": "Ayudar a que el cliente resuelva sus problemas"
+      },
+      {
+        "term": "Contrato psicológico",
+        "definition": "Expectativas mutuas no escritas"
+      }
+    ],
+    "works": [
+      {
+        "title": "Process consultation",
+        "year": "1969"
+      },
+      {
+        "title": "Organizational culture and leadership",
+        "year": "1985"
+      },
+      {
+        "title": "Humble inquiry",
+        "year": "2013"
+      }
+    ],
+    "related": [
+      "lewin"
+    ],
+    "bio": "Psicólogo social del MIT. Definió la cultura organizacional y los conceptos de consultoría de procesos y humildad en el liderazgo.",
+    "funFact": "Al inicio de su carrera estudió la \"persuasión coercitiva\" aplicada a prisioneros de guerra en Corea."
+  },
+  {
+    "id": "edmondson",
+    "name": "Amy Edmondson",
+    "years": "n. 1959",
+    "birthYear": 1959,
+    "nationality": "Estados Unidos",
+    "school": "organizacional",
+    "areas": [
+      "organizacional"
+    ],
+    "idea": "Acuñó el concepto de seguridad psicológica en equipos de trabajo.",
+    "concepts": [
+      {
+        "term": "Seguridad psicológica",
+        "definition": "Creencia de que se puede opinar o equivocarse sin castigo"
+      },
+      {
+        "term": "Aprendizaje en equipo",
+        "definition": "Pedir ayuda, reconocer errores y experimentar"
+      }
+    ],
+    "works": [
+      {
+        "title": "Psychological safety and learning behavior in work teams",
+        "year": "1999"
+      },
+      {
+        "title": "Teaming",
+        "year": "2012"
+      },
+      {
+        "title": "The fearless organization",
+        "year": "2018"
+      }
+    ],
+    "related": [
+      "schein"
+    ],
+    "bio": "Profesora de Harvard Business School. Estudia el aprendizaje en equipos y por qué algunos equipos reportan más errores que otros.",
+    "funFact": "Antes de la psicología trabajó como ingeniera para el arquitecto e inventor Buckminster Fuller."
+  },
+  {
+    "id": "walker",
+    "name": "Lenore Walker",
+    "years": "n. 1942",
+    "birthYear": 1942,
+    "nationality": "Estados Unidos",
+    "school": "forense",
+    "areas": [
+      "forense",
+      "clinica"
+    ],
+    "idea": "Describió el ciclo de la violencia en relaciones de pareja.",
+    "concepts": [
+      {
+        "term": "Ciclo de la violencia",
+        "definition": "Acumulación de tensión, agresión y reconciliación"
+      },
+      {
+        "term": "Síndrome de la mujer maltratada",
+        "definition": "Efectos psicológicos de la violencia sostenida"
+      }
+    ],
+    "works": [
+      {
+        "title": "The battered woman",
+        "year": "1979"
+      },
+      {
+        "title": "The battered woman syndrome",
+        "year": "1984"
+      }
+    ],
+    "related": [
+      "seligman"
+    ],
+    "bio": "Psicóloga estadounidense. Sus investigaciones sobre la violencia en la pareja influyeron en tribunales y políticas públicas.",
+    "funFact": "Su libro de 1979 fue uno de los primeros en dar voz sistemática a mujeres que vivían violencia en la pareja."
+  }
+]
