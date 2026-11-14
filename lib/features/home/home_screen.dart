@@ -14,6 +14,8 @@ import '../progress/progress.dart';
 import '../progress/streak.dart';
 import '../progress/streak_screen.dart';
 import '../quiz/practice_cards.dart';
+import '../schedule/agenda_view.dart';
+import '../schedule/career.dart';
 
 /// Pantalla de inicio: continuar, racha, errores, números, figura del día
 /// y módulos recomendados.
@@ -118,6 +120,7 @@ class HomeScreen extends StatelessWidget {
                 ],
               ),
             ),
+          const _TodayCard(),
           const SizedBox(height: 14),
           const _StreakCard(),
           if (progress.mistakes.isNotEmpty) ...[
@@ -539,6 +542,92 @@ class _RecommendedCard extends StatelessWidget {
                 '${module.lessons.length} lecciones · ${category.name}',
                 style: TextStyle(fontSize: 12, color: c.muted),
               ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Hoy: clase actual o siguiente y evaluaciones de los próximos 7 días.
+/// No se muestra si no hay nada que contar.
+class _TodayCard extends StatelessWidget {
+  const _TodayCard();
+
+  @override
+  Widget build(BuildContext context) {
+    final career = CareerScope.of(context);
+    final c = AppColors.of(context);
+    final text = Theme.of(context).textTheme;
+    final (:current, :next) = career.nowNext();
+    final block = current ?? next;
+    final evaluations = career.upcomingEvaluations(days: 7).take(2).toList();
+    if (block == null && evaluations.isEmpty) return const SizedBox.shrink();
+
+    return Padding(
+      padding: const EdgeInsets.only(top: 14),
+      child: Card(
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            spacing: 10,
+            children: [
+              Text('HOY', style: text.labelMedium),
+              if (block != null)
+                Row(
+                  spacing: 12,
+                  children: [
+                    Icon(Icons.class_rounded, color: c.primary),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        spacing: 2,
+                        children: [
+                          Text(
+                            current != null ? 'Ahora' : 'Siguiente clase',
+                            style: text.bodySmall?.copyWith(fontSize: 12),
+                          ),
+                          Text(block.course, style: text.titleSmall),
+                        ],
+                      ),
+                    ),
+                    Text(
+                      '${block.start}–${block.end}',
+                      style: text.labelLarge?.copyWith(color: c.primary),
+                    ),
+                  ],
+                ),
+              for (final e in evaluations)
+                Row(
+                  spacing: 12,
+                  children: [
+                    Icon(
+                      e.type == EventType.exam
+                          ? Icons.edit_note_rounded
+                          : Icons.assignment_turned_in_rounded,
+                      color: AccentColors.of(context, e.type.color).foreground,
+                    ),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        spacing: 2,
+                        children: [
+                          Text(
+                            e.type.label,
+                            style: text.bodySmall?.copyWith(fontSize: 12),
+                          ),
+                          Text(e.title, style: text.titleSmall),
+                        ],
+                      ),
+                    ),
+                    Text(
+                      daysUntil(career.now(), e.start),
+                      style: text.labelLarge?.copyWith(color: c.primary),
+                    ),
+                  ],
+                ),
             ],
           ),
         ),

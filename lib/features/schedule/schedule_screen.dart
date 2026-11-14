@@ -3,11 +3,12 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/theme/app_colors.dart';
 import '../../core/content/content_scope.dart';
 import '../../core/widgets/common.dart';
+import 'agenda_view.dart';
 import 'career.dart';
 import 'career_screen.dart';
 import 'schedule_widgets.dart';
 
-enum _View { day, week }
+enum _View { day, week, agenda }
 
 /// Horario semanal: clase actual o siguiente, vista por día y por semana.
 class ScheduleScreen extends StatefulWidget {
@@ -78,26 +79,29 @@ class _ScheduleScreenState extends State<ScheduleScreen> {
         children: [
           header,
           const SizedBox(height: 18),
-          if (career.classes.isEmpty)
-            const _EmptySchedule()
-          else ...[
+          if (career.classes.isNotEmpty) ...[
             const _NowCard(),
             const SizedBox(height: 14),
-            SegmentedButton<_View>(
-              showSelectedIcon: false,
-              segments: const [
-                ButtonSegment(value: _View.day, label: Text('Día')),
-                ButtonSegment(value: _View.week, label: Text('Semana')),
-              ],
-              selected: {_view},
-              onSelectionChanged: (s) => setState(() => _view = s.first),
-            ),
-            const SizedBox(height: 14),
-            if (_view == _View.day)
-              ..._dayView(context, days, day, today)
-            else
-              WeekGrid(days: days),
           ],
+          SegmentedButton<_View>(
+            showSelectedIcon: false,
+            segments: const [
+              ButtonSegment(value: _View.day, label: Text('Día')),
+              ButtonSegment(value: _View.week, label: Text('Semana')),
+              ButtonSegment(value: _View.agenda, label: Text('Agenda')),
+            ],
+            selected: {_view},
+            onSelectionChanged: (s) => setState(() => _view = s.first),
+          ),
+          const SizedBox(height: 14),
+          if (_view == _View.agenda)
+            const AgendaView()
+          else if (career.classes.isEmpty)
+            const _EmptySchedule()
+          else if (_view == _View.day)
+            ..._dayView(context, days, day, today)
+          else
+            WeekGrid(days: days),
         ],
       ),
     );

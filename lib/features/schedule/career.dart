@@ -144,6 +144,72 @@ class ClassBlock {
   };
 }
 
+/// Tipo de actividad de la agenda.
+enum EventType {
+  exam('prueba', 'Prueba', 'coral'),
+  deliverable('entrega', 'Entrega', 'amber'),
+  study('estudio', 'Estudio', 'blue'),
+  supervision('supervision', 'Supervisión', 'indigo'),
+  other('otro', 'Otro', 'gray');
+
+  const EventType(this.code, this.label, this.color);
+
+  final String code;
+  final String label;
+
+  /// Nombre del color de acento.
+  final String color;
+
+  /// Pruebas y entregas: lo que se muestra en "Próximas evaluaciones".
+  bool get isEvaluation => this == exam || this == deliverable;
+
+  static EventType fromCode(String code) =>
+      values.firstWhere((t) => t.code == code, orElse: () => other);
+}
+
+/// Una actividad de la agenda: prueba, entrega, estudio...
+class AgendaEvent {
+  const AgendaEvent({
+    required this.id,
+    required this.type,
+    required this.title,
+    required this.start,
+    this.minutes = 60,
+    this.detail = '',
+    this.course,
+  });
+
+  factory AgendaEvent.fromJson(Json json) => AgendaEvent(
+    id: json['id'] as String,
+    type: EventType.fromCode(json['type'] as String),
+    title: json['title'] as String,
+    start: DateTime.parse(json['start'] as String),
+    minutes: json['minutes'] as int? ?? 60,
+    detail: json['detail'] as String? ?? '',
+    course: json['course'] as String?,
+  );
+
+  final String id;
+  final EventType type;
+  final String title;
+  final DateTime start;
+  final int minutes;
+  final String detail;
+
+  /// Ramo relacionado (opcional).
+  final String? course;
+
+  Json toJson() => {
+    'id': id,
+    'type': type.code,
+    'title': title,
+    'start': start.toIso8601String(),
+    'minutes': minutes,
+    if (detail.isNotEmpty) 'detail': detail,
+    'course': ?course,
+  };
+}
+
 /// Bloques seguidos del mismo ramo y sala unidos (p. ej. 11:30–13:00 +
 /// 13:10–14:40 se muestran como 11:30–14:40).
 class MergedBlock {
@@ -194,11 +260,13 @@ class Career extends ChangeNotifier {
   int _semester = 1;
   final List<Course> _courses = [];
   final List<ClassBlock> _classes = [];
+  final List<AgendaEvent> _events = [];
 
   String get university => _university;
   int get semester => _semester;
   List<Course> get courses => List.unmodifiable(_courses);
   List<ClassBlock> get classes => List.unmodifiable(_classes);
+  List<AgendaEvent> get events => List.unmodifiable(_events);
   bool get isEmpty => _courses.isEmpty && _classes.isEmpty;
 
   String newId(String prefix) =>
@@ -217,6 +285,7 @@ class Career extends ChangeNotifier {
     'semester': _semester,
     'courses': [for (final c in _courses) c.toJson()],
     'classes': [for (final c in _classes) c.toJson()],
+    'events': [for (final e in _events) e.toJson()],
   };
 
   void _read(Json data) {
@@ -230,6 +299,57 @@ class Career extends ChangeNotifier {
       for (final c in data['classes'] as List<dynamic>? ?? const [])
         ClassBlock.fromJson(c as Json),
     ]);
+    _events.addAll([
+      for (final e in data['events'] as List<dynamic>? ?? const [])
+        AgendaEvent.fromJson(e as Json),
+    ]);
+  }
+
+  // --- Agenda ---
+
+  void saveEvent(AgendaEvent event) {
+    final i = _events.indexWhere((e) => e.id == event.id);
+    if (i >= 0) {
+      _events[i] = event;
+    } else {
+      _events.add(event);
+    }
+    notifyListeners();
+  }
+
+  void deleteEvent(String id) {
+    _events.removeWhere((e) => e.id == id);
+    notifyListeners();
+  }
+
+  /// Actividades de un día, ordenadas por hora.
+  List<AgendaEvent> eventsOn(DateTime day) =>
+      _events
+          .where(
+            (e) =>
+                e.start.year == day.year &&
+                e.start.month == day.month &&
+                e.start.day == day.day,
+          )
+          .toList()
+        ..sort((a, b) => a.start.compareTo(b.start));
+
+  bool hasEventsOn(DateTime day) => eventsOn(day).isNotEmpty;
+
+  /// Pruebas y entregas desde hoy hasta dentro de [days] días.
+  List<AgendaEvent> upcomingEvaluations({int days = 14}) {
+    final t = now();
+    final from = DateTime(t.year, t.month, t.day);
+    final to = DateTime(t.year, t.month, t.day + days + 1);
+    return _events
+        .where(
+          (e) =>
+              e.type.isEvaluation &&
+              !e.start.isBefore(from) &&
+              e.start.isBefore(to),
+        )
+        .toList()
+      ..sort((a, b) => a.start.compareTo(b.start));
   }
 
   // --- Carrera ---
@@ -357,6 +477,7 @@ class Career extends ChangeNotifier {
   void clear() {
     _courses.clear();
     _classes.clear();
+    _events.clear();
     notifyListeners();
   }
 }
